@@ -234,12 +234,12 @@
     "brooklyn nets_Trey Murphy III": "Out",
     "charlotte hornets_Kon Knueppel": "Out",
     "chicago bulls_Caleb Wilson": "Out",
-    "chicago bulls_Leonard Miller": "Day-To-Day",
+    "chicago bulls_Leonard Miller": "Out",
     "cleveland cavaliers_Nae'Qwan Tomlin": "Out",
     "cleveland cavaliers_Norchad Omier": "Out",
     "dallas mavericks_Dereck Lively II": "Out",
     "dallas mavericks_Jett Howard": "Day-To-Day",
-    "dallas mavericks_Kyrie Irving": "Day-To-Day",
+    "dallas mavericks_Kyrie Irving": "Out",
     "dallas mavericks_Moussa Cisse": "Day-To-Day",
     "dallas mavericks_Sergio de Larrea": "Out",
     "dallas mavericks_Tarik Biberovic": "Out",
@@ -261,6 +261,7 @@
     "indiana pacers_Tyrese Haliburton": "Day-To-Day",
     "la clippers_Bradley Beal": "Out",
     "la clippers_Jordan Miller": "Out",
+    "los angeles lakers_Bronny James": "Out",
     "los angeles lakers_Luka Doncic": "Out",
     "memphis grizzlies_Cameron Boozer": "Out",
     "memphis grizzlies_GG Jackson": "Out",
@@ -311,7 +312,8 @@
     "san antonio spurs_Dylan Harper": "Day-To-Day",
     "san antonio spurs_Jayden Quaintance": "Out",
     "san antonio spurs_Keldon Johnson": "Out",
-    "toronto raptors_Collin Murray-Boyles": "Day-To-Day",
+    "san antonio spurs_Luke Kornet": "Out",
+    "toronto raptors_Collin Murray-Boyles": "Out",
     "toronto raptors_RJ Barrett": "Out",
     "toronto raptors_Trayce Jackson-Davis": "Out",
     "utah jazz_Jaren Jackson Jr.": "Out",
@@ -332,25 +334,6 @@
     "soccer_italy_serie_a|totals": "2026-12-14T17:50:41.276022+00:00"
   },
   "open_picks": {
-    "MODEL|69e8360e54f526b39c6a48eb5082592d|totals@2.5": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Monza",
-      "closing_fair_odd": 1.706,
-      "home_team": "Juventus",
-      "kickoff_iso": "2026-12-14T19:45:00Z",
-      "kickoff_str": "Dec 14, 2026 \u2014 19:45 UTC",
-      "logged_at": "2026-12-14T17:50:42.917059+00:00",
-      "market": "totals",
-      "match": "Juventus vs Monza",
-      "odd": 1.71,
-      "open_fair_odd": 1.706,
-      "pick_id": "MODEL|69e8360e54f526b39c6a48eb5082592d|totals@2.5",
-      "point": 2.5,
-      "selection": "Over",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 1.0,
-      "tournament": "Italian Serie A"
-    },
     "MODEL|8c46b2e825f00219fbdec92b9216d252|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "Philadelphia 76ers",
@@ -373,11 +356,15 @@
   },
   "sent_alerts": {
     "INJ|brooklyn nets_Trey Murphy III|Out|2026-12-14": "2026-12-14T19:21:14.044672+00:00",
+    "INJ|chicago bulls_Leonard Miller|Out|2026-12-14": "2026-12-14T23:16:37.465001+00:00",
+    "INJ|dallas mavericks_Kyrie Irving|Out|2026-12-14": "2026-12-14T23:16:39.103992+00:00",
     "INJ|detroit pistons_Javonte Green|Out|2026-12-14": "2026-12-14T19:21:15.709876+00:00",
     "INJ|detroit pistons_Paul Reed|Out|2026-12-14": "2026-12-14T19:21:17.401323+00:00",
     "INJ|houston rockets_Fred VanVleet|Out|2026-12-14": "2026-12-14T19:21:19.073980+00:00",
+    "INJ|los angeles lakers_Bronny James|Out|2026-12-14": "2026-12-14T23:16:40.795479+00:00",
     "INJ|milwaukee bucks_Jaime Jaquez Jr.|Out|2026-12-14": "2026-12-14T21:12:19.740453+00:00",
     "INJ|milwaukee bucks_Kyle Kuzma|Out|2026-12-14": "2026-12-14T21:12:17.891175+00:00",
+    "INJ|san antonio spurs_Luke Kornet|Out|2026-12-14": "2026-12-14T23:16:42.444089+00:00",
     "MODEL|69e8360e54f526b39c6a48eb5082592d|totals@2.5": "2026-12-14T17:50:42.917024+00:00",
     "MODEL|8c46b2e825f00219fbdec92b9216d252|h2h": "2026-12-14T17:50:41.013538+00:00"
   },
@@ -544,11 +531,11 @@
     }
   },
   "stats": {
-    "clv_count": 0,
-    "clv_sum": 0.0,
+    "clv_count": 1,
+    "clv_sum": 0.0023446658851113966,
     "losses": 0,
     "pushes": 0,
-    "units": 0.0,
-    "wins": 0
+    "units": 0.71,
+    "wins": 1
   }
 }
