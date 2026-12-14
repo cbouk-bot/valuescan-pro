@@ -1,6 +1,0 @@
-pick_id,logged_utc,type,tournament,match,kickoff_utc,market,pick,odd,edge_pct,stake_units,clv_pct,result,pnl_units
-EV|a3ab4b705b9367f188a0e2d2d6f99258|h2h,2026-12-14 17:33,VALUE_EV,NBA Basketball,Charlotte Hornets vs Toronto Raptors,"Dec 15, 2026 — 00:10 UTC",Match Winner,Charlotte Hornets@2.0,2.0,0.54,0.25,,PENDING,0.0
-MODEL|8c46b2e825f00219fbdec92b9216d252|h2h,2026-12-14 17:33,STAT_MODEL,NBA Basketball,Orlando Magic vs Philadelphia 76ers,"Dec 15, 2026 — 00:10 UTC",Match Winner,Orlando Magic@2.15,2.15,22.81,1.0,,PENDING,0.0
-MODEL|69e8360e54f526b39c6a48eb5082592d|totals@2.5,2026-12-14 17:33,STAT_MODEL,Italian Serie A,Juventus vs Monza,"Dec 14, 2026 — 19:45 UTC",Over/Under,Over@1.71,1.71,15.21,1.0,,PENDING,0.0
-POLYEV|a3ab4b705b9367f188a0e2d2d6f99258|Charlotte Hornets,2026-12-14 17:33,POLYMARKET_EV,NBA Basketball,Charlotte Hornets vs Toronto Raptors,"Dec 15, 2026 — 00:10 UTC",Match Winner,Charlotte Hornets@2.06,2.06,3.56,0.42,,PENDING,0.0
-POLYEV|d046e964a12354295244efb4fedeff55|Boston Celtics,2026-12-14 17:33,POLYMARKET_EV,NBA Basketball,Boston Celtics vs Washington Wizards,"Dec 15, 2026 — 00:40 UTC",Match Winner,Boston Celtics@1.42,1.42,9.12,1.5,,PENDING,0.0
