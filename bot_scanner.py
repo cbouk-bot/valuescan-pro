@@ -12,10 +12,10 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 # ==========================================================
-# VALUESCAN PRO v2.1 — FIXED 3-IN-1 ENGINE
-# 1. Sharp Money (Steam) + Real-Time NBA Injury Radar (ESPN fixed)
-# 2. Polymarket vs Bookmakers (Nickname + Yes/No Soccer matching fixed)
-# 3. Bottom-Up Statistical Model (Poisson/NBA) + Auto Grading & CLV
+# VALUESCAN PRO — 3-IN-1 QUANTITATIVE ENGINE
+# 1. Sharp Money (Steam) + Real-Time NBA Injury Radar
+# 2. Polymarket vs Bookmakers (Cross-Market Arb & +EV)
+# 3. Statistical Model (Football Poisson & NBA Net Rating) + CLV Grading
 # ==========================================================
 
 ODDS_API_KEY = os.getenv("ODDS_API_KEY", "").strip()
@@ -35,15 +35,16 @@ ENABLE_POLYMARKET_SCAN = True
 ENABLE_STAT_MODEL = True
 ENABLE_INJURY_RADAR = True
 ENABLE_AUTO_GRADING = True
-ENABLE_DAILY_BRIEFING = True
+ENABLE_DAILY_BRIEFING = False  # Disabled (set True only if you want 1 morning tip/day)
 
 # --- THRESHOLDS: ARBITRAGE & +EV ---
 MIN_ARB_PROFIT = 0.005         # +0.5% minimum locked profit
 MAX_ARB_PROFIT = 0.12          # +12.0% cap (filters pricing errors)
 
-MIN_TRUE_PROB = 0.44           # Minimum 44% true win probability
+MIN_TRUE_PROB_2WAY = 0.44      # NBA / Tennis / Over-Under
+MIN_TRUE_PROB_3WAY = 0.40      # Football 1X2 (draw absorbs ~25-30%)
 MIN_ODD = 1.30                 # Minimum decimal odds
-MAX_ODD = 2.45                 # Maximum decimal odds
+MAX_ODD = 2.55                 # Maximum decimal odds
 MIN_EV = 0.004                 # +0.4% minimum edge vs sharp/consensus
 MAX_EV = 0.12                  # +12.0% outlier cap
 KELLY_FRACTION = 0.125         # 1/8 Kelly
@@ -60,9 +61,10 @@ POLY_MAX_EDGE = 0.20           # Cap to avoid mismatched/stale markets
 
 # --- THRESHOLDS: STATISTICAL MODEL (BOTTOM-UP) ---
 MODEL_MIN_EDGE = 0.030         # Model prob must beat bookmaker implied prob by >= +3.0%
-MODEL_MIN_PROB = 0.50          # Only back statistically favored sides (>= 50%)
+MODEL_MIN_PROB_2WAY = 0.50     # NBA / Over-Under
+MODEL_MIN_PROB_3WAY = 0.42     # Football 1X2
 MODEL_MIN_ODD = 1.45
-MODEL_MAX_ODD = 2.35
+MODEL_MAX_ODD = 2.45
 MODEL_MAX_SHARP_GAP = 0.12     # Sanity guard: don't diverge >12% from sharp market
 
 # --- MARKET CONSENSUS GUARDRAILS ---
@@ -87,6 +89,48 @@ BOOKMAKERS_PARAM = ",".join(APPROVED_BOOKMAKERS)
 
 # --- SPORTS WHITELIST + ESPN LEAGUE MAPPING ---
 SPORT_CONFIG = {
+    "soccer_uefa_champs_league": {
+        "title": "UEFA Champions League",
+        "espn_sport": "soccer",
+        "espn_league": "uefa.champions",
+        "markets": ["h2h", "totals"],
+        "prio": 0,
+    },
+    "soccer_epl": {
+        "title": "English Premier League",
+        "espn_sport": "soccer",
+        "espn_league": "eng.1",
+        "markets": ["h2h", "totals"],
+        "prio": 0,
+    },
+    "soccer_spain_la_liga": {
+        "title": "Spanish La Liga",
+        "espn_sport": "soccer",
+        "espn_league": "esp.1",
+        "markets": ["h2h", "totals"],
+        "prio": 0,
+    },
+    "soccer_italy_serie_a": {
+        "title": "Italian Serie A",
+        "espn_sport": "soccer",
+        "espn_league": "ita.1",
+        "markets": ["h2h", "totals"],
+        "prio": 0,
+    },
+    "soccer_germany_bundesliga": {
+        "title": "German Bundesliga",
+        "espn_sport": "soccer",
+        "espn_league": "ger.1",
+        "markets": ["h2h", "totals"],
+        "prio": 0,
+    },
+    "soccer_france_ligue_one": {
+        "title": "French Ligue 1",
+        "espn_sport": "soccer",
+        "espn_league": "fra.1",
+        "markets": ["h2h", "totals"],
+        "prio": 0,
+    },
     "basketball_nba": {
         "title": "NBA Basketball",
         "espn_sport": "basketball",
@@ -94,83 +138,48 @@ SPORT_CONFIG = {
         "markets": ["h2h", "totals"],
         "prio": 0,
     },
-    "soccer_uefa_champs_league": {
-        "title": "UEFA Champions League",
-        "espn_sport": "soccer",
-        "espn_league": "uefa.champions",
-        "markets": ["h2h", "totals"],
-        "prio": 1,
-    },
-    "soccer_epl": {
-        "title": "English Premier League",
-        "espn_sport": "soccer",
-        "espn_league": "eng.1",
-        "markets": ["h2h", "totals"],
-        "prio": 1,
-    },
-    "soccer_spain_la_liga": {
-        "title": "Spanish La Liga",
-        "espn_sport": "soccer",
-        "espn_league": "esp.1",
-        "markets": ["h2h", "totals"],
-        "prio": 1,
-    },
-    "soccer_italy_serie_a": {
-        "title": "Italian Serie A",
-        "espn_sport": "soccer",
-        "espn_league": "ita.1",
-        "markets": ["h2h", "totals"],
-        "prio": 1,
-    },
-    "soccer_germany_bundesliga": {
-        "title": "German Bundesliga",
-        "espn_sport": "soccer",
-        "espn_league": "ger.1",
-        "markets": ["h2h", "totals"],
-        "prio": 1,
-    },
-    "soccer_france_ligue_one": {
-        "title": "French Ligue 1",
-        "espn_sport": "soccer",
-        "espn_league": "fra.1",
-        "markets": ["h2h", "totals"],
-        "prio": 1,
-    },
     "soccer_uefa_europa_league": {
         "title": "UEFA Europa League",
         "espn_sport": "soccer",
         "espn_league": "uefa.europa",
-        "markets": ["h2h"],
-        "prio": 2,
+        "markets": ["h2h", "totals"],
+        "prio": 1,
     },
     "soccer_netherlands_eredivisie": {
         "title": "Dutch Eredivisie",
         "espn_sport": "soccer",
         "espn_league": "ned.1",
         "markets": ["h2h"],
-        "prio": 2,
+        "prio": 1,
     },
     "soccer_portugal_primeira_liga": {
         "title": "Portuguese Primeira Liga",
         "espn_sport": "soccer",
         "espn_league": "por.1",
         "markets": ["h2h"],
+        "prio": 1,
+    },
+    "soccer_turkey_super_league": {
+        "title": "Turkish Süper Lig",
+        "espn_sport": "soccer",
+        "espn_league": "tur.1",
+        "markets": ["h2h"],
         "prio": 2,
     },
 }
 
-# --- QUOTA PACING (SPREADS 15 CREDITS SMOOTHLY OVER 24 HOURS) ---
+# --- QUOTA PACING (SPREADS 15 CREDITS/DAY -> 3 SCANS x 5 CREDITS) ---
 DAILY_CREDIT_LIMIT = 15
-MAX_CREDITS_PER_RUN = 3
-ODDS_SCAN_COOLDOWN_MINUTES = 165
+MAX_CREDITS_PER_RUN = 5            # Guarantees Football + NBA on every scan
+ODDS_SCAN_COOLDOWN_MINUTES = 420   # 7h cooldown on scheduled runs (bypassed on manual run)
 MIN_MONTHLY_RESERVE = 10
-MAX_HOURS_AHEAD = 36
+MAX_HOURS_AHEAD_FOOTBALL = 72      # Catches midweek & weekend football fixtures
+MAX_HOURS_AHEAD_OTHER = 36         # NBA & Tennis
 DAILY_BRIEFING_HOUR_UTC = 8
 
 STATE_FILE = "state.json"
 CSV_FILE = "bet_history.csv"
 
-# Standard browser headers so ESPN does not return HTTP 403
 HTTP_HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -186,7 +195,7 @@ DAILY_BRIEFINGS = [
      "Closing Line Value (CLV) measures whether you took better odds than the sharp market at kickoff. Consistent positive CLV is the strongest proof of a real long-term edge.",
      "Keep stakes strictly capped at 1%–1.5% of bankroll per alert."),
     ("Information speed creates real pricing gaps.",
-     "When a key NBA starter is ruled OUT late or sharp syndicates move Pinnacle lines, slower markets take minutes to react. Act calmly and always verify live odds first.",
+     "When a key starter is ruled OUT late or sharp syndicates move Pinnacle lines, slower markets take minutes to react. Act calmly and always verify live odds first.",
      "Skip any alert if the live odds have already dropped below fair value."),
     ("Two-way markets reduce house drag.",
      "Basketball, Tennis, and Football Over/Under markets remove the draw, producing tighter margins and cleaner mathematical pricing than 1X2.",
@@ -249,9 +258,9 @@ def load_state() -> dict:
 def prune_state(state: dict) -> None:
     now = utc_now()
     cutoff_7d = now - timedelta(days=7)
-    cutoff_2d = now - timedelta(days=2)
+    cutoff_3d = now - timedelta(days=3)
 
-    for key_name, cutoff in [("sent_alerts", cutoff_7d), ("sharp_history", cutoff_2d)]:
+    for key_name, cutoff in [("sent_alerts", cutoff_7d), ("sharp_history", cutoff_3d)]:
         cleaned = {}
         for k, val in state.get(key_name, {}).items():
             ts = val if isinstance(val, str) else val.get("ts", "")
@@ -264,11 +273,11 @@ def prune_state(state: dict) -> None:
         state[key_name] = cleaned
 
     cleaned_cache = {}
-    cutoff_12h = now - timedelta(hours=12)
+    cutoff_24h = now - timedelta(hours=24)
     for eid, ev in state.get("cached_events", {}).items():
         try:
             dt = datetime.fromisoformat(ev.get("cached_at", "").replace("Z", "+00:00"))
-            if dt >= cutoff_12h:
+            if dt >= cutoff_24h:
                 cleaned_cache[eid] = ev
         except (ValueError, TypeError):
             continue
@@ -397,7 +406,6 @@ def get_team_aliases(team_name: str) -> list:
     if norm in SPECIAL_ALIASES:
         aliases.extend(SPECIAL_ALIASES[norm])
     tokens = norm.split()
-    # Add franchise/club nickname (e.g. "Charlotte Hornets" -> "hornets")
     if len(tokens) >= 2 and len(tokens[-1]) >= 4 and tokens[-1] not in GENERIC_LAST_TOKENS:
         aliases.append(tokens[-1])
     if len(tokens) >= 2 and len(tokens[0]) >= 5 and tokens[0] not in {
@@ -405,7 +413,6 @@ def get_team_aliases(team_name: str) -> list:
         "manchester", "inter", "atletico", "sporting", "athletic", "royal", "stade",
     }:
         aliases.append(tokens[0])
-    # Deduplicate preserving order
     return list(dict.fromkeys(aliases))
 
 
@@ -495,8 +502,8 @@ def poisson_pmf(lam: float, k: int) -> float:
     return math.exp(-lam) * (lam ** k) / math.factorial(k)
 
 
-def poisson_football_probs(home_xg: float, away_xg: float, max_goals: int = 8) -> dict:
-    p_home = p_draw = p_away = p_over25 = p_under25 = 0.0
+def poisson_football_probs(home_xg: float, away_xg: float, line: float = 2.5, max_goals: int = 8) -> dict:
+    p_home = p_draw = p_away = p_over = p_under = 0.0
     for h in range(max_goals + 1):
         ph = poisson_pmf(home_xg, h)
         for a in range(max_goals + 1):
@@ -507,19 +514,20 @@ def poisson_football_probs(home_xg: float, away_xg: float, max_goals: int = 8) -
                 p_draw += p
             else:
                 p_away += p
-            if h + a > 2.5:
-                p_over25 += p
-            else:
-                p_under25 += p
+            if h + a > line:
+                p_over += p
+            elif h + a < line:
+                p_under += p
     tot = p_home + p_draw + p_away
-    if tot <= 0:
+    ou_tot = p_over + p_under
+    if tot <= 0 or ou_tot <= 0:
         return {}
     return {
         "home": p_home / tot,
         "draw": p_draw / tot,
         "away": p_away / tot,
-        "over_2.5": p_over25 / tot,
-        "under_2.5": p_under25 / tot,
+        "over": p_over / ou_tot,
+        "under": p_under / ou_tot,
     }
 
 
@@ -536,11 +544,15 @@ def format_money(amount: float) -> str:
     return f"{CURRENCY_SYMBOL}{amount:,.0f}" if amount >= 1000 else f"{CURRENCY_SYMBOL}{amount:.2f}"
 
 
-def parse_kickoff(commence_time: str):
+def max_hours_for_sport(sport_key: str) -> int:
+    return MAX_HOURS_AHEAD_FOOTBALL if sport_key.startswith("soccer_") else MAX_HOURS_AHEAD_OTHER
+
+
+def parse_kickoff(commence_time: str, max_hours: int = MAX_HOURS_AHEAD_OTHER):
     try:
         dt = datetime.fromisoformat(commence_time.replace("Z", "+00:00"))
         now = utc_now()
-        if dt <= now or dt > now + timedelta(hours=MAX_HOURS_AHEAD):
+        if dt <= now or dt > now + timedelta(hours=max_hours):
             return None
         return dt.strftime("%b %d, %Y — %H:%M UTC")
     except (ValueError, TypeError):
@@ -594,11 +606,11 @@ def maybe_send_daily_briefing(state: dict) -> None:
     idx = (now.timetuple().tm_yday - 1) % len(DAILY_BRIEFINGS)
     principle, body, reminder = DAILY_BRIEFINGS[idx]
     text = (
-        f"☀️ <b>DAILY DISCIPLINE BRIEFING — ValueScan Pro v2</b>\n\n"
+        f"☀️ <b>DAILY DISCIPLINE BRIEFING — ValueScan Pro</b>\n\n"
         f"🧠 <b>Principle:</b> <i>{html.escape(principle)}</i>\n\n"
         f"{html.escape(body)}\n\n"
         f"🛡️ <b>Risk Reminder:</b> {html.escape(reminder)}\n\n"
-        f"<i>📡 Active Modules: Sharp Steam | NBA Injury Radar | Polymarket Scanner | Stat Model + CLV Tracker</i>"
+        f"<i>📡 Active Modules: Sharp Steam | Injury Radar | Polymarket Scanner | Stat Model + CLV Tracker</i>"
     )
     if send_telegram_message(text):
         state["last_briefing_date"] = today
@@ -761,9 +773,9 @@ def fetch_espn_football_ratings(espn_league: str) -> dict:
             team_name = entry.get("team", {}).get("displayName", "")
             stat_map = {s.get("name"): s.get("value") for s in entry.get("stats", []) if s.get("value") is not None}
             gp = float(stat_map.get("gamesPlayed", 0))
-            gf = float(stat_map.get("pointsFor", 0))
-            ga = float(stat_map.get("pointsAgainst", 0))
-            if gp >= 5 and team_name:
+            gf = float(stat_map.get("pointsFor", stat_map.get("goalsFor", 0)))
+            ga = float(stat_map.get("pointsAgainst", stat_map.get("goalsAgainst", 0)))
+            if gp >= 3 and team_name:
                 teams[team_name] = {"gp": gp, "gf_pg": gf / gp, "ga_pg": ga / gp}
                 total_goals += gf
                 total_games += gp
@@ -849,13 +861,14 @@ def compute_model_probs(sport_key: str, home_team: str, away_team: str,
         avg = lg_data["league_avg"]
         home_xg = (h_stat["gf_pg"] / avg) * (a_stat["ga_pg"] / avg) * avg * 1.12
         away_xg = (a_stat["gf_pg"] / avg) * (h_stat["ga_pg"] / avg) * avg * 0.90
-        p = poisson_football_probs(home_xg, away_xg)
+        goal_line = float(point) if (market_key == "totals" and point is not None) else 2.5
+        p = poisson_football_probs(home_xg, away_xg, line=goal_line)
         if not p:
             return {}
         if market_key == "h2h":
             return {home_team: p["home"], "Draw": p["draw"], away_team: p["away"]}
-        if market_key == "totals" and point == 2.5:
-            return {"Over": p["over_2.5"], "Under": p["under_2.5"]}
+        if market_key == "totals" and point is not None:
+            return {"Over": p["over"], "Under": p["under"]}
 
     return {}
 
@@ -887,13 +900,51 @@ def discover_active_sports() -> dict:
 
 def has_upcoming_events(sport_key: str) -> bool:
     url = f"https://api.the-odds-api.com/v4/sports/{sport_key}/events"
+    max_h = max_hours_for_sport(sport_key)
     try:
         resp = requests.get(url, params={"apiKey": ODDS_API_KEY}, timeout=15)
         if resp.status_code != 200:
             return False
-        return any(parse_kickoff(ev.get("commence_time", "")) is not None for ev in resp.json())
+        return any(parse_kickoff(ev.get("commence_time", ""), max_h) is not None for ev in resp.json())
     except requests.RequestException:
         return False
+
+
+def build_balanced_queue(active_sports: dict, state: dict) -> list:
+    """Interleaves Football and NBA/Tennis tasks so every scan covers Football."""
+    football_tasks = []
+    other_tasks = []
+    last_scanned = state.get("last_scanned", {})
+
+    for sport_key, title in active_sports.items():
+        if not has_upcoming_events(sport_key):
+            continue
+        cfg = SPORT_CONFIG.get(sport_key)
+        prio = cfg["prio"] if cfg else 1
+        markets = cfg["markets"] if cfg else ["h2h"]
+        for mkt in markets:
+            ts = last_scanned.get(f"{sport_key}|{mkt}", "1970-01-01T00:00:00+00:00")
+            item = (ts, prio, sport_key, title, mkt)
+            if sport_key.startswith("soccer_"):
+                football_tasks.append(item)
+            else:
+                other_tasks.append(item)
+
+    football_tasks.sort(key=lambda x: (x[0], x[1]))
+    other_tasks.sort(key=lambda x: (x[0], x[1]))
+
+    # Interleave: 2 Football tasks, then 1 NBA/Tennis task, repeating
+    queue = []
+    fi = oi = 0
+    while fi < len(football_tasks) or oi < len(other_tasks):
+        for _ in range(2):
+            if fi < len(football_tasks):
+                queue.append(football_tasks[fi])
+                fi += 1
+        if oi < len(other_tasks):
+            queue.append(other_tasks[oi])
+            oi += 1
+    return queue
 
 
 def fetch_odds(sport_key: str, market_key: str):
@@ -971,7 +1022,7 @@ def update_clv_for_open_picks(state: dict, event_id: str, market_key: str, point
 
 
 # ==========================================================
-# MODULE 2: POLYMARKET VS BOOKMAKERS (FIXED ALIAS + YES/NO MATCHING)
+# MODULE 2: POLYMARKET VS BOOKMAKERS (0 ODDS API CREDITS)
 # ==========================================================
 POLY_EXCLUDED_KEYWORDS = (
     "champion", "championship", "finals", "mvp", "playoffs", "conference",
@@ -987,8 +1038,8 @@ def fetch_polymarket_sports_markets() -> list:
     markets_out = []
     seen_ids = set()
     queries = [
-        {"active": "true", "closed": "false", "limit": 100, "tag_slug": "nba"},
         {"active": "true", "closed": "false", "limit": 100, "tag_slug": "soccer"},
+        {"active": "true", "closed": "false", "limit": 100, "tag_slug": "nba"},
         {"active": "true", "closed": "false", "limit": 100, "tag_slug": "sports"},
     ]
     for params in queries:
@@ -1052,15 +1103,17 @@ def run_polymarket_scanner(state: dict) -> int:
     for eid, ev in cached_events.items():
         home = ev["home_team"]
         away = ev["away_team"]
+        sport_key = ev.get("sport_key", "")
         true_probs = ev.get("h2h_true_probs", {})
         best_book_odds = ev.get("h2h_best_odds", {})
         if not true_probs or not best_book_odds:
             continue
-        kickoff_str = parse_kickoff(ev.get("commence_time", ""))
+        kickoff_str = parse_kickoff(ev.get("commence_time", ""), max_hours_for_sport(sport_key))
         if not kickoff_str:
             continue
 
         is_two_way_sport = len(true_probs) == 2
+        min_prob_req = MIN_TRUE_PROB_2WAY if is_two_way_sport else MIN_TRUE_PROB_3WAY
 
         for pm in poly_markets:
             title_low = pm["title"].lower()
@@ -1070,14 +1123,12 @@ def run_polymarket_scanner(state: dict) -> int:
             if any(bad in combined_low for bad in POLY_EXCLUDED_KEYWORDS):
                 continue
 
-            # Require both teams to appear in the Polymarket event title (e.g. "Hornets vs. Raptors")
             if not (text_mentions_team(pm["title"], home) and text_mentions_team(pm["title"], away)):
                 continue
 
             poly_team_probs = {}
             outcomes_lower = {k.strip().lower(): v for k, v in pm["prices"].items()}
 
-            # Case 1: Direct 2-way match winner market (e.g. ["Hornets", "Raptors"])
             if len(pm["prices"]) == 2 and "yes" not in outcomes_lower:
                 for outcome_label, poly_p in pm["prices"].items():
                     if teams_match(outcome_label, home):
@@ -1085,7 +1136,6 @@ def run_polymarket_scanner(state: dict) -> int:
                     elif teams_match(outcome_label, away):
                         poly_team_probs[away] = poly_p
 
-            # Case 2: Soccer Yes/No market ("Will Arsenal win on ...?")
             elif "yes" in outcomes_lower and "win" in q_low and "draw" not in q_low:
                 mentions_h = text_mentions_team(pm["question"], home)
                 mentions_a = text_mentions_team(pm["question"], away)
@@ -1099,7 +1149,7 @@ def run_polymarket_scanner(state: dict) -> int:
 
             matched_markets += 1
 
-            # 1) Cross-Market Arbitrage (only valid on clean 2-way sports like NBA/Tennis)
+            # 1) Cross-Market Arbitrage (clean 2-way sports)
             if is_two_way_sport and len(poly_team_probs) == 2:
                 for side_a, side_b in [(home, away), (away, home)]:
                     if side_a not in poly_team_probs or side_b not in best_book_odds:
@@ -1143,7 +1193,7 @@ def run_polymarket_scanner(state: dict) -> int:
                 ev_key = f"POLYEV|{eid}|{team_side}"
                 if (
                     POLY_MIN_EDGE <= edge <= POLY_MAX_EDGE
-                    and sharp_p >= MIN_TRUE_PROB
+                    and sharp_p >= min_prob_req
                     and ev_key not in state["sent_alerts"]
                 ):
                     stake_pct = fractional_kelly_pct(sharp_p, poly_odd, KELLY_FRACTION, MAX_STAKE_PCT)
@@ -1163,7 +1213,7 @@ def run_polymarket_scanner(state: dict) -> int:
                     if send_telegram_message(text):
                         state["sent_alerts"][ev_key] = utc_now().isoformat()
                         register_open_pick(
-                            state, ev_key, "POLYMARKET_EV", ev["sport_key"], ev["tournament"],
+                            state, ev_key, "POLYMARKET_EV", sport_key, ev["tournament"],
                             home, away, ev["commence_time"], kickoff_str, "h2h", team_side,
                             None, poly_odd, round(1.0 / sharp_p, 3), edge, stake_pct,
                         )
@@ -1206,18 +1256,8 @@ def run_odds_and_model_scan(state: dict) -> int:
         print("[INFO] No active whitelisted sports.")
         return 0
 
-    tasks = []
-    last_scanned = state.get("last_scanned", {})
-    for sport_key, title in active_sports.items():
-        if not has_upcoming_events(sport_key):
-            continue
-        cfg = SPORT_CONFIG.get(sport_key)
-        prio = cfg["prio"] if cfg else 0
-        markets = cfg["markets"] if cfg else ["h2h"]
-        for mkt in markets:
-            ts = last_scanned.get(f"{sport_key}|{mkt}", "1970-01-01T00:00:00+00:00")
-            tasks.append((ts, prio, sport_key, title, mkt))
-    tasks.sort(key=lambda x: (x[0], x[1]))
+    tasks = build_balanced_queue(active_sports, state)
+    print(f"[QUEUE] {len(tasks)} active league/market tasks queued (Football + NBA/Tennis balanced).")
 
     credits_this_run = 0
     alerts_sent = 0
@@ -1238,8 +1278,10 @@ def run_odds_and_model_scan(state: dict) -> int:
             print(f"[QUOTA GUARD] Monthly reserve reached ({monthly_rem} left).")
             break
 
+        max_h = max_hours_for_sport(sport_key)
+
         for ev in events:
-            kickoff_str = parse_kickoff(ev.get("commence_time", ""))
+            kickoff_str = parse_kickoff(ev.get("commence_time", ""), max_h)
             if not kickoff_str:
                 continue
             diagnostics["events"] += 1
@@ -1264,6 +1306,10 @@ def run_odds_and_model_scan(state: dict) -> int:
                     is_sharp_ref = False
                 if not true_probs:
                     continue
+
+                is_three_way = len(true_probs) >= 3
+                ev_min_prob = MIN_TRUE_PROB_3WAY if is_three_way else MIN_TRUE_PROB_2WAY
+                model_min_prob = MODEL_MIN_PROB_3WAY if is_three_way else MODEL_MIN_PROB_2WAY
 
                 update_clv_for_open_picks(state, eid, market_key, point, true_probs)
 
@@ -1381,7 +1427,7 @@ def run_odds_and_model_scan(state: dict) -> int:
                         if not tp:
                             continue
                         ev_val = (tp * odd) - 1.0
-                        if tp >= MIN_TRUE_PROB and MIN_ODD <= odd <= MAX_ODD:
+                        if tp >= ev_min_prob and MIN_ODD <= odd <= MAX_ODD:
                             if diagnostics["best_ev"] is None or ev_val > diagnostics["best_ev"]["ev"]:
                                 diagnostics["best_ev"] = {"match": match_name, "sel": sel, "odd": odd, "ev": ev_val}
                             if MIN_EV <= ev_val <= MAX_EV:
@@ -1433,7 +1479,7 @@ def run_odds_and_model_scan(state: dict) -> int:
                             if abs(m_prob - sharp_p) > MODEL_MAX_SHARP_GAP:
                                 continue
                             model_ev = (m_prob * odd) - 1.0
-                            if m_prob >= MODEL_MIN_PROB and MODEL_MIN_ODD <= odd <= MODEL_MAX_ODD:
+                            if m_prob >= model_min_prob and MODEL_MIN_ODD <= odd <= MODEL_MAX_ODD:
                                 if diagnostics["best_model"] is None or model_ev > diagnostics["best_model"]["ev"]:
                                     diagnostics["best_model"] = {"match": match_name, "sel": sel, "odd": odd, "ev": model_ev}
                                 if model_ev >= MODEL_MIN_EDGE:
@@ -1651,7 +1697,7 @@ def main() -> None:
         print("[FATAL] ODDS_API_KEY and TELEGRAM_BOT_TOKEN must be set as environment variables.")
         sys.exit(1)
 
-    print(f"=== ValueScan Pro v2.1 Run Started ({utc_now().strftime('%Y-%m-%d %H:%M UTC')}) ===")
+    print(f"=== ValueScan Pro Run Started ({utc_now().strftime('%Y-%m-%d %H:%M UTC')}) ===")
     state = load_state()
 
     maybe_send_daily_briefing(state)
@@ -1659,7 +1705,7 @@ def main() -> None:
     total_alerts = 0
     total_alerts += run_auto_grading(state)          # 0 Odds API credits
     total_alerts += run_nba_injury_radar(state)      # 0 Odds API credits
-    total_alerts += run_odds_and_model_scan(state)   # Paced: 3 credits every ~3h (bypassed on manual run)
+    total_alerts += run_odds_and_model_scan(state)   # Balanced Football + NBA (5 credits/scan)
     total_alerts += run_polymarket_scanner(state)    # 0 Odds API credits
 
     save_state(state)
