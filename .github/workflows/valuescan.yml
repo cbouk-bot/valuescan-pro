@@ -1,0 +1,40 @@
+name: ValueScan Pro 24/7 Scanner
+
+on:
+  schedule:
+    # Runs every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)
+    # Daily Discipline Briefing posts automatically on the 08:00 UTC run
+    - cron: "0 0,4,8,12,16,20 * * *"
+  workflow_dispatch: # Allows manual 1-click test runs anytime
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run ValueScan Pro
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python bot_scanner.py
+
+      - name: Save alert history and daily quota state
+        run: |
+          git config user.name "ValueScan Bot"
+          git config user.email "valuescan-bot@users.noreply.github.com"
+          git add state.json bet_history.csv || true
+          git diff --staged --quiet || (git commit -m "chore: update scan state and bet history" && git push)
