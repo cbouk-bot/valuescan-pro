@@ -2,7 +2,7 @@ name: ValueScan Pro 24/7 Scanner
 
 on:
   schedule:
-    - cron: "15 */2 * * *"
+    - cron: "0 */2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -36,5 +36,8 @@ jobs:
           git config --local user.email "bot@valuescan.pro"
           if [ -f state.json ]; then git add state.json; fi
           if [ -f bet_history.csv ]; then git add bet_history.csv; fi
-          git diff --staged --quiet || git commit -m "chore: update scanner state & verified history"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update scanner state & verified history"
+            git pull --rebase --autostash origin main || true
+            git push
+          fi
