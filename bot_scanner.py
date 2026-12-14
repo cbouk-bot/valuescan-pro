@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 # ==========================================================
-# VALUESCAN PRO — PRODUCTION CONFIGURATION (OPTION B)
+# VALUESCAN PRO — BRAND-NEUTRAL PREDICTIONS CONFIG
 # ==========================================================
 # Secrets are loaded from environment variables (GitHub Secrets).
 # Never hardcode API keys or tokens in a public repository.
@@ -22,7 +22,7 @@ CURRENCY_SYMBOL = "$"
 EXAMPLE_BUDGET = 100.0
 
 # --- STRATEGY SWITCHES ---
-ENABLE_ARBITRAGE = True
+ENABLE_ARBITRAGE = True        # Set to False if you want pure single/combo predictions only
 ENABLE_CONSERVATIVE_SINGLES = True
 ENABLE_BONUS_COMBO = True
 ENABLE_DAILY_WATCHLIST = True  # Fallback: 1 strongest favorite/day if 0 arb/+EV alerts posted today
@@ -31,12 +31,12 @@ ENABLE_DAILY_WATCHLIST = True  # Fallback: 1 strongest favorite/day if 0 arb/+EV
 MIN_ARB_PROFIT = 0.005       # +0.5% minimum locked profit
 MAX_ARB_PROFIT = 0.12        # +12.0% cap (filters palpable pricing errors)
 
-# --- CONSERVATIVE SINGLES SETTINGS (PRIORITY 2 — TUNED) ---
+# --- CONSERVATIVE SINGLES SETTINGS (PRIORITY 2) ---
 MIN_TRUE_PROB = 0.55         # Minimum 55% true win probability
 MIN_ODD = 1.15               # Minimum decimal odds
 MAX_ODD = 1.95               # Maximum decimal odds
 MIN_EV = 0.01                # +1.0% minimum positive edge
-MAX_EV = 0.10                # +10.0% ceiling (blocks stale Pinnacle / pricing errors)
+MAX_EV = 0.10                # +10.0% ceiling (blocks stale / pricing errors)
 KELLY_FRACTION = 0.125       # 1/8 Kelly (low-variance sizing)
 MAX_STAKE_PCT = 1.5          # Hard cap: 1.5% of bankroll max
 
@@ -50,16 +50,15 @@ MAX_COMBOS_PER_RUN = 1         # Keep the channel clean & disciplined
 WATCHLIST_MIN_PROB = 0.70      # Strongest favorites only (>= 70% true win chance)
 WATCHLIST_MIN_ODD = 1.12       # Minimum decimal odds
 WATCHLIST_MAX_ODD = 1.55       # Maximum decimal odds
-WATCHLIST_MIN_EV = -0.05       # Low margin only (within 5% of Pinnacle fair value)
+WATCHLIST_MIN_EV = -0.05       # Low margin only (within 5% of sharp fair value)
 WATCHLIST_MAX_STAKE_PCT = 1.0  # Flat conservative cap: 1.0% of bankroll max
 
 # --- MARKET CONSENSUS GUARDRAIL ---
-MIN_BOOKMAKERS_CONSENSUS = 3   # Require at least 3 approved books pricing the exact line
-MAX_OUTLIER_RATIO = 1.15       # Block any bookmaker >15% above market median
+MIN_BOOKMAKERS_CONSENSUS = 3   # Require at least 3 data feeds pricing the exact line
+MAX_OUTLIER_RATIO = 1.15       # Block any outlier >15% above market median
 
-# --- APPROVED ZERO-COMMISSION BOOKMAKERS (10 MAX = 1 CREDIT PER MARKET) ---
+# --- INTERNAL DATA FEEDS ONLY (NEVER DISPLAYED IN TELEGRAM) ---
 SHARP_BOOK = "pinnacle"
-PRIMARY_BOOK = "onexbet"       # 1xBet prioritized whenever it qualifies or is close to best
 APPROVED_BOOKMAKERS = [
     "pinnacle",
     "onexbet",
@@ -116,20 +115,20 @@ DAILY_BRIEFING_HOUR_UTC = 8
 STATE_FILE = "state.json"
 CSV_FILE = "bet_history.csv"
 
-# --- 30 ROTATING DAILY DISCIPLINE & RISK BRIEFINGS ---
+# --- 30 ROTATING DAILY DISCIPLINE & RISK BRIEFINGS (100% BRAND-NEUTRAL) ---
 DAILY_BRIEFINGS = [
     ("Small edges compound; ego destroys bankrolls.",
-     "A disciplined 2% mathematical edge repeated over months outperforms lucky lottery parlays every single year. Focus on steady process rather than chasing overnight jackpots.",
+     "A disciplined mathematical edge repeated over months outperforms lucky lottery parlays every single year. Focus on steady process rather than chasing overnight jackpots.",
      "Stick strictly to 1%–1.5% on conservative singles and 0.5% max on bonus 2-leg combos."),
     ("No bet is better than a forced bet.",
      "When the scanner stays quiet, it is protecting your capital. Sportsbooks make their biggest profits from bettors who force action out of boredom.",
      "Never chase losses or invent bets outside your pre-set risk limits."),
     ("Play the price, never your favorite team.",
-     "Even the heaviest favorite in football or basketball can draw or lose on a tough night. We only act when the sportsbook's odds pay more than the true mathematical risk.",
+     "Even the heaviest favorite in football or basketball can draw or lose on a tough night. We only act when the offered odds pay more than the true mathematical risk.",
      "Keep your betting bankroll strictly separate from essential living expenses."),
     ("Verify live odds before clicking confirm.",
-     "Market prices move fast, especially on arbitrage gaps. If one leg drops before you place it, the locked margin disappears immediately.",
-     "Always confirm every leg is live at the listed odds before placing your first stake."),
+     "Market prices move fast. Always compare the live odds on your app against our minimum playable odds before placing any stake.",
+     "Skip any prediction if the live price has dropped below fair value."),
     ("Variance is normal; discipline is optional.",
      "Even a 70% favorite loses 3 out of 10 times on average. Short losing streaks are mathematically guaranteed—how you size your stakes decides whether you survive them.",
      "Never double your stake after a loss. Flat, capped sizing keeps you in the game."),
@@ -137,17 +136,17 @@ DAILY_BRIEFINGS = [
      "Professionals think in terms of risk before reward. Keeping drawdowns small ensures you always have capital ready when clear pricing gaps appear.",
      "Scale every $100 alert example proportionally to your own real bankroll."),
     ("Singles build wealth; long parlays build sportsbooks.",
-     "Every extra leg in a traditional parlay multiplies the bookmaker's built-in margin against you. That is why singles remain the backbone of ValueScan Pro.",
+     "Every extra leg in a traditional parlay multiplies the built-in house margin against you. That is why singles remain the backbone of ValueScan Pro.",
      "Treat any 2-leg bonus combo strictly as optional micro-risk (0.5% max)."),
-    ("Respect the sharp market.",
-     "Rather than guessing from headlines or gut feelings, our engine measures prices against Pinnacle's sharp consensus—the most efficient public benchmark in sports.",
+    ("Respect the sharp global market.",
+     "Rather than guessing from headlines or gut feelings, our engine measures prices against sharp global market consensus—the most efficient public benchmark in sports.",
      "Only wager disposable funds you can comfortably afford to lose."),
     ("Track every single ticket.",
      "Memory tricks every bettor into remembering wins and forgetting losses. Logging stakes, odds, and results is the only way to measure true discipline.",
      "Review your real bankroll balance weekly rather than judging performance off one game."),
     ("Patience pays more than activity.",
      "You do not get paid for how many bets you place in a week—you get paid for the quality of the prices you take.",
-     "Skip any alert whose odds have already dropped below fair value."),
+     "Skip any alert whose live odds have already dropped below fair value."),
     ("Arbitrage requires calm execution.",
      "A 1.5% locked arbitrage margin is small by design—one rushed typo or miscalculated stake can wipe out ten clean wins.",
      "Double-check team names, market type (Winner vs. Over/Under), and stake splits before confirming."),
@@ -158,19 +157,19 @@ DAILY_BRIEFINGS = [
      "A smart bet can still lose, and a terrible bet can get lucky and win. Judge your decisions by the math before kickoff, not just the final whistle.",
      "Stay consistent across hundreds of events instead of reacting to one upset."),
     ("Watch out for obvious pricing errors.",
-     "If a sportsbook displays an absurdly huge arbitrage gap, it may be a technical glitch that gets voided after kickoff—leaving your other leg exposed.",
+     "If any sportsbook displays an absurdly huge odds gap, it may be a technical glitch that gets voided after kickoff.",
      "Our engine automatically filters extreme outliers above 12%, but always apply common sense."),
     ("Bankroll management is your seatbelt.",
      "Even the best analytical edge in the world leads to ruin if stakes are oversized. Fractional Kelly sizing exists to prevent catastrophic drawdowns.",
      "Never exceed 1.5% of total bankroll on a single match."),
-    ("Keep multiple accounts funded smoothly.",
-     "Arbitrage opportunities split across two sportsbooks vanish quickly if you have to scramble to deposit funds at the last minute.",
-     "Only participate in arbitrage if you have ready balances on the listed sportsbooks."),
+    ("Shop for the best available price.",
+     "Getting 1.45 instead of 1.40 on the exact same match makes a massive difference over a full season. Always check for the best price available to you.",
+     "Never accept downgraded odds that remove the mathematical edge."),
     ("Ignore social media hype.",
      "Loud 'guaranteed 100% lock' claims online are marketing traps. In real sports analytics, transparency and probability replace hype.",
      "No sports outcome is ever 100% guaranteed—size every position with humility."),
     ("Two-way markets create cleaner pricing.",
-     "Basketball, Tennis, and Football Over/Under markets eliminate the draw, which often creates tighter margins and cleaner arbitrage opportunities.",
+     "Basketball, Tennis, and Football Over/Under markets eliminate the draw, which often creates tighter margins and cleaner opportunities.",
      "Confirm whether a football pick is Match Winner (1X2) or Over/Under Goals before placing it."),
     ("Don't confuse a heavy favorite with a sure thing.",
      "A 1.35 favorite still loses roughly one out of every four matches. Backing heavy favorites at bad prices slowly drains accounts.",
@@ -181,14 +180,14 @@ DAILY_BRIEFINGS = [
     ("Time your entries carefully.",
      "Pre-match pricing stabilizes closer to kickoff as lineups and sharp volume enter the market. Avoid forcing early-week guesses with thin liquidity.",
      "Focus on upcoming events within the 48-hour window where consensus is strongest."),
-    ("Understand your real profit margin.",
-     "On betting exchanges, commissions silently eat away small edges. That is why ValueScan Pro filters out commission exchanges automatically.",
-     "Always factor in any local withdrawal or currency fees on your sportsbooks."),
+    ("Understand your real net payout.",
+     "Hidden fees or exchange commissions silently eat away small edges. Always check the net return after any platform fees before confirming.",
+     "Always factor in any local withdrawal or currency fees."),
     ("Consistency beats intensity.",
      "Checking alerts calmly once or twice a day with strict rules beats staring at live scores for twelve hours chasing action.",
      "Avoid live in-play tilt betting when a pre-match pick goes behind."),
     ("Know when to pass.",
-     "If a bookmaker limits your stake or adjusts the line while you are logging in, simply close the app and wait for the next opportunity.",
+     "If a line moves against you while you are checking your app, simply close it and wait for the next opportunity.",
      "There is always another match tomorrow—never force a downgraded price."),
     ("Read the tournament and kickoff time carefully.",
      "Top-tier competitions have far deeper liquidity and fairer pricing than obscure youth or lower-division fixtures.",
@@ -198,12 +197,12 @@ DAILY_BRIEFINGS = [
      "Protect your starting capital above everything else."),
     ("Never chase a 'break-even' bet.",
      "Trying to win back today's loss on the last game of the night is the oldest trap in sports betting. Accept red days calmly and reset tomorrow.",
-     "Close your betting apps immediately if you feel frustrated after an upset."),
+     "Close your apps immediately if you feel frustrated after an upset."),
     ("Treat analytics like a business.",
      "Businesses track expenses, manage risk, and demand positive margins on every transaction. Apply that exact mindset to your bankroll.",
      "Never risk more than your daily cap regardless of how confident you feel."),
     ("Consensus protects against traps.",
-     "Comparing multiple major sportsbooks against Pinnacle helps expose isolated stale lines and pricing traps before you click confirm.",
+     "Comparing multiple major global markets helps expose isolated stale lines and pricing traps before you click confirm.",
      "If a price looks drastically different on your app than in the alert, skip it."),
     ("Long-term survival is the #1 rule.",
      "You cannot benefit from mathematical edges next month if you bust your bankroll today. Defense always comes before offense.",
@@ -293,7 +292,7 @@ def log_to_csv(alert_type: str, tournament: str, match: str, kickoff: str,
 # ==========================================================
 def power_devig(odds_dict: dict) -> dict:
     """
-    Removes bookmaker margin using the Power method (finds k > 1 such that
+    Removes market margin using the Power method (finds k > 1 such that
     sum((1 / odd_i) ** k) == 1.0). Eliminates favorite-longshot bias.
     """
     implied = {k: 1.0 / v for k, v in odds_dict.items() if v > 1.0}
@@ -547,12 +546,8 @@ def detect_arbitrage(event: dict, market_key: str, group: dict, diagnostics: dic
             if price > med * MAX_OUTLIER_RATIO:
                 continue
 
-            if name not in best_odds:
-                best_odds[name] = {"price": price, "bookmaker": bdata["title"], "bm_key": bm_key}
-            else:
-                cur = best_odds[name]
-                if price > cur["price"] or (price == cur["price"] and bm_key == PRIMARY_BOOK):
-                    best_odds[name] = {"price": price, "bookmaker": bdata["title"], "bm_key": bm_key}
+            if name not in best_odds or price > best_odds[name]["price"]:
+                best_odds[name] = {"price": price, "bm_key": bm_key}
 
     if len(best_odds) != group["expected_len"]:
         return {}
@@ -590,8 +585,6 @@ def detect_arbitrage(event: dict, market_key: str, group: dict, diagnostics: dic
         stake = round(EXAMPLE_BUDGET * ((1.0 / info["price"]) / inv_sum), 2)
         legs.append({
             "action": format_outcome_label(market_key, outcome_name, home_team, away_team, point),
-            "bookmaker": info["bookmaker"],
-            "bm_key": info["bm_key"],
             "odd": info["price"],
             "stake": stake,
         })
@@ -608,7 +601,7 @@ def detect_arbitrage(event: dict, market_key: str, group: dict, diagnostics: dic
 def evaluate_market_picks(event: dict, tournament: str, kickoff: str,
                           market_key: str, group: dict, diagnostics: dict):
     """
-    Evaluates a consensus market using Pinnacle Power De-Vigging.
+    Evaluates a consensus market using sharp Power De-Vigging.
     Returns (ev_qualifying_list, watchlist_candidates_list).
     """
     books_map = group["books"]
@@ -644,18 +637,19 @@ def evaluate_market_picks(event: dict, tournament: str, kickoff: str,
             ev = (true_p * odd) - 1.0
             action_label = format_outcome_label(market_key, sel, home_team, away_team, point)
 
-            # Track closest favorite candidate for diagnostic logging
             if true_p >= MIN_TRUE_PROB and (MIN_ODD <= odd <= MAX_ODD):
                 best_diag = diagnostics["best_ev_seen"]
                 if best_diag is None or ev > best_diag["ev"]:
                     diagnostics["best_ev_seen"] = {
                         "match": match_name,
                         "action": action_label,
-                        "bookmaker": bdata["title"],
                         "odd": odd,
                         "true_prob": true_p,
                         "ev": ev,
                     }
+
+            fair_odd = round(1.0 / true_p, 2)
+            min_playable = min(odd, round((1.0 / true_p) * 1.005, 2))
 
             base_pick = {
                 "event_id": event["id"],
@@ -667,9 +661,9 @@ def evaluate_market_picks(event: dict, tournament: str, kickoff: str,
                 "selection": sel,
                 "action": action_label,
                 "bm_key": bm_key,
-                "bookmaker": bdata["title"],
                 "odd": odd,
-                "fair_odd": round(1.0 / true_p, 2),
+                "fair_odd": fair_odd,
+                "min_playable_odd": min_playable,
                 "true_prob": true_p,
                 "ev": ev,
             }
@@ -701,25 +695,14 @@ def evaluate_market_picks(event: dict, tournament: str, kickoff: str,
 
 
 def select_best_single_pick(qualifying: list) -> dict:
+    """Purely selects the strongest mathematical edge with zero bookmaker bias."""
     if not qualifying:
         return {}
-    best_overall = max(qualifying, key=lambda x: x["ev"])
-    onexbet_picks = [p for p in qualifying if p["bm_key"] == PRIMARY_BOOK]
-    if onexbet_picks:
-        best_1x = max(onexbet_picks, key=lambda x: x["ev"])
-        if best_overall["ev"] - best_1x["ev"] <= 0.005:
-            return best_1x
-    return best_overall
+    return max(qualifying, key=lambda x: x["ev"])
 
 
 def select_best_watchlist_pick(candidates: list, sent_alerts: dict) -> dict:
-    """
-    Picks the single best Daily Watchlist favorite across all scanned matches:
-    1. Groups by match+market+selection so we pick the best bookmaker per pick
-       (prioritizing 1xBet if within 1.5% EV of the absolute best price).
-    2. Across all matches, prefers low-margin pricing (EV >= -2.5%) and the
-       highest Pinnacle Power De-Vig win probability.
-    """
+    """Purely selects the highest-probability, lowest-margin favorite with zero bookmaker bias."""
     if not candidates:
         return {}
 
@@ -733,20 +716,10 @@ def select_best_watchlist_pick(candidates: list, sent_alerts: dict) -> dict:
         k = (c["event_id"], c["market"], c["point"], c["selection"])
         grouped.setdefault(k, []).append(c)
 
-    best_per_selection = []
-    for picks in grouped.values():
-        best_book = max(picks, key=lambda x: x["ev"])
-        onex = [p for p in picks if p["bm_key"] == PRIMARY_BOOK]
-        if onex:
-            best_1x = max(onex, key=lambda x: x["ev"])
-            if best_book["ev"] - best_1x["ev"] <= 0.015:
-                best_book = best_1x
-        best_per_selection.append(best_book)
-
+    best_per_selection = [max(picks, key=lambda x: x["ev"]) for picks in grouped.values()]
     if not best_per_selection:
         return {}
 
-    # Prefer ultra-fair margin (>= -2.5%) first, then highest true probability, then best price
     best_per_selection.sort(
         key=lambda x: (x["ev"] >= -0.025, x["true_prob"], x["ev"]),
         reverse=True,
@@ -755,15 +728,14 @@ def select_best_watchlist_pick(candidates: list, sent_alerts: dict) -> dict:
 
 
 # ==========================================================
-# ALERT FORMATTERS
+# ALERT FORMATTERS (100% BRAND-NEUTRAL — ZERO BOOKMAKER ADS)
 # ==========================================================
 def publish_arbitrage(tournament: str, match: str, kickoff: str, market_key: str, arb: dict) -> bool:
     blocks = []
     for idx, leg in enumerate(arb["legs"], 1):
         blocks.append(
             f"📌 <b>BET {idx}: {html.escape(leg['action'])}</b>\n"
-            f"👉 Bookmaker: {html.escape(leg['bookmaker'])} | Odds: <code>{leg['odd']}</code>\n"
-            f"💵 Stake: <code>{format_money(leg['stake'])}</code>"
+            f"📈 Target Odds: <code>{leg['odd']}</code> | 💵 Stake: <code>{format_money(leg['stake'])}</code>"
         )
     legs_text = "\n\n".join(blocks)
     market_label = "Over/Under Goals" if market_key == "totals" else "Match Winner"
@@ -777,10 +749,10 @@ def publish_arbitrage(tournament: str, match: str, kickoff: str, market_key: str
         f"{legs_text}\n\n"
         f"💰 <b>Projected Return (for {format_money(EXAMPLE_BUDGET)} split):</b>\n"
         f"➡️ Est. Profit: <b>+{format_money(arb['guaranteed_profit'])}</b> regardless of the result.\n\n"
-        f"<i>⚠️ Always verify all legs are still live at these odds before placing Bet 1.</i>"
+        f"<i>⚠️ Compare across two different sportsbooks and confirm both target odds are live before placing Bet 1.</i>"
     )
     if send_telegram_message(text):
-        details = " | ".join(f"{l['action']}@{l['odd']}({l['bookmaker']})" for l in arb["legs"])
+        details = " | ".join(f"{l['action']}@{l['odd']}" for l in arb["legs"])
         log_to_csv("ARBITRAGE", tournament, match, kickoff, market_label, details,
                    arb["profit_pct"], f"{format_money(EXAMPLE_BUDGET)} split")
         return True
@@ -790,23 +762,23 @@ def publish_arbitrage(tournament: str, match: str, kickoff: str, market_key: str
 def publish_conservative_single(pick: dict) -> bool:
     market_label = "Over/Under Goals" if pick["market"] == "totals" else "Match Winner"
     text = (
-        f"🟢 <b>CONSERVATIVE SINGLE (+EV)</b>\n\n"
+        f"🟢 <b>CONSERVATIVE PREDICTION (+EV)</b>\n\n"
         f"🏆 <b>Tournament:</b> {html.escape(pick['tournament'])}\n"
         f"🏟️ <b>Match:</b> {html.escape(pick['match'])}\n"
         f"📂 <b>Market:</b> {market_label}\n"
         f"🕒 <b>Kickoff:</b> {html.escape(pick['kickoff'])}\n\n"
         f"🎯 <b>PICK: {html.escape(pick['action'])}</b>\n"
-        f"🏦 <b>Bookmaker:</b> {html.escape(pick['bookmaker'])}\n"
-        f"📈 <b>Odds:</b> <code>{pick['odd']}</code>\n\n"
-        f"📊 <b>True Win Chance (Power De-Vig):</b> {pick['true_prob']*100:.1f}%\n"
+        f"📈 <b>Target Odds:</b> <code>{pick['odd']}</code> "
+        f"<i>(Playable from <code>{pick['min_playable_odd']}+</code>)</i>\n\n"
+        f"📊 <b>Win Probability:</b> {pick['true_prob']*100:.1f}%\n"
         f"💵 <b>Suggested Stake:</b> <code>{pick['stake_pct']}%</code> of bankroll "
         f"<i>(e.g. {format_money(pick['example_stake'])} per {format_money(EXAMPLE_BUDGET)})</i>\n\n"
-        f"ℹ️ <i>Edge: Offered odds ({pick['odd']}) beat Pinnacle fair value ({pick['fair_odd']}) "
-        f"with +{pick['ev']*100:.2f}% EV.</i>\n"
+        f"ℹ️ <i>Edge: +{pick['ev']*100:.2f}% above sharp market fair value ({pick['fair_odd']}). "
+        f"Use any sportsbook offering {pick['min_playable_odd']} or higher.</i>\n"
         f"<i>⚠️ Even heavy favorites can lose. Never wager money you cannot afford to lose.</i>"
     )
     if send_telegram_message(text):
-        details = f"{pick['action']}@{pick['odd']}({pick['bookmaker']})"
+        details = f"{pick['action']}@{pick['odd']}"
         log_to_csv("CONSERVATIVE_SINGLE", pick["tournament"], pick["match"], pick["kickoff"],
                    market_label, details, pick["ev"], f"{pick['stake_pct']}%")
         return True
@@ -822,12 +794,11 @@ def publish_bonus_combo(leg1: dict, leg2: dict) -> bool:
 
     text = (
         f"✨ <b>BONUS 2-LEG COMBO (TINY STAKE — 0.5% MAX)</b>\n\n"
-        f"🏦 <b>Bookmaker:</b> {html.escape(leg1['bookmaker'])}\n\n"
         f"1️⃣ <b>{html.escape(leg1['tournament'])}</b> — {html.escape(leg1['match'])}\n"
         f"👉 <b>{html.escape(leg1['action'])}</b> @ <code>{leg1['odd']}</code> ({html.escape(leg1['kickoff'])})\n\n"
         f"2️⃣ <b>{html.escape(leg2['tournament'])}</b> — {html.escape(leg2['match'])}\n"
         f"👉 <b>{html.escape(leg2['action'])}</b> @ <code>{leg2['odd']}</code> ({html.escape(leg2['kickoff'])})\n\n"
-        f"📈 <b>Combined Odds:</b> <code>{comb_odd}</code>\n"
+        f"📈 <b>Target Combined Odds:</b> <code>{comb_odd}</code>\n"
         f"📊 <b>Est. Combined Hit Rate:</b> {comb_prob*100:.1f}%\n"
         f"✅ <b>Combined Edge (EV):</b> +{comb_ev*100:.2f}%\n"
         f"💵 <b>Max Stake:</b> <code>{stake_pct}%</code> of bankroll "
@@ -836,7 +807,7 @@ def publish_bonus_combo(leg1: dict, leg2: dict) -> bool:
     )
     if send_telegram_message(text):
         combo_match = f"{leg1['match']} + {leg2['match']}"
-        details = f"{leg1['action']}@{leg1['odd']} + {leg2['action']}@{leg2['odd']} ({leg1['bookmaker']})"
+        details = f"{leg1['action']}@{leg1['odd']} + {leg2['action']}@{leg2['odd']}"
         log_to_csv("BONUS_2LEG_COMBO", f"{leg1['tournament']} / {leg2['tournament']}",
                    combo_match, leg1["kickoff"], "2-Leg Combo", details, comb_ev, f"{stake_pct}%")
         return True
@@ -853,18 +824,17 @@ def publish_daily_watchlist(pick: dict) -> bool:
         f"📂 <b>Market:</b> {market_label}\n"
         f"🕒 <b>Kickoff:</b> {html.escape(pick['kickoff'])}\n\n"
         f"🎯 <b>PICK: {html.escape(pick['action'])}</b>\n"
-        f"🏦 <b>Bookmaker:</b> {html.escape(pick['bookmaker'])}\n"
-        f"📈 <b>Odds:</b> <code>{pick['odd']}</code> <i>(Pinnacle Fair Odds: <code>{pick['fair_odd']}</code>)</i>\n\n"
-        f"📊 <b>True Win Chance (Power De-Vig):</b> {pick['true_prob']*100:.1f}%\n"
+        f"📈 <b>Reference Odds:</b> <code>{pick['odd']}</code> <i>(Fair Value: <code>{pick['fair_odd']}</code>)</i>\n\n"
+        f"📊 <b>Win Probability:</b> {pick['true_prob']*100:.1f}%\n"
         f"💵 <b>Max Stake:</b> <code>{pick['stake_pct']}%</code> of bankroll "
         f"<i>(e.g. {format_money(pick['example_stake'])} per {format_money(EXAMPLE_BUDGET)})</i>\n\n"
         f"ℹ️ <i>Fair-Price Watchlist (Not +EV — margin vs. fair value: {margin_str}). "
-        f"No arbitrage or +EV pricing mistake was detected in this scan, so we highlight "
+        f"No arbitrage or +EV pricing gap was found in this scan, so we highlight "
         f"the strongest low-margin favorite.</i>\n"
         f"<i>⚠️ Even heavy favorites can lose. Never wager money you cannot afford to lose.</i>"
     )
     if send_telegram_message(text):
-        details = f"{pick['action']}@{pick['odd']}({pick['bookmaker']})"
+        details = f"{pick['action']}@{pick['odd']}"
         log_to_csv("DAILY_WATCHLIST", pick["tournament"], pick["match"], pick["kickoff"],
                    market_label, details, pick["ev"], f"{pick['stake_pct']}%")
         return True
@@ -998,14 +968,10 @@ def main() -> None:
                             alerts_sent += 1
                             time.sleep(1.5)
 
-    # --- PRIORITY 3: SAME-BOOKMAKER 2-LEG BONUS COMBO (0.5% MAX STAKE) ---
+    # --- PRIORITY 3: 2-LEG BONUS COMBO (0.5% MAX STAKE) ---
     if ENABLE_BONUS_COMBO and combo_pool_by_book:
-        combos_sent = 0
-        ordered_books = [PRIMARY_BOOK] + [b for b in combo_pool_by_book if b != PRIMARY_BOOK]
-        for bm_key in ordered_books:
-            if combos_sent >= MAX_COMBOS_PER_RUN:
-                break
-            legs = combo_pool_by_book.get(bm_key, [])
+        best_combo_pair = None
+        for bm_key, legs in combo_pool_by_book.items():
             best_by_match = {}
             for leg in legs:
                 eid = leg["event_id"]
@@ -1018,16 +984,20 @@ def main() -> None:
 
             leg1, leg2 = candidates[0], candidates[1]
             comb_prob = leg1["true_prob"] * leg2["true_prob"]
+            comb_ev = (comb_prob * round(leg1["odd"] * leg2["odd"], 2)) - 1.0
             pair_ids = "|".join(sorted([leg1["event_id"], leg2["event_id"]]))
-            combo_key = f"COMBO|{pair_ids}|{bm_key}"
+            combo_key = f"COMBO|{pair_ids}"
 
             if comb_prob >= COMBO_MIN_PROB and combo_key not in state["sent_alerts"]:
-                if publish_bonus_combo(leg1, leg2):
-                    state["sent_alerts"][combo_key] = utc_now().isoformat()
-                    state["last_tip_date"] = today
-                    alerts_sent += 1
-                    combos_sent += 1
-                    time.sleep(1.5)
+                if best_combo_pair is None or comb_ev > best_combo_pair[0]:
+                    best_combo_pair = (comb_ev, combo_key, leg1, leg2)
+
+        if best_combo_pair:
+            _, combo_key, leg1, leg2 = best_combo_pair
+            if publish_bonus_combo(leg1, leg2):
+                state["sent_alerts"][combo_key] = utc_now().isoformat()
+                alerts_sent += 1
+                time.sleep(1.5)
 
     # --- PRIORITY 4: DAILY STRONGEST FAVORITE WATCHLIST (ONLY IF 0 TIPS SENT TODAY) ---
     if (
@@ -1051,7 +1021,7 @@ def main() -> None:
     best_ev = diagnostics["best_ev_seen"]
     ev_msg = (
         f"{best_ev['match']} | {best_ev['action']} @ {best_ev['odd']} "
-        f"({best_ev['bookmaker']}, prob={best_ev['true_prob']*100:.1f}%, EV={best_ev['ev']*100:+.2f}%)"
+        f"(prob={best_ev['true_prob']*100:.1f}%, EV={best_ev['ev']*100:+.2f}%)"
         if best_ev else "None"
     )
     arb_msg = f"{diagnostics['best_arb_inv_sum']:.4f}" if diagnostics["best_arb_inv_sum"] else "None"
