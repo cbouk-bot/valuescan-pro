@@ -14,8 +14,9 @@ import requests
 # ==========================================================
 # VALUESCAN PRO — 3-IN-1 QUANTITATIVE ENGINE
 # 1. Sharp Money (Steam) + Real-Time NBA Injury Radar
-# 2. Polymarket vs Bookmakers (Cross-Market Arb & +EV)
+# 2. Polymarket vs Bookmakers (Strict Full-Game Moneyline)
 # 3. Statistical Model (Football Poisson & NBA Net Rating) + CLV Grading
+# 4. Daily 08:00 UTC Briefing + Daily 20:00 UTC Positive Motivation
 # ==========================================================
 
 ODDS_API_KEY = os.getenv("ODDS_API_KEY", "").strip()
@@ -35,7 +36,8 @@ ENABLE_POLYMARKET_SCAN = True
 ENABLE_STAT_MODEL = True
 ENABLE_INJURY_RADAR = True
 ENABLE_AUTO_GRADING = True
-ENABLE_DAILY_BRIEFING = False  # Disabled (set True only if you want 1 morning tip/day)
+ENABLE_DAILY_BRIEFING = True       # 08:00 UTC (once per day)
+ENABLE_EVENING_MOTIVATION = True   # 20:00 UTC (once per day)
 
 # --- THRESHOLDS: ARBITRAGE & +EV ---
 MIN_ARB_PROFIT = 0.005         # +0.5% minimum locked profit
@@ -55,9 +57,10 @@ SHARP_STEAM_MIN_PROB_JUMP = 0.030  # +3.0% implied prob jump on sharp book betwe
 SHARP_STEAM_MIN_LAG_EV = -0.005    # Soft book must still offer near/above new fair value
 
 # --- THRESHOLDS: POLYMARKET CROSS-MARKET ---
-POLY_MIN_LIQUIDITY = 5000.0    # Ignore illiquid markets (< $5,000 liquidity)
-POLY_MIN_EDGE = 0.025          # +2.5% minimum edge vs sharp fair value
-POLY_MAX_EDGE = 0.20           # Cap to avoid mismatched/stale markets
+POLY_MIN_LIQUIDITY = 5000.0        # Ignore illiquid markets (< $5,000 liquidity)
+POLY_MIN_EDGE = 0.025              # +2.5% minimum edge vs sharp fair value
+POLY_MAX_EDGE = 0.15               # Cap to avoid mismatched/stale markets
+POLY_MAX_PROB_DIVERGENCE = 0.12    # Sanity guard: reject >12% gap vs sharp prob (catches sub-markets)
 
 # --- THRESHOLDS: STATISTICAL MODEL (BOTTOM-UP) ---
 MODEL_MIN_EDGE = 0.030         # Model prob must beat bookmaker implied prob by >= +3.0%
@@ -168,14 +171,15 @@ SPORT_CONFIG = {
     },
 }
 
-# --- QUOTA PACING (SPREADS 15 CREDITS/DAY -> 3 SCANS x 5 CREDITS) ---
+# --- QUOTA PACING & SCHEDULE HOURS ---
 DAILY_CREDIT_LIMIT = 15
-MAX_CREDITS_PER_RUN = 5            # Guarantees Football + NBA on every scan
+MAX_CREDITS_PER_RUN = 5            # Guarantees Football + NBA on every paid scan
 ODDS_SCAN_COOLDOWN_MINUTES = 420   # 7h cooldown on scheduled runs (bypassed on manual run)
 MIN_MONTHLY_RESERVE = 10
 MAX_HOURS_AHEAD_FOOTBALL = 72      # Catches midweek & weekend football fixtures
 MAX_HOURS_AHEAD_OTHER = 36         # NBA & Tennis
-DAILY_BRIEFING_HOUR_UTC = 8
+DAILY_BRIEFING_HOUR_UTC = 8        # 08:00 UTC morning discipline briefing
+EVENING_MOTIVATION_HOUR_UTC = 20   # 20:00 UTC evening positive motivation
 
 STATE_FILE = "state.json"
 CSV_FILE = "bet_history.csv"
@@ -190,6 +194,7 @@ HTTP_HEADERS = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 
+# --- 30 ROTATING DAILY DISCIPLINE BRIEFINGS (08:00 UTC) ---
 DAILY_BRIEFINGS = [
     ("Beat the closing line, not just one game.",
      "Closing Line Value (CLV) measures whether you took better odds than the sharp market at kickoff. Consistent positive CLV is the strongest proof of a real long-term edge.",
@@ -205,13 +210,146 @@ DAILY_BRIEFINGS = [
      "Never chase losses or increase stake sizes emotionally."),
     ("Cross-market inefficiencies reward patience.",
      "Prediction markets like Polymarket are priced by crowd liquidity rather than bookmaker algorithms, occasionally creating clean pricing divergences against global sharp lines.",
-     "Verify liquidity, spreads, and platform fees before taking any cross-market position."),
+     "Verify order-book liquidity, exact full-game rules, and spreads before executing."),
     ("Track every pick transparently.",
      "Unverified win claims mean nothing. Every alert here is logged automatically and graded against official final scores to measure true unit ROI.",
      "Only wager disposable funds you can comfortably afford to lose."),
     ("No bet is better than a forced bet.",
      "Quiet windows mean the market is priced efficiently. Protecting capital on dead days is just as important as striking when clear gaps appear.",
      "Scale every $100 example proportionally to your real bankroll."),
+    ("Small edges compound; ego destroys bankrolls.",
+     "A disciplined mathematical edge repeated over months outperforms lucky lottery parlays every single year. Focus on steady process rather than chasing overnight jackpots.",
+     "Stick strictly to 1%–1.5% max on any single match."),
+    ("Play the price, never your favorite team.",
+     "Even the heaviest favorite in football or basketball can slip on a tough night. We only act when the offered price pays more than the true mathematical risk.",
+     "Keep your betting bankroll strictly separate from essential living expenses."),
+    ("Verify live odds before clicking confirm.",
+     "Market prices move fast. Always compare the live odds on your app against our target odds before placing any stake.",
+     "Skip any prediction if the live price has dropped below fair value."),
+    ("Protect your downside first.",
+     "Professionals think in terms of risk before reward. Keeping drawdowns small ensures you always have capital ready when clear pricing gaps appear.",
+     "Never exceed your daily risk cap regardless of how strong a pick looks."),
+    ("Singles build wealth; long parlays build sportsbooks.",
+     "Every extra leg in a traditional parlay multiplies the built-in house margin against you. That is why disciplined singles remain the backbone of ValueScan Pro.",
+     "Avoid combining unrelated alerts into high-variance accumulators."),
+    ("Respect the sharp global market.",
+     "Rather than guessing from headlines or gut feelings, our engine anchors probabilities to sharp global market consensus and verified statistical models.",
+     "Always double-check kickoff time and match lineup news before placing."),
+    ("Patience pays more than activity.",
+     "You do not get paid for how many bets you place in a week—you get paid for the quality of the prices you take.",
+     "Close your app calmly when no clear value exists."),
+    ("Arbitrage requires calm execution.",
+     "A locked arbitrage margin is precise by design—one rushed typo or wrong market selection can turn a safe edge into unnecessary risk.",
+     "Confirm both sides cover the exact same full-game rules before placing Leg 1."),
+    ("Never bet money needed tomorrow.",
+     "Emotional pressure ruins decision-making. The moment you need a bet to win to pay a bill, discipline vanishes.",
+     "Set a fixed monthly ceiling and respect it without exception."),
+    ("Focus on long-term expected value.",
+     "A smart bet can still lose, and a terrible bet can get lucky and win. Judge your decisions by the math before kickoff, not just one final whistle.",
+     "Evaluate performance over 100+ verified picks rather than one evening."),
+    ("Watch out for obvious pricing glitches.",
+     "If a sportsbook displays an absurdly huge odds gap, it may be a technical glitch that gets voided after kickoff.",
+     "Our engine filters extreme outliers automatically, but always apply common sense."),
+    ("Bankroll management is your seatbelt.",
+     "Even the best analytical edge in the world leads to ruin if stakes are oversized. Fractional Kelly sizing exists to prevent catastrophic drawdowns.",
+     "Never double your stake to recover from a losing day."),
+    ("Shop for the best available price.",
+     "Getting 2.05 instead of 1.95 on the exact same match makes a massive difference over a full season. Always take the best price available to you.",
+     "Never accept downgraded odds that erase the mathematical edge."),
+    ("Ignore social media hype.",
+     "Loud 'guaranteed 100% lock' claims online are marketing traps. In real quantitative analytics, transparency and probability replace hype.",
+     "No sports outcome is ever 100% guaranteed—size every position with humility."),
+    ("Don't confuse a heavy favorite with a sure thing.",
+     "A 1.35 favorite still loses roughly one out of every four matches. Backing heavy favorites at bad prices slowly drains accounts.",
+     "Focus on probability versus price, not team reputation."),
+    ("Stay calm during winning streaks too.",
+     "Overconfidence after five straight wins causes more blown bankrolls than losing streaks. Increasing stakes too fast hands back weeks of careful work.",
+     "Keep your unit size steady whether you are up or down."),
+    ("Time your entries carefully.",
+     "Pre-match pricing sharpens closer to kickoff as lineups and sharp volume enter the market. Watch our injury and steam alerts closely before tip-off.",
+     "Never rush into thin, unverified lines."),
+    ("Understand your real net payout.",
+     "Hidden fees, spreads, or commissions silently eat away small edges. Always check your net return after platform fees before confirming.",
+     "Factor in order-book depth on prediction markets before sizing up."),
+    ("Consistency beats intensity.",
+     "Checking alerts calmly with strict rules beats staring at live scores for twelve hours chasing action.",
+     "Avoid emotional live in-play tilt betting when a pre-match pick falls behind."),
+    ("Know when to pass.",
+     "If a line moves against you while you are opening your app, simply pass and wait for the next opportunity.",
+     "There is always another match tomorrow—never chase a dead price."),
+    ("Read the exact market carefully.",
+     "Full-game moneyline, 1X2 regulation time, and Over/Under totals have completely different settlement rules.",
+     "Verify the exact market label before placing any wager."),
+    ("Small steady gains add up.",
+     "Growing a bankroll slowly without wild swings is quiet and methodical—that is exactly what disciplined quantitative strategy looks like.",
+     "Protect your starting capital above everything else."),
+    ("Long-term survival is the #1 rule.",
+     "You cannot benefit from mathematical edges next month if you bust your bankroll today. Defense always comes before offense.",
+     "Stick strictly to capped stakes, verified odds, and disposable capital only."),
+]
+
+# --- 30 ROTATING EVENING POSITIVE MOTIVATION MESSAGES (20:00 UTC) ---
+EVENING_MOTIVATIONS = [
+    ("You are building something bigger than today.",
+     "Progress rarely looks loud in the moment. Every disciplined choice, every calm decision, and every lesson you absorbed today quietly compounds into the future you are creating. Be proud of showing up with focus—rest well tonight and come back even sharper tomorrow."),
+    ("Protect your peace, fuel your ambition.",
+     "No matter how heavy or busy today felt, you made it through 100% of your toughest moments. Take a deep breath tonight, let go of what you cannot control, and carry only gratitude and quiet confidence into tomorrow."),
+    ("Consistency turns ordinary days into extraordinary results.",
+     "Champions are not built on one lucky night—they are built on calm habits repeated when nobody is watching. Stay patient, stay positive, and trust the work you are putting in every single day."),
+    ("Your mindset is your greatest unfair advantage.",
+     "Anyone can feel confident when everything goes smoothly. True strength shows when you stay grounded, optimistic, and clear-headed through ups and downs. Keep your energy high—good seasons always reward steady minds."),
+    ("Celebrate the small wins tonight.",
+     "Even a 1% improvement in your habits, your patience, or your focus is a real victory. Give yourself credit for growing instead of rushing, and let tonight recharge your batteries completely."),
+    ("A calm mind sees opportunities a stressed mind misses.",
+     "Step back from the noise this evening. Clear thinking, good rest, and positive energy will always take you farther than panic or hurry. You are right on time for your own journey."),
+    ("Setbacks are data, never defeat.",
+     "Every single person you admire has faced red days, slow weeks, and moments of doubt. What separated them was refusing to lose their spirit. Smile tonight—your best chapters are still ahead of you."),
+    ("Energy flows where your focus goes.",
+     "Choose to feed your confidence, your curiosity, and your gratitude tonight. Surround your mind with positive thoughts, let go of today's friction, and wake up tomorrow ready to move with purpose."),
+    ("Discipline is a form of self-respect.",
+     "Every time you stick to your plan and honor your own standards, you prove to yourself that you can be trusted with bigger success. Hold your head high tonight—you are becoming stronger every day."),
+    ("Slow growth is strong growth.",
+     "Trees with the deepest roots never grow overnight. Do not compare your chapter one to someone else's chapter twenty. Keep watering your goals with patience, optimism, and steady effort."),
+    ("Tonight is for recharging, not worrying.",
+     "You do not have to solve the entire year before midnight. Do what you can with heart today, leave the rest for tomorrow's fresh energy, and give yourself permission to enjoy a peaceful evening."),
+    ("Stay hungry, stay humble, stay hopeful.",
+     "Great things happen when preparation meets a positive attitude. Keep learning, keep refining your craft, and never underestimate how quickly your life can elevate when you stay consistent."),
+    ("Your future self is already thanking you.",
+     "Every wise boundary you kept today, every impulsive mistake you avoided, and every skill you sharpened is a gift to your future self. Keep stacking clean days—the momentum is building."),
+    ("Great energy attracts great outcomes.",
+     "Walk into every evening knowing you have the resilience to handle challenges and the vision to build something meaningful. Keep your heart light and your standards high."),
+    ("Tough days build unshakable confidence.",
+     "Smooth seas never made a skilled captain. If today tested your patience, smile anyway—you just gained experience and emotional armor that will pay dividends for years to come."),
+    ("Focus on what is in your hands.",
+     "You cannot control every bounce of the ball or every twist of the day, but you always control your effort, your attitude, and your composure. Master those three and nothing can stop your growth."),
+    ("Keep believing in the quiet work.",
+     "Just because results are still ripening underground does not mean nothing is happening. Stay faithful to your process, stay positive, and give your hard work the time it deserves to bloom."),
+    ("Peace of mind is real wealth.",
+     "Success means so much more when you enjoy the journey without burning yourself out. Take a moment tonight to appreciate how far you have come, who supports you, and everything going right in your life."),
+    ("One focused step beats ten frantic leaps.",
+     "You do not need perfection tonight—just direction and good spirit. Keep moving forward with calm determination, and watch how effortlessly steady steps turn into real milestones."),
+    ("Rise above the noise.",
+     "The world is full of distractions, doubt, and short-term hype. By choosing clarity, patience, and positive energy every single evening, you already stand ahead of the crowd."),
+    ("Believe in your ability to figure things out.",
+     "Think of every problem you once worried about that you eventually overcame. You have always found a way forward, and you will keep finding even better ways ahead. Trust yourself tonight."),
+    ("Good habits are quiet superpowers.",
+     "You do not need bursts of motivation when you carry steady pride in how you show up. Rest well, stay optimistic, and let tomorrow be another brick in the solid foundation you are laying."),
+    ("Gratitude multiplies positive energy.",
+     "Before the night ends, name three things you are grateful for today—big or small. A grateful mind stays resilient, creative, and naturally drawn toward better decisions."),
+    ("Never underestimate a fresh tomorrow.",
+     "Every sunrise brings a clean slate, new opportunities, and another chance to execute at your best. Close today with grace and step into tomorrow with genuine excitement."),
+    ("Strength looks like staying kind to yourself.",
+     "Push yourself to grow, yes—but never tear yourself down for being human. Speak to yourself with encouragement tonight; confidence grows fastest in a supportive environment."),
+    ("Clarity creates courage.",
+     "When you know your goals and respect your limits, fear fades away. Keep your vision crystal clear, keep your heart optimistic, and keep walking boldly toward the life you want."),
+    ("Momentum starts with a single positive choice.",
+     "Even if today felt ordinary, choosing a calm mindset, a good night's sleep, and an optimistic outlook right now shifts your entire week upward. You have everything it takes."),
+    ("Patience and positivity are an unbeatable pair.",
+     "Anyone can rush; very few can stay both ambitious and peaceful at the same time. Master that balance and watch doors open that force could never unlock."),
+    ("You are closer than you think.",
+     "Breakthroughs often arrive right after the quietest stretch of effort. Keep your chin up, keep your standards clean, and never give up on the progress you have already earned."),
+    ("Finish the day with pride and positive fire.",
+     "Another day of learning, growing, and moving forward is in the books. Let tonight fill you with calm strength, fresh inspiration, and total confidence for everything coming next."),
 ]
 
 
@@ -232,7 +370,7 @@ def load_state() -> dict:
         "last_scanned": {},
         "last_odds_scan_ts": "",
         "last_briefing_date": "",
-        "last_recap_date": "",
+        "last_motivation_date": "",
         "daily_credits": {"date": today_utc_str(), "used": 0},
         "sharp_history": {},
         "cached_events": {},
@@ -596,25 +734,51 @@ def send_telegram_message(text: str) -> bool:
         return False
 
 
-def maybe_send_daily_briefing(state: dict) -> None:
+def maybe_send_daily_briefing(state: dict) -> int:
+    """Publishes 1 unique discipline briefing per day at/after 08:00 UTC."""
     if not ENABLE_DAILY_BRIEFING:
-        return
+        return 0
     now = utc_now()
     today = today_utc_str()
     if state.get("last_briefing_date") == today or now.hour < DAILY_BRIEFING_HOUR_UTC:
-        return
+        return 0
     idx = (now.timetuple().tm_yday - 1) % len(DAILY_BRIEFINGS)
     principle, body, reminder = DAILY_BRIEFINGS[idx]
     text = (
         f"☀️ <b>DAILY DISCIPLINE BRIEFING — ValueScan Pro</b>\n\n"
-        f"🧠 <b>Principle:</b> <i>{html.escape(principle)}</i>\n\n"
+        f"🧠 <b>Today's Principle:</b> <i>{html.escape(principle)}</i>\n\n"
         f"{html.escape(body)}\n\n"
         f"🛡️ <b>Risk Reminder:</b> {html.escape(reminder)}\n\n"
-        f"<i>📡 Active Modules: Sharp Steam | Injury Radar | Polymarket Scanner | Stat Model + CLV Tracker</i>"
+        f"<i>📡 Automated scanners are active across Football, NBA, Tennis &amp; Polymarket.</i>"
     )
     if send_telegram_message(text):
         state["last_briefing_date"] = today
-        print(f"[BRIEFING] Published briefing #{idx + 1}.")
+        print(f"[BRIEFING] Published daily briefing #{idx + 1} for {today}.")
+        return 1
+    return 0
+
+
+def maybe_send_evening_motivation(state: dict) -> int:
+    """Publishes 1 unique positive-energy motivation message per day at/after 20:00 UTC."""
+    if not ENABLE_EVENING_MOTIVATION:
+        return 0
+    now = utc_now()
+    today = today_utc_str()
+    if state.get("last_motivation_date") == today or now.hour < EVENING_MOTIVATION_HOUR_UTC:
+        return 0
+    idx = (now.timetuple().tm_yday - 1) % len(EVENING_MOTIVATIONS)
+    headline, message = EVENING_MOTIVATIONS[idx]
+    text = (
+        f"🌙 <b>EVENING POSITIVE BOOST — ValueScan Pro</b>\n\n"
+        f"✨ <b>{html.escape(headline)}</b>\n\n"
+        f"{html.escape(message)}\n\n"
+        f"<i>⚡ Wishing you a peaceful evening, sharp focus, and unstoppable positive energy!</i>"
+    )
+    if send_telegram_message(text):
+        state["last_motivation_date"] = today
+        print(f"[MOTIVATION] Published evening motivation #{idx + 1} for {today}.")
+        return 1
+    return 0
 
 
 def register_open_pick(state: dict, pick_id: str, alert_type: str, sport_key: str,
@@ -911,7 +1075,6 @@ def has_upcoming_events(sport_key: str) -> bool:
 
 
 def build_balanced_queue(active_sports: dict, state: dict) -> list:
-    """Interleaves Football and NBA/Tennis tasks so every scan covers Football."""
     football_tasks = []
     other_tasks = []
     last_scanned = state.get("last_scanned", {})
@@ -933,7 +1096,6 @@ def build_balanced_queue(active_sports: dict, state: dict) -> list:
     football_tasks.sort(key=lambda x: (x[0], x[1]))
     other_tasks.sort(key=lambda x: (x[0], x[1]))
 
-    # Interleave: 2 Football tasks, then 1 NBA/Tennis task, repeating
     queue = []
     fi = oi = 0
     while fi < len(football_tasks) or oi < len(other_tasks):
@@ -1022,16 +1184,38 @@ def update_clv_for_open_picks(state: dict, event_id: str, market_key: str, point
 
 
 # ==========================================================
-# MODULE 2: POLYMARKET VS BOOKMAKERS (0 ODDS API CREDITS)
+# MODULE 2: POLYMARKET VS BOOKMAKERS (STRICT FULL-GAME MONEYLINE)
 # ==========================================================
 POLY_EXCLUDED_KEYWORDS = (
     "champion", "championship", "finals", "mvp", "playoffs", "conference",
     "division", "relegated", "top 4", "award", "rookie", "coach", "draft",
     "series", "advance", "qualify", "ballon", "spread", "o/u", "over/under",
-    "handicap", "1st half", "first half", "quarter", "clean sheet",
-    "both teams", "total goals", "total points", "more than", "at least",
-    "exact score", "half time", "halftime", "1h ",
+    "handicap", "1st half", "2nd half", "first half", "second half",
+    "quarter", "clean sheet", "both teams", "btts", "total goals",
+    "total points", "more than", "at least", "exact score", "half time",
+    "halftime", "win by", "margin", "points", "rebounds", "assists",
+    "threes", "double double", "triple double", "overtime", "odd/even",
+    "corners", "cards", "first to score", "last to score", "correct score",
 )
+
+POLY_SUBMARKET_REGEX = re.compile(
+    r"(\b[1-4]q\b|\b[1-2]h\b|\bq[1-4]\b|\bh[1-2]\b|[+-]\s*\d+(\.\d+)?|\bo/u\b|\bover\s+\d|\bunder\s+\d)",
+    re.IGNORECASE,
+)
+
+
+def is_clean_full_game_polymarket(pm: dict) -> bool:
+    """Rejects spreads, totals, 1H/2H, quarters, props, and futures markets."""
+    smt = (pm.get("sports_market_type") or "").strip().lower()
+    if smt and smt != "moneyline":
+        return False
+
+    full_text = f"{pm['title']} {pm['question']} {pm['group_title']} {pm['slug']}".lower()
+    if any(bad in full_text for bad in POLY_EXCLUDED_KEYWORDS):
+        return False
+    if POLY_SUBMARKET_REGEX.search(full_text):
+        return False
+    return True
 
 
 def fetch_polymarket_sports_markets() -> list:
@@ -1058,6 +1242,8 @@ def fetch_polymarket_sports_markets() -> list:
                     mid = str(m.get("id", ""))
                     if not mid or mid in seen_ids or m.get("closed"):
                         continue
+                    if m.get("acceptingOrders") is False:
+                        continue
                     liq = float(m.get("liquidityNum") or m.get("liquidity") or 0)
                     if liq < POLY_MIN_LIQUIDITY:
                         continue
@@ -1073,15 +1259,27 @@ def fetch_polymarket_sports_markets() -> list:
                                 parsed[str(o_name)] = p_val
                         except (ValueError, TypeError):
                             continue
-                    if len(parsed) >= 2:
-                        seen_ids.add(mid)
-                        markets_out.append({
-                            "id": mid,
-                            "title": ev_title,
-                            "question": m.get("question", ev_title),
-                            "liquidity": liq,
-                            "prices": parsed,
-                        })
+                    if len(parsed) != len(outcomes):
+                        continue
+                    # Sanity check on price sum for a valid 2-outcome order book
+                    if len(parsed) == 2 and not (0.94 <= sum(parsed.values()) <= 1.08):
+                        continue
+
+                    item = {
+                        "id": mid,
+                        "title": ev_title,
+                        "question": m.get("question") or ev_title,
+                        "group_title": m.get("groupItemTitle") or "",
+                        "slug": m.get("slug") or "",
+                        "sports_market_type": m.get("sportsMarketType") or "",
+                        "liquidity": liq,
+                        "prices": parsed,
+                    }
+                    if not is_clean_full_game_polymarket(item):
+                        continue
+
+                    seen_ids.add(mid)
+                    markets_out.append(item)
         except requests.RequestException:
             continue
     return markets_out
@@ -1115,42 +1313,67 @@ def run_polymarket_scanner(state: dict) -> int:
         is_two_way_sport = len(true_probs) == 2
         min_prob_req = MIN_TRUE_PROB_2WAY if is_two_way_sport else MIN_TRUE_PROB_3WAY
 
+        # Collect valid full-game candidates, then keep ONLY the most liquid market per match/side
+        best_two_way_pm = None
+        best_yesno_by_side = {}
+
         for pm in poly_markets:
-            title_low = pm["title"].lower()
-            q_low = pm["question"].lower()
-            combined_low = f"{title_low} {q_low}"
-
-            if any(bad in combined_low for bad in POLY_EXCLUDED_KEYWORDS):
-                continue
-
             if not (text_mentions_team(pm["title"], home) and text_mentions_team(pm["title"], away)):
                 continue
 
-            poly_team_probs = {}
             outcomes_lower = {k.strip().lower(): v for k, v in pm["prices"].items()}
+            q_low = pm["question"].lower()
 
-            if len(pm["prices"]) == 2 and "yes" not in outcomes_lower:
+            # Case 1: Clean 2-way full-game Moneyline (e.g. ["Hornets", "Raptors"])
+            if is_two_way_sport and len(pm["prices"]) == 2 and "yes" not in outcomes_lower:
+                poly_team_probs = {}
                 for outcome_label, poly_p in pm["prices"].items():
                     if teams_match(outcome_label, home):
                         poly_team_probs[home] = poly_p
                     elif teams_match(outcome_label, away):
                         poly_team_probs[away] = poly_p
+                if len(poly_team_probs) == 2:
+                    if best_two_way_pm is None or pm["liquidity"] > best_two_way_pm[0]["liquidity"]:
+                        best_two_way_pm = (pm, poly_team_probs)
 
-            elif "yes" in outcomes_lower and "win" in q_low and "draw" not in q_low:
+            # Case 2: Soccer Yes/No full-game win market ("Will Arsenal win ...?")
+            elif not is_two_way_sport and "yes" in outcomes_lower and "win" in q_low and "draw" not in q_low:
                 mentions_h = text_mentions_team(pm["question"], home)
                 mentions_a = text_mentions_team(pm["question"], away)
+                target_side = None
                 if mentions_h and not mentions_a:
-                    poly_team_probs[home] = outcomes_lower["yes"]
+                    target_side = home
                 elif mentions_a and not mentions_h:
-                    poly_team_probs[away] = outcomes_lower["yes"]
+                    target_side = away
+                if target_side:
+                    prev = best_yesno_by_side.get(target_side)
+                    if prev is None or pm["liquidity"] > prev[0]["liquidity"]:
+                        best_yesno_by_side[target_side] = (pm, {target_side: outcomes_lower["yes"]})
 
-            if not poly_team_probs:
+        selected_entries = []
+        if best_two_way_pm:
+            selected_entries.append(best_two_way_pm)
+        else:
+            selected_entries.extend(best_yesno_by_side.values())
+
+        for pm, poly_team_probs in selected_entries:
+            # Sanity guard: reject any market diverging >12% from sharp probability
+            # (protects against unmatched sub-markets, live/postponed games, or wrong rules)
+            divergent = False
+            for side, poly_p in poly_team_probs.items():
+                sp = true_probs.get(side)
+                if sp and abs(poly_p - sp) > POLY_MAX_PROB_DIVERGENCE:
+                    divergent = True
+                    break
+            if divergent:
                 continue
 
             matched_markets += 1
+            market_label = pm["question"]
 
-            # 1) Cross-Market Arbitrage (clean 2-way sports)
+            # 1) Cross-Market Arbitrage (only 1 best direction per match, clean 2-way full-game)
             if is_two_way_sport and len(poly_team_probs) == 2:
+                best_arb_dir = None
                 for side_a, side_b in [(home, away), (away, home)]:
                     if side_a not in poly_team_probs or side_b not in best_book_odds:
                         continue
@@ -1159,27 +1382,38 @@ def run_polymarket_scanner(state: dict) -> int:
                     inv_sum = (1.0 / poly_odd) + (1.0 / book_odd)
                     if inv_sum < 1.0:
                         profit_pct = (1.0 / inv_sum) - 1.0
-                        arb_key = f"POLYARB|{eid}|{side_a}"
-                        if MIN_ARB_PROFIT <= profit_pct <= MAX_ARB_PROFIT and arb_key not in state["sent_alerts"]:
-                            s1 = round(EXAMPLE_BUDGET * ((1.0 / poly_odd) / inv_sum), 2)
-                            s2 = round(EXAMPLE_BUDGET * ((1.0 / book_odd) / inv_sum), 2)
-                            profit_usd = round((EXAMPLE_BUDGET / inv_sum) - EXAMPLE_BUDGET, 2)
-                            text = (
-                                f"🌐 <b>POLYMARKET × BOOKMAKER ARBITRAGE (+{profit_pct*100:.2f}%)</b>\n\n"
-                                f"🏆 <b>Tournament:</b> {html.escape(ev['tournament'])}\n"
-                                f"🏟️ <b>Match:</b> {html.escape(home)} vs {html.escape(away)}\n"
-                                f"🕒 <b>Kickoff:</b> {html.escape(kickoff_str)}\n\n"
-                                f"📌 <b>LEG 1 (Polymarket):</b> {html.escape(side_a)} @ <code>{poly_odd:.2f}</code> "
-                                f"({poly_team_probs[side_a]*100:.1f}¢) | 💵 <code>{format_money(s1)}</code>\n"
-                                f"📌 <b>LEG 2 (Sportsbook):</b> {html.escape(side_b)} @ <code>{book_odd:.2f}</code> "
-                                f"| 💵 <code>{format_money(s2)}</code>\n\n"
-                                f"💰 <b>Est. Locked Profit (per {format_money(EXAMPLE_BUDGET)}):</b> <b>+{format_money(profit_usd)}</b>\n"
-                                f"💧 <b>Polymarket Liquidity:</b> ${pm['liquidity']:,.0f}\n"
-                                f"<i>⚠️ Verify order-book depth and settlement rules before executing.</i>"
-                            )
-                            if send_telegram_message(text):
-                                state["sent_alerts"][arb_key] = utc_now().isoformat()
-                                sent += 1
+                        if MIN_ARB_PROFIT <= profit_pct <= MAX_ARB_PROFIT:
+                            if best_arb_dir is None or profit_pct > best_arb_dir["profit_pct"]:
+                                best_arb_dir = {
+                                    "side_a": side_a, "side_b": side_b,
+                                    "poly_odd": poly_odd, "poly_p": poly_team_probs[side_a],
+                                    "book_odd": book_odd, "inv_sum": inv_sum,
+                                    "profit_pct": profit_pct,
+                                }
+                if best_arb_dir:
+                    arb_key = f"POLYARB|{eid}"
+                    if arb_key not in state["sent_alerts"]:
+                        inv_sum = best_arb_dir["inv_sum"]
+                        s1 = round(EXAMPLE_BUDGET * ((1.0 / best_arb_dir["poly_odd"]) / inv_sum), 2)
+                        s2 = round(EXAMPLE_BUDGET * ((1.0 / best_arb_dir["book_odd"]) / inv_sum), 2)
+                        profit_usd = round((EXAMPLE_BUDGET / inv_sum) - EXAMPLE_BUDGET, 2)
+                        text = (
+                            f"🌐 <b>POLYMARKET × BOOKMAKER ARBITRAGE (+{best_arb_dir['profit_pct']*100:.2f}%)</b>\n\n"
+                            f"🏆 <b>Tournament:</b> {html.escape(ev['tournament'])}\n"
+                            f"🏟️ <b>Match:</b> {html.escape(home)} vs {html.escape(away)}\n"
+                            f"📂 <b>Polymarket Market:</b> {html.escape(market_label)}\n"
+                            f"🕒 <b>Kickoff:</b> {html.escape(kickoff_str)}\n\n"
+                            f"📌 <b>LEG 1 (Polymarket):</b> {html.escape(best_arb_dir['side_a'])} @ <code>{best_arb_dir['poly_odd']:.2f}</code> "
+                            f"({best_arb_dir['poly_p']*100:.1f}¢) | 💵 <code>{format_money(s1)}</code>\n"
+                            f"📌 <b>LEG 2 (Sportsbook):</b> {html.escape(best_arb_dir['side_b'])} @ <code>{best_arb_dir['book_odd']:.2f}</code> "
+                            f"| 💵 <code>{format_money(s2)}</code>\n\n"
+                            f"💰 <b>Est. Locked Profit (per {format_money(EXAMPLE_BUDGET)}):</b> <b>+{format_money(profit_usd)}</b>\n"
+                            f"💧 <b>Polymarket Liquidity:</b> ${pm['liquidity']:,.0f}\n"
+                            f"<i>⚠️ Confirm full-game Moneyline rules &amp; live order-book depth before executing.</i>"
+                        )
+                        if send_telegram_message(text):
+                            state["sent_alerts"][arb_key] = utc_now().isoformat()
+                            sent += 1
 
             # 2) Cross-Market +EV on Polymarket vs Sharp Fair Value
             for team_side, poly_p in poly_team_probs.items():
@@ -1202,6 +1436,7 @@ def run_polymarket_scanner(state: dict) -> int:
                         f"💎 <b>POLYMARKET VALUE GAP (+{edge*100:.2f}% EV)</b>\n\n"
                         f"🏆 <b>Tournament:</b> {html.escape(ev['tournament'])}\n"
                         f"🏟️ <b>Match:</b> {html.escape(home)} vs {html.escape(away)}\n"
+                        f"📂 <b>Polymarket Market:</b> {html.escape(market_label)}\n"
                         f"🕒 <b>Kickoff:</b> {html.escape(kickoff_str)}\n\n"
                         f"🎯 <b>BUY ON POLYMARKET:</b> {html.escape(team_side)}\n"
                         f"📈 <b>Polymarket Price:</b> <code>{poly_p*100:.1f}¢</code> (Implied Odd: <code>{poly_odd:.2f}</code>)\n"
@@ -1224,7 +1459,7 @@ def run_polymarket_scanner(state: dict) -> int:
         f"(poly={best_poly_edge['poly_p']*100:.1f}¢ vs sharp={best_poly_edge['sharp_p']*100:.1f}%, edge={best_poly_edge['edge']*100:+.2f}%)"
         if best_poly_edge else "None"
     )
-    print(f"[POLYMARKET] Loaded: {len(poly_markets)} | Matched markets: {matched_markets} | Best Poly edge: {best_p_str} | Alerts: {sent}")
+    print(f"[POLYMARKET] Clean full-game markets: {len(poly_markets)} | Matched: {matched_markets} | Best Poly edge: {best_p_str} | Alerts: {sent}")
     return sent
 
 
@@ -1700,13 +1935,13 @@ def main() -> None:
     print(f"=== ValueScan Pro Run Started ({utc_now().strftime('%Y-%m-%d %H:%M UTC')}) ===")
     state = load_state()
 
-    maybe_send_daily_briefing(state)
-
     total_alerts = 0
-    total_alerts += run_auto_grading(state)          # 0 Odds API credits
-    total_alerts += run_nba_injury_radar(state)      # 0 Odds API credits
-    total_alerts += run_odds_and_model_scan(state)   # Balanced Football + NBA (5 credits/scan)
-    total_alerts += run_polymarket_scanner(state)    # 0 Odds API credits
+    total_alerts += maybe_send_daily_briefing(state)      # 08:00 UTC (once/day)
+    total_alerts += maybe_send_evening_motivation(state)  # 20:00 UTC (once/day)
+    total_alerts += run_auto_grading(state)               # 0 Odds API credits
+    total_alerts += run_nba_injury_radar(state)           # 0 Odds API credits
+    total_alerts += run_odds_and_model_scan(state)        # Balanced Football + NBA (5 credits/scan)
+    total_alerts += run_polymarket_scanner(state)         # 0 Odds API credits (Strict Moneyline)
 
     save_state(state)
     print(f"=== Run Complete | Total messages published: {total_alerts} ===")
