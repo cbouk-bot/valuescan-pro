@@ -12,9 +12,9 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 # ==========================================================
-# VALUESCAN PRO v2 — ULTIMATE 3-IN-1 ENGINE
-# 1. Sharp Money (Steam) + Real-Time NBA Injury Radar
-# 2. Polymarket vs Bookmakers (Cross-Market Arb & +EV)
+# VALUESCAN PRO v2.1 — FIXED 3-IN-1 ENGINE
+# 1. Sharp Money (Steam) + Real-Time NBA Injury Radar (ESPN fixed)
+# 2. Polymarket vs Bookmakers (Nickname + Yes/No Soccer matching fixed)
 # 3. Bottom-Up Statistical Model (Poisson/NBA) + Auto Grading & CLV
 # ==========================================================
 
@@ -38,32 +38,32 @@ ENABLE_AUTO_GRADING = True
 ENABLE_DAILY_BRIEFING = True
 
 # --- THRESHOLDS: ARBITRAGE & +EV ---
-MIN_ARB_PROFIT = 0.006         # +0.6% minimum locked profit
+MIN_ARB_PROFIT = 0.005         # +0.5% minimum locked profit
 MAX_ARB_PROFIT = 0.12          # +12.0% cap (filters pricing errors)
 
-MIN_TRUE_PROB = 0.45           # Minimum 45% true win probability
+MIN_TRUE_PROB = 0.44           # Minimum 44% true win probability
 MIN_ODD = 1.30                 # Minimum decimal odds
-MAX_ODD = 2.40                 # Maximum decimal odds
-MIN_EV = 0.008                 # +0.8% minimum edge vs sharp/consensus
+MAX_ODD = 2.45                 # Maximum decimal odds
+MIN_EV = 0.004                 # +0.4% minimum edge vs sharp/consensus
 MAX_EV = 0.12                  # +12.0% outlier cap
 KELLY_FRACTION = 0.125         # 1/8 Kelly
 MAX_STAKE_PCT = 1.5            # Hard cap: 1.5% max per pick
 
 # --- THRESHOLDS: SHARP STEAM (LINE MOVEMENT) ---
-SHARP_STEAM_MIN_PROB_JUMP = 0.035  # +3.5% implied prob jump on sharp book between scans
+SHARP_STEAM_MIN_PROB_JUMP = 0.030  # +3.0% implied prob jump on sharp book between scans
 SHARP_STEAM_MIN_LAG_EV = -0.005    # Soft book must still offer near/above new fair value
 
 # --- THRESHOLDS: POLYMARKET CROSS-MARKET ---
 POLY_MIN_LIQUIDITY = 5000.0    # Ignore illiquid markets (< $5,000 liquidity)
-POLY_MIN_EDGE = 0.035          # +3.5% minimum edge vs sharp fair value
+POLY_MIN_EDGE = 0.025          # +2.5% minimum edge vs sharp fair value
 POLY_MAX_EDGE = 0.20           # Cap to avoid mismatched/stale markets
 
 # --- THRESHOLDS: STATISTICAL MODEL (BOTTOM-UP) ---
-MODEL_MIN_EDGE = 0.045         # Model prob must beat bookmaker implied prob by >= +4.5%
-MODEL_MIN_PROB = 0.52          # Only back statistically favored sides (>= 52%)
+MODEL_MIN_EDGE = 0.030         # Model prob must beat bookmaker implied prob by >= +3.0%
+MODEL_MIN_PROB = 0.50          # Only back statistically favored sides (>= 50%)
 MODEL_MIN_ODD = 1.45
 MODEL_MAX_ODD = 2.35
-MODEL_MAX_SHARP_GAP = 0.08     # Sanity guard: don't diverge >8% from sharp market
+MODEL_MAX_SHARP_GAP = 0.12     # Sanity guard: don't diverge >12% from sharp market
 
 # --- MARKET CONSENSUS GUARDRAILS ---
 MIN_BOOKMAKERS_CONSENSUS = 3
@@ -162,14 +162,24 @@ SPORT_CONFIG = {
 # --- QUOTA PACING (SPREADS 15 CREDITS SMOOTHLY OVER 24 HOURS) ---
 DAILY_CREDIT_LIMIT = 15
 MAX_CREDITS_PER_RUN = 3
-ODDS_SCAN_COOLDOWN_MINUTES = 165   # ~1 paid odds scan every 3h -> 5 scans x 3 = 15/day
+ODDS_SCAN_COOLDOWN_MINUTES = 165
 MIN_MONTHLY_RESERVE = 10
 MAX_HOURS_AHEAD = 36
 DAILY_BRIEFING_HOUR_UTC = 8
 
 STATE_FILE = "state.json"
 CSV_FILE = "bet_history.csv"
-HTTP_HEADERS = {"User-Agent": "ValueScanPro/2.0 (Quantitative Analytics Bot)"}
+
+# Standard browser headers so ESPN does not return HTTP 403
+HTTP_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+}
 
 DAILY_BRIEFINGS = [
     ("Beat the closing line, not just one game.",
@@ -215,10 +225,10 @@ def load_state() -> dict:
         "last_briefing_date": "",
         "last_recap_date": "",
         "daily_credits": {"date": today_utc_str(), "used": 0},
-        "sharp_history": {},          # Tracks sharp market movement (Steam)
-        "cached_events": {},          # Reused by Polymarket between odds scans
-        "open_picks": {},             # Pending picks for auto-grading & CLV
-        "known_injuries": {},         # Baseline NBA injury status to detect NEW changes
+        "sharp_history": {},
+        "cached_events": {},
+        "open_picks": {},
+        "known_injuries": {},
         "injuries_initialized": False,
         "stats": {"wins": 0, "losses": 0, "pushes": 0, "units": 0.0, "clv_sum": 0.0, "clv_count": 0},
     }
@@ -253,7 +263,6 @@ def prune_state(state: dict) -> None:
                 continue
         state[key_name] = cleaned
 
-    # Prune cached events older than 12h
     cleaned_cache = {}
     cutoff_12h = now - timedelta(hours=12)
     for eid, ev in state.get("cached_events", {}).items():
@@ -307,11 +316,9 @@ def update_csv_result(pick_id: str, result: str, pnl_units: float, clv_pct) -> N
     try:
         with open(CSV_FILE, "r", newline="", encoding="utf-8") as f:
             rows = list(csv.reader(f))
-        if not rows:
+        if not rows or "pick_id" not in rows[0]:
             return
         header = rows[0]
-        if "pick_id" not in header:
-            return
         id_idx = header.index("pick_id")
         res_idx = header.index("result")
         pnl_idx = header.index("pnl_units")
@@ -333,11 +340,46 @@ def update_csv_result(pick_id: str, result: str, pnl_units: float, clv_pct) -> N
 
 
 # ==========================================================
-# STRING NORMALIZATION & MATCHING HELPERS
+# STRING NORMALIZATION & SMART TEAM ALIAS MATCHING
 # ==========================================================
 NOISE_TOKENS = {
     "fc", "cf", "sc", "ac", "afc", "bk", "fk", "sk", "sv", "vfl", "vfb",
     "as", "us", "ss", "rc", "ud", "cd", "sd", "ca", "ec", "se", "cr", "the", "de",
+}
+
+GENERIC_LAST_TOKENS = {
+    "united", "city", "real", "athletic", "sporting", "madrid", "milan", "inter",
+    "paris", "saint", "germain", "ham", "palace", "forest", "villa", "albion",
+    "wanderers", "rovers", "hotspur", "county", "town", "state", "club", "team",
+}
+
+SPECIAL_ALIASES = {
+    "manchester city": ["man city", "manchester city"],
+    "manchester united": ["man united", "man utd", "manchester united"],
+    "tottenham hotspur": ["tottenham", "spurs"],
+    "wolverhampton wanderers": ["wolves", "wolverhampton"],
+    "nottingham forest": ["nottingham forest", "forest"],
+    "crystal palace": ["crystal palace"],
+    "west ham united": ["west ham"],
+    "aston villa": ["aston villa"],
+    "newcastle united": ["newcastle"],
+    "brighton and hove albion": ["brighton"],
+    "paris saint germain": ["psg", "paris saint germain", "paris sg"],
+    "atletico madrid": ["atletico madrid", "atletico"],
+    "real madrid": ["real madrid"],
+    "inter milan": ["inter milan", "inter"],
+    "internazionale": ["inter milan", "inter"],
+    "ac milan": ["ac milan"],
+    "bayern munich": ["bayern munich", "bayern"],
+    "borussia dortmund": ["dortmund", "borussia dortmund"],
+    "portland trail blazers": ["trail blazers", "blazers"],
+    "philadelphia 76ers": ["76ers", "sixers"],
+    "los angeles lakers": ["lakers", "la lakers"],
+    "los angeles clippers": ["clippers", "la clippers"],
+    "oklahoma city thunder": ["thunder", "okc"],
+    "golden state warriors": ["warriors"],
+    "new york knicks": ["knicks"],
+    "san antonio spurs": ["spurs"],
 }
 
 
@@ -347,6 +389,34 @@ def normalize_team(name: str) -> str:
     return " ".join(tokens)
 
 
+def get_team_aliases(team_name: str) -> list:
+    norm = normalize_team(team_name)
+    if not norm:
+        return []
+    aliases = [norm]
+    if norm in SPECIAL_ALIASES:
+        aliases.extend(SPECIAL_ALIASES[norm])
+    tokens = norm.split()
+    # Add franchise/club nickname (e.g. "Charlotte Hornets" -> "hornets")
+    if len(tokens) >= 2 and len(tokens[-1]) >= 4 and tokens[-1] not in GENERIC_LAST_TOKENS:
+        aliases.append(tokens[-1])
+    if len(tokens) >= 2 and len(tokens[0]) >= 5 and tokens[0] not in {
+        "north", "south", "west", "east", "new", "san", "los", "las", "real",
+        "manchester", "inter", "atletico", "sporting", "athletic", "royal", "stade",
+    }:
+        aliases.append(tokens[0])
+    # Deduplicate preserving order
+    return list(dict.fromkeys(aliases))
+
+
+def text_mentions_team(text: str, team_name: str) -> bool:
+    norm_text = f" {normalize_team(text)} "
+    for alias in get_team_aliases(team_name):
+        if re.search(rf"\b{re.escape(alias)}\b", norm_text):
+            return True
+    return False
+
+
 def teams_match(name_a: str, name_b: str) -> bool:
     a = normalize_team(name_a)
     b = normalize_team(name_b)
@@ -354,13 +424,16 @@ def teams_match(name_a: str, name_b: str) -> bool:
         return False
     if a == b:
         return True
-    # Avoid confusing Manchester United vs Manchester City
     if ("united" in a and "city" in b) or ("city" in a and "united" in b):
-        return False
-    if ("inter" in a and "milan" in b and "inter" not in b) or ("inter" in b and "milan" in a and "inter" not in a):
         return False
     if ("atletico" in a and "real" in b) or ("real" in a and "atletico" in b):
         return False
+    if ("lakers" in a and "clippers" in b) or ("clippers" in a and "lakers" in b):
+        return False
+    aliases_a = set(get_team_aliases(name_a))
+    aliases_b = set(get_team_aliases(name_b))
+    if aliases_a & aliases_b:
+        return True
     if len(a) >= 5 and len(b) >= 5 and (a in b or b in a):
         return True
     return difflib.SequenceMatcher(None, a, b).ratio() >= 0.78
@@ -451,10 +524,6 @@ def poisson_football_probs(home_xg: float, away_xg: float, max_goals: int = 8) -
 
 
 def nba_net_rating_prob(home_diff: float, away_diff: float) -> tuple:
-    """
-    Estimates NBA win probability from per-game point differential + ~2.8 pt home-court edge.
-    Logistic scale 6.5 pts closely tracks historical NBA spread-to-win-probability curves.
-    """
     expected_margin = (home_diff - away_diff) + 2.8
     p_home = 1.0 / (1.0 + math.exp(-expected_margin / 6.5))
     return p_home, 1.0 - p_home
@@ -481,8 +550,8 @@ def parse_kickoff(commence_time: str):
 def format_outcome_label(market_key: str, name: str, home_team: str, away_team: str, point=None) -> str:
     if market_key == "totals":
         pt_str = f"{point:g}" if point is not None else ""
-        unit = "Points" if "NBA" in f"{home_team}{away_team}" else "Goals/Pts"
-        return f"{name} {pt_str} ({unit})".strip()
+        unit = "Points" if (point is not None and point >= 20) else "Goals"
+        return f"{name} {pt_str} {unit}".strip()
     if name.strip().lower() == "draw":
         return "Draw (X)"
     if name == home_team:
@@ -572,7 +641,6 @@ def register_open_pick(state: dict, pick_id: str, alert_type: str, sport_key: st
 # MODULE 1B: ESPN NBA INJURY RADAR (0 ODDS API CREDITS)
 # ==========================================================
 def fetch_espn_nba_today_teams() -> dict:
-    """Returns mapping of normalized team name -> match description for NBA games today/tomorrow."""
     teams_playing = {}
     for offset in (0, 1):
         date_str = (utc_now() + timedelta(days=offset)).strftime("%Y%m%d")
@@ -633,7 +701,6 @@ def run_nba_injury_radar(state: dict) -> int:
             prev_status = known.get(player_id)
             known[player_id] = status
 
-            # Only alert after baseline initialization, when status escalates to Out / Doubtful
             if not initialized:
                 continue
             if status.lower() in ("out", "doubtful") and prev_status != status:
@@ -646,7 +713,7 @@ def run_nba_injury_radar(state: dict) -> int:
     state["known_injuries"] = known
     if not initialized:
         state["injuries_initialized"] = True
-        print(f"[INJURY RADAR] Baseline initialized with {len(known)} NBA injury records (no spam).")
+        print(f"[INJURY RADAR] Baseline initialized with {len(known)} NBA injury records ({len(playing_teams)} teams playing soon).")
         return 0
 
     sent = 0
@@ -673,14 +740,15 @@ def run_nba_injury_radar(state: dict) -> int:
 # MODULE 3A: FREE STATISTICAL DATA (ESPN STANDINGS -> POISSON / NBA)
 # ==========================================================
 def fetch_espn_football_ratings(espn_league: str) -> dict:
-    """Returns team attack/defense goal averages & league average from ESPN standings (0 credits)."""
     url = f"https://site.api.espn.com/apis/v2/sports/soccer/{espn_league}/standings"
     try:
         resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
         if resp.status_code != 200:
+            print(f"[STAT MODEL] ESPN soccer/{espn_league} standings HTTP {resp.status_code}")
             return {}
         data = resp.json()
-    except requests.RequestException:
+    except requests.RequestException as exc:
+        print(f"[STAT MODEL] ESPN soccer/{espn_league} error: {exc}")
         return {}
 
     teams = {}
@@ -703,18 +771,20 @@ def fetch_espn_football_ratings(espn_league: str) -> dict:
     if total_games <= 0 or not teams:
         return {}
     league_avg = max(total_goals / total_games, 0.8)
+    print(f"[STAT MODEL] Loaded {len(teams)} teams for {espn_league} (avg {league_avg:.2f} goals/team).")
     return {"league_avg": league_avg, "teams": teams}
 
 
 def fetch_espn_nba_ratings() -> dict:
-    """Returns per-game point differential for NBA teams from ESPN standings (0 credits)."""
     url = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
     try:
         resp = requests.get(url, headers=HTTP_HEADERS, timeout=15)
         if resp.status_code != 200:
+            print(f"[STAT MODEL] ESPN NBA standings HTTP {resp.status_code}")
             return {}
         data = resp.json()
-    except requests.RequestException:
+    except requests.RequestException as exc:
+        print(f"[STAT MODEL] ESPN NBA error: {exc}")
         return {}
 
     teams = {}
@@ -736,6 +806,8 @@ def fetch_espn_nba_ratings() -> dict:
                 pa = float(stat_map.get("pointsAgainst", 0))
                 diff = (pf - pa) / gp if (pf and pa) else ((wins / gp) - 0.5) * 18.0
             teams[team_name] = {"gp": gp, "diff": diff, "win_pct": wins / gp}
+
+    print(f"[STAT MODEL] Loaded {len(teams)} NBA team ratings.")
     return teams
 
 
@@ -899,16 +971,25 @@ def update_clv_for_open_picks(state: dict, event_id: str, market_key: str, point
 
 
 # ==========================================================
-# MODULE 2: POLYMARKET VS BOOKMAKERS (0 ODDS API CREDITS)
+# MODULE 2: POLYMARKET VS BOOKMAKERS (FIXED ALIAS + YES/NO MATCHING)
 # ==========================================================
+POLY_EXCLUDED_KEYWORDS = (
+    "champion", "championship", "finals", "mvp", "playoffs", "conference",
+    "division", "relegated", "top 4", "award", "rookie", "coach", "draft",
+    "series", "advance", "qualify", "ballon", "spread", "o/u", "over/under",
+    "handicap", "1st half", "first half", "quarter", "clean sheet",
+    "both teams", "total goals", "total points", "more than", "at least",
+    "exact score", "half time", "halftime", "1h ",
+)
+
+
 def fetch_polymarket_sports_markets() -> list:
-    """Fetches active liquid Polymarket markets via free public Gamma API."""
     markets_out = []
     seen_ids = set()
     queries = [
-        {"active": "true", "closed": "false", "limit": 100, "tag_slug": "sports"},
         {"active": "true", "closed": "false", "limit": 100, "tag_slug": "nba"},
         {"active": "true", "closed": "false", "limit": 100, "tag_slug": "soccer"},
+        {"active": "true", "closed": "false", "limit": 100, "tag_slug": "sports"},
     ]
     for params in queries:
         try:
@@ -964,7 +1045,8 @@ def run_polymarket_scanner(state: dict) -> int:
         return 0
 
     poly_markets = fetch_polymarket_sports_markets()
-    print(f"[POLYMARKET] Loaded {len(poly_markets)} liquid sports markets (>= ${POLY_MIN_LIQUIDITY:,.0f}).")
+    matched_markets = 0
+    best_poly_edge = None
     sent = 0
 
     for eid, ev in cached_events.items():
@@ -974,62 +1056,80 @@ def run_polymarket_scanner(state: dict) -> int:
         best_book_odds = ev.get("h2h_best_odds", {})
         if not true_probs or not best_book_odds:
             continue
-
         kickoff_str = parse_kickoff(ev.get("commence_time", ""))
         if not kickoff_str:
             continue
 
+        is_two_way_sport = len(true_probs) == 2
+
         for pm in poly_markets:
-            combined_text = f"{pm['title']} {pm['question']}"
-            # Require both teams to appear in the Polymarket event/question
-            if not (normalize_team(home) in normalize_team(combined_text) and
-                    normalize_team(away) in normalize_team(combined_text)):
+            title_low = pm["title"].lower()
+            q_low = pm["question"].lower()
+            combined_low = f"{title_low} {q_low}"
+
+            if any(bad in combined_low for bad in POLY_EXCLUDED_KEYWORDS):
                 continue
 
-            # Only compare clean 2-way match winner markets (Team A vs Team B)
-            if len(pm["prices"]) != 2:
+            # Require both teams to appear in the Polymarket event title (e.g. "Hornets vs. Raptors")
+            if not (text_mentions_team(pm["title"], home) and text_mentions_team(pm["title"], away)):
                 continue
 
             poly_team_probs = {}
-            for outcome_label, poly_p in pm["prices"].items():
-                if teams_match(outcome_label, home):
-                    poly_team_probs[home] = poly_p
-                elif teams_match(outcome_label, away):
-                    poly_team_probs[away] = poly_p
+            outcomes_lower = {k.strip().lower(): v for k, v in pm["prices"].items()}
 
-            if len(poly_team_probs) != 2:
+            # Case 1: Direct 2-way match winner market (e.g. ["Hornets", "Raptors"])
+            if len(pm["prices"]) == 2 and "yes" not in outcomes_lower:
+                for outcome_label, poly_p in pm["prices"].items():
+                    if teams_match(outcome_label, home):
+                        poly_team_probs[home] = poly_p
+                    elif teams_match(outcome_label, away):
+                        poly_team_probs[away] = poly_p
+
+            # Case 2: Soccer Yes/No market ("Will Arsenal win on ...?")
+            elif "yes" in outcomes_lower and "win" in q_low and "draw" not in q_low:
+                mentions_h = text_mentions_team(pm["question"], home)
+                mentions_a = text_mentions_team(pm["question"], away)
+                if mentions_h and not mentions_a:
+                    poly_team_probs[home] = outcomes_lower["yes"]
+                elif mentions_a and not mentions_h:
+                    poly_team_probs[away] = outcomes_lower["yes"]
+
+            if not poly_team_probs:
                 continue
 
-            # 1) Cross-Market Arbitrage: Polymarket one side + Bookmaker other side
-            for side_a, side_b in [(home, away), (away, home)]:
-                if side_a not in poly_team_probs or side_b not in best_book_odds:
-                    continue
-                poly_odd = round(1.0 / poly_team_probs[side_a], 3)
-                book_odd = best_book_odds[side_b]
-                inv_sum = (1.0 / poly_odd) + (1.0 / book_odd)
-                if inv_sum < 1.0:
-                    profit_pct = (1.0 / inv_sum) - 1.0
-                    arb_key = f"POLYARB|{eid}|{side_a}"
-                    if MIN_ARB_PROFIT <= profit_pct <= MAX_ARB_PROFIT and arb_key not in state["sent_alerts"]:
-                        s1 = round(EXAMPLE_BUDGET * ((1.0 / poly_odd) / inv_sum), 2)
-                        s2 = round(EXAMPLE_BUDGET * ((1.0 / book_odd) / inv_sum), 2)
-                        profit_usd = round((EXAMPLE_BUDGET / inv_sum) - EXAMPLE_BUDGET, 2)
-                        text = (
-                            f"🌐 <b>POLYMARKET × BOOKMAKER ARBITRAGE (+{profit_pct*100:.2f}%)</b>\n\n"
-                            f"🏆 <b>Tournament:</b> {html.escape(ev['tournament'])}\n"
-                            f"🏟️ <b>Match:</b> {html.escape(home)} vs {html.escape(away)}\n"
-                            f"🕒 <b>Kickoff:</b> {html.escape(kickoff_str)}\n\n"
-                            f"📌 <b>LEG 1 (Polymarket):</b> {html.escape(side_a)} @ <code>{poly_odd:.2f}</code> "
-                            f"({poly_team_probs[side_a]*100:.1f}¢) | 💵 <code>{format_money(s1)}</code>\n"
-                            f"📌 <b>LEG 2 (Sportsbook):</b> {html.escape(side_b)} @ <code>{book_odd:.2f}</code> "
-                            f"| 💵 <code>{format_money(s2)}</code>\n\n"
-                            f"💰 <b>Est. Locked Profit (per {format_money(EXAMPLE_BUDGET)}):</b> <b>+{format_money(profit_usd)}</b>\n"
-                            f"💧 <b>Polymarket Liquidity:</b> ${pm['liquidity']:,.0f}\n"
-                            f"<i>⚠️ Verify order-book depth and exact settlement rules (OT included) before executing.</i>"
-                        )
-                        if send_telegram_message(text):
-                            state["sent_alerts"][arb_key] = utc_now().isoformat()
-                            sent += 1
+            matched_markets += 1
+
+            # 1) Cross-Market Arbitrage (only valid on clean 2-way sports like NBA/Tennis)
+            if is_two_way_sport and len(poly_team_probs) == 2:
+                for side_a, side_b in [(home, away), (away, home)]:
+                    if side_a not in poly_team_probs or side_b not in best_book_odds:
+                        continue
+                    poly_odd = round(1.0 / poly_team_probs[side_a], 3)
+                    book_odd = best_book_odds[side_b]
+                    inv_sum = (1.0 / poly_odd) + (1.0 / book_odd)
+                    if inv_sum < 1.0:
+                        profit_pct = (1.0 / inv_sum) - 1.0
+                        arb_key = f"POLYARB|{eid}|{side_a}"
+                        if MIN_ARB_PROFIT <= profit_pct <= MAX_ARB_PROFIT and arb_key not in state["sent_alerts"]:
+                            s1 = round(EXAMPLE_BUDGET * ((1.0 / poly_odd) / inv_sum), 2)
+                            s2 = round(EXAMPLE_BUDGET * ((1.0 / book_odd) / inv_sum), 2)
+                            profit_usd = round((EXAMPLE_BUDGET / inv_sum) - EXAMPLE_BUDGET, 2)
+                            text = (
+                                f"🌐 <b>POLYMARKET × BOOKMAKER ARBITRAGE (+{profit_pct*100:.2f}%)</b>\n\n"
+                                f"🏆 <b>Tournament:</b> {html.escape(ev['tournament'])}\n"
+                                f"🏟️ <b>Match:</b> {html.escape(home)} vs {html.escape(away)}\n"
+                                f"🕒 <b>Kickoff:</b> {html.escape(kickoff_str)}\n\n"
+                                f"📌 <b>LEG 1 (Polymarket):</b> {html.escape(side_a)} @ <code>{poly_odd:.2f}</code> "
+                                f"({poly_team_probs[side_a]*100:.1f}¢) | 💵 <code>{format_money(s1)}</code>\n"
+                                f"📌 <b>LEG 2 (Sportsbook):</b> {html.escape(side_b)} @ <code>{book_odd:.2f}</code> "
+                                f"| 💵 <code>{format_money(s2)}</code>\n\n"
+                                f"💰 <b>Est. Locked Profit (per {format_money(EXAMPLE_BUDGET)}):</b> <b>+{format_money(profit_usd)}</b>\n"
+                                f"💧 <b>Polymarket Liquidity:</b> ${pm['liquidity']:,.0f}\n"
+                                f"<i>⚠️ Verify order-book depth and settlement rules before executing.</i>"
+                            )
+                            if send_telegram_message(text):
+                                state["sent_alerts"][arb_key] = utc_now().isoformat()
+                                sent += 1
 
             # 2) Cross-Market +EV on Polymarket vs Sharp Fair Value
             for team_side, poly_p in poly_team_probs.items():
@@ -1038,6 +1138,8 @@ def run_polymarket_scanner(state: dict) -> int:
                     continue
                 poly_odd = round(1.0 / poly_p, 2)
                 edge = (sharp_p * poly_odd) - 1.0
+                if best_poly_edge is None or edge > best_poly_edge["edge"]:
+                    best_poly_edge = {"match": f"{home} vs {away}", "side": team_side, "poly_p": poly_p, "sharp_p": sharp_p, "edge": edge}
                 ev_key = f"POLYEV|{eid}|{team_side}"
                 if (
                     POLY_MIN_EDGE <= edge <= POLY_MAX_EDGE
@@ -1067,7 +1169,12 @@ def run_polymarket_scanner(state: dict) -> int:
                         )
                         sent += 1
 
-    print(f"[POLYMARKET] Cross-market alerts sent: {sent}")
+    best_p_str = (
+        f"{best_poly_edge['match']} | {best_poly_edge['side']} "
+        f"(poly={best_poly_edge['poly_p']*100:.1f}¢ vs sharp={best_poly_edge['sharp_p']*100:.1f}%, edge={best_poly_edge['edge']*100:+.2f}%)"
+        if best_poly_edge else "None"
+    )
+    print(f"[POLYMARKET] Loaded: {len(poly_markets)} | Matched markets: {matched_markets} | Best Poly edge: {best_p_str} | Alerts: {sent}")
     return sent
 
 
@@ -1075,14 +1182,13 @@ def run_polymarket_scanner(state: dict) -> int:
 # MODULE 1A + 3A: ODDS SCANNER (ARB + SHARP STEAM + +EV + STAT MODEL)
 # ==========================================================
 def run_odds_and_model_scan(state: dict) -> int:
-    # Check daily credit cap
     if state["daily_credits"]["used"] >= DAILY_CREDIT_LIMIT:
         print(f"[QUOTA] Daily limit reached ({state['daily_credits']['used']}/{DAILY_CREDIT_LIMIT}). Skipping paid odds scan.")
         return 0
 
-    # Check pacing cooldown so 15 credits last the whole 24h day
+    is_manual_run = os.getenv("GITHUB_EVENT_NAME", "") == "workflow_dispatch"
     last_ts = state.get("last_odds_scan_ts", "")
-    if last_ts:
+    if last_ts and not is_manual_run:
         try:
             last_dt = datetime.fromisoformat(last_ts.replace("Z", "+00:00"))
             elapsed_min = (utc_now() - last_dt).total_seconds() / 60.0
@@ -1100,7 +1206,6 @@ def run_odds_and_model_scan(state: dict) -> int:
         print("[INFO] No active whitelisted sports.")
         return 0
 
-    # Build round-robin queue prioritized by oldest-scanned first
     tasks = []
     last_scanned = state.get("last_scanned", {})
     for sport_key, title in active_sports.items():
@@ -1117,7 +1222,7 @@ def run_odds_and_model_scan(state: dict) -> int:
     credits_this_run = 0
     alerts_sent = 0
     ratings_cache = {}
-    diagnostics = {"events": 0, "markets": 0, "best_ev": None, "best_arb": None}
+    diagnostics = {"events": 0, "markets": 0, "best_ev": None, "best_arb": None, "best_model": None}
 
     for _, _, sport_key, tournament, market_key in tasks:
         if credits_this_run >= MAX_CREDITS_PER_RUN or state["daily_credits"]["used"] >= DAILY_CREDIT_LIMIT:
@@ -1160,10 +1265,8 @@ def run_odds_and_model_scan(state: dict) -> int:
                 if not true_probs:
                     continue
 
-                # Update CLV tracker for any open picks on this match
                 update_clv_for_open_picks(state, eid, market_key, point, true_probs)
 
-                # Best filtered odds per outcome across approved books
                 best_odds = {}
                 for bm_key, bdata in books_map.items():
                     for sel, price in bdata["outcomes"].items():
@@ -1172,7 +1275,6 @@ def run_odds_and_model_scan(state: dict) -> int:
                         if sel not in best_odds or price > best_odds[sel]["price"]:
                             best_odds[sel] = {"price": price, "bm_key": bm_key}
 
-                # Cache h2h snapshot for Polymarket cross-market scanner
                 if market_key == "h2h":
                     state["cached_events"][eid] = {
                         "sport_key": sport_key,
@@ -1328,20 +1430,18 @@ def run_odds_and_model_scan(state: dict) -> int:
                                 continue
                             odd = best_odds[sel]["price"]
                             sharp_p = true_probs[sel]
-                            # Sanity guardrail: reject extreme divergences (e.g. unpriced injury)
                             if abs(m_prob - sharp_p) > MODEL_MAX_SHARP_GAP:
                                 continue
                             model_ev = (m_prob * odd) - 1.0
-                            if (
-                                m_prob >= MODEL_MIN_PROB
-                                and MODEL_MIN_ODD <= odd <= MODEL_MAX_ODD
-                                and model_ev >= MODEL_MIN_EDGE
-                            ):
-                                if best_model_pick is None or model_ev > best_model_pick["ev"]:
-                                    best_model_pick = {
-                                        "sel": sel, "odd": odd, "m_prob": m_prob,
-                                        "sharp_p": sharp_p, "ev": model_ev,
-                                    }
+                            if m_prob >= MODEL_MIN_PROB and MODEL_MIN_ODD <= odd <= MODEL_MAX_ODD:
+                                if diagnostics["best_model"] is None or model_ev > diagnostics["best_model"]["ev"]:
+                                    diagnostics["best_model"] = {"match": match_name, "sel": sel, "odd": odd, "ev": model_ev}
+                                if model_ev >= MODEL_MIN_EDGE:
+                                    if best_model_pick is None or model_ev > best_model_pick["ev"]:
+                                        best_model_pick = {
+                                            "sel": sel, "odd": odd, "m_prob": m_prob,
+                                            "sharp_p": sharp_p, "ev": model_ev,
+                                        }
 
                         if best_model_pick:
                             mod_key = f"MODEL|{eid}|{market_key}{pt_tag}"
@@ -1379,8 +1479,11 @@ def run_odds_and_model_scan(state: dict) -> int:
 
     ev_dbg = diagnostics["best_ev"]
     ev_str = f"{ev_dbg['match']} | {ev_dbg['sel']}@{ev_dbg['odd']} ({ev_dbg['ev']*100:+.2f}%)" if ev_dbg else "None"
+    mod_dbg = diagnostics["best_model"]
+    mod_str = f"{mod_dbg['match']} | {mod_dbg['sel']}@{mod_dbg['odd']} ({mod_dbg['ev']*100:+.2f}%)" if mod_dbg else "None"
     arb_str = f"{diagnostics['best_arb']:.4f}" if diagnostics["best_arb"] else "None"
-    print(f"[DIAGNOSTICS] Events: {diagnostics['events']} | Markets: {diagnostics['markets']} | Best Arb: {arb_str} | Best EV: {ev_str}")
+    print(f"[DIAGNOSTICS] Events: {diagnostics['events']} | Markets: {diagnostics['markets']} | Best Arb: {arb_str}")
+    print(f"[DIAGNOSTICS] Best EV: {ev_str} | Best Stat Model: {mod_str}")
     print(f"[ODDS SCAN] Credits used this run: {credits_this_run} | Today: {state['daily_credits']['used']}/{DAILY_CREDIT_LIMIT}")
     return alerts_sent
 
@@ -1459,7 +1562,6 @@ def run_auto_grading(state: dict) -> int:
     to_delete = []
 
     for pid, pick in list(open_picks.items()):
-        # Expire stale ungradeable picks after 5 days
         try:
             k_dt = datetime.fromisoformat(pick["kickoff_iso"].replace("Z", "+00:00"))
             if utc_now() < k_dt + timedelta(hours=2):
@@ -1549,7 +1651,7 @@ def main() -> None:
         print("[FATAL] ODDS_API_KEY and TELEGRAM_BOT_TOKEN must be set as environment variables.")
         sys.exit(1)
 
-    print(f"=== ValueScan Pro v2 Run Started ({utc_now().strftime('%Y-%m-%d %H:%M UTC')}) ===")
+    print(f"=== ValueScan Pro v2.1 Run Started ({utc_now().strftime('%Y-%m-%d %H:%M UTC')}) ===")
     state = load_state()
 
     maybe_send_daily_briefing(state)
@@ -1557,7 +1659,7 @@ def main() -> None:
     total_alerts = 0
     total_alerts += run_auto_grading(state)          # 0 Odds API credits
     total_alerts += run_nba_injury_radar(state)      # 0 Odds API credits
-    total_alerts += run_odds_and_model_scan(state)   # Paced: 3 credits every ~3h
+    total_alerts += run_odds_and_model_scan(state)   # Paced: 3 credits every ~3h (bypassed on manual run)
     total_alerts += run_polymarket_scanner(state)    # 0 Odds API credits
 
     save_state(state)
