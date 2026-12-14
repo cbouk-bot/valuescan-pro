@@ -268,7 +268,8 @@
     "memphis grizzlies_Richie Saunders": "Out",
     "memphis grizzlies_Ty Jerome": "Out",
     "milwaukee bucks_Gary Trent Jr.": "Day-To-Day",
-    "milwaukee bucks_Kyle Kuzma": "Day-To-Day",
+    "milwaukee bucks_Jaime Jaquez Jr.": "Out",
+    "milwaukee bucks_Kyle Kuzma": "Out",
     "milwaukee bucks_Myles Turner": "Out",
     "minnesota timberwolves_Anthony Edwards": "Out",
     "minnesota timberwolves_Donte DiVincenzo": "Out",
@@ -321,7 +322,7 @@
     "washington wizards_Tristan Vukcevic": "Out"
   },
   "last_briefing_date": "2026-12-14",
-  "last_motivation_date": "",
+  "last_motivation_date": "2026-12-14",
   "last_odds_scan_ts": "2026-12-14T17:50:41.276042+00:00",
   "last_scanned": {
     "basketball_nba|h2h": "2026-12-14T17:50:39.195146+00:00",
@@ -375,6 +376,8 @@
     "INJ|detroit pistons_Javonte Green|Out|2026-12-14": "2026-12-14T19:21:15.709876+00:00",
     "INJ|detroit pistons_Paul Reed|Out|2026-12-14": "2026-12-14T19:21:17.401323+00:00",
     "INJ|houston rockets_Fred VanVleet|Out|2026-12-14": "2026-12-14T19:21:19.073980+00:00",
+    "INJ|milwaukee bucks_Jaime Jaquez Jr.|Out|2026-12-14": "2026-12-14T21:12:19.740453+00:00",
+    "INJ|milwaukee bucks_Kyle Kuzma|Out|2026-12-14": "2026-12-14T21:12:17.891175+00:00",
     "MODEL|69e8360e54f526b39c6a48eb5082592d|totals@2.5": "2026-12-14T17:50:42.917024+00:00",
     "MODEL|8c46b2e825f00219fbdec92b9216d252|h2h": "2026-12-14T17:50:41.013538+00:00"
   },
