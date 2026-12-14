@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 # ==========================================================
-# VALUESCAN PRO — FINAL PRODUCTION CONFIGURATION
+# VALUESCAN PRO — PRODUCTION CONFIGURATION (OPTION B)
 # ==========================================================
 # Secrets are loaded from environment variables (GitHub Secrets).
 # Never hardcode API keys or tokens in a public repository.
@@ -25,16 +25,17 @@ EXAMPLE_BUDGET = 100.0
 ENABLE_ARBITRAGE = True
 ENABLE_CONSERVATIVE_SINGLES = True
 ENABLE_BONUS_COMBO = True
+ENABLE_DAILY_WATCHLIST = True  # Fallback: 1 strongest favorite/day if 0 arb/+EV alerts posted today
 
 # --- ARBITRAGE SETTINGS (PRIORITY 1) ---
 MIN_ARB_PROFIT = 0.005       # +0.5% minimum locked profit
 MAX_ARB_PROFIT = 0.12        # +12.0% cap (filters palpable pricing errors)
 
-# --- CONSERVATIVE SINGLES SETTINGS (PRIORITY 2) ---
-MIN_TRUE_PROB = 0.62         # Minimum 62% true win probability
+# --- CONSERVATIVE SINGLES SETTINGS (PRIORITY 2 — TUNED) ---
+MIN_TRUE_PROB = 0.55         # Minimum 55% true win probability
 MIN_ODD = 1.15               # Minimum decimal odds
-MAX_ODD = 1.80               # Maximum decimal odds
-MIN_EV = 0.02                # +2.0% minimum positive edge
+MAX_ODD = 1.95               # Maximum decimal odds
+MIN_EV = 0.01                # +1.0% minimum positive edge
 MAX_EV = 0.10                # +10.0% ceiling (blocks stale Pinnacle / pricing errors)
 KELLY_FRACTION = 0.125       # 1/8 Kelly (low-variance sizing)
 MAX_STAKE_PCT = 1.5          # Hard cap: 1.5% of bankroll max
@@ -45,13 +46,20 @@ COMBO_MAX_STAKE_PCT = 0.5      # Hard cap: 0.5% of bankroll max
 COMBO_MIN_PROB = 0.35          # Minimum 35% combined win chance
 MAX_COMBOS_PER_RUN = 1         # Keep the channel clean & disciplined
 
+# --- DAILY WATCHLIST FALLBACK SETTINGS (PRIORITY 4 — FAIR PRICE, NOT +EV) ---
+WATCHLIST_MIN_PROB = 0.70      # Strongest favorites only (>= 70% true win chance)
+WATCHLIST_MIN_ODD = 1.12       # Minimum decimal odds
+WATCHLIST_MAX_ODD = 1.55       # Maximum decimal odds
+WATCHLIST_MIN_EV = -0.05       # Low margin only (within 5% of Pinnacle fair value)
+WATCHLIST_MAX_STAKE_PCT = 1.0  # Flat conservative cap: 1.0% of bankroll max
+
 # --- MARKET CONSENSUS GUARDRAIL ---
-MIN_BOOKMAKERS_CONSENSUS = 4   # Require at least 4 approved books pricing the market
+MIN_BOOKMAKERS_CONSENSUS = 3   # Require at least 3 approved books pricing the exact line
 MAX_OUTLIER_RATIO = 1.15       # Block any bookmaker >15% above market median
 
 # --- APPROVED ZERO-COMMISSION BOOKMAKERS (10 MAX = 1 CREDIT PER MARKET) ---
 SHARP_BOOK = "pinnacle"
-PRIMARY_BOOK = "onexbet"       # 1xBet prioritized whenever it qualifies or ties
+PRIMARY_BOOK = "onexbet"       # 1xBet prioritized whenever it qualifies or is close to best
 APPROVED_BOOKMAKERS = [
     "pinnacle",
     "onexbet",
@@ -85,7 +93,6 @@ MENS_FOOTBALL_WHITELIST = {
     "soccer_mexico_ligamx": "Mexican Liga MX",
 }
 
-# Top football leagues that also scan 2-way Over/Under (totals) when budget allows
 TOTALS_PRIORITY_FOOTBALL = {
     "soccer_uefa_champs_league",
     "soccer_epl",
@@ -100,13 +107,11 @@ BASKETBALL_WHITELIST = {
 }
 
 # --- FREE-TIER QUOTA & SCHEDULE CONTROLS ---
-# Starter Plan = 500 credits/month (~15/day).
-# To scale later on the $30/mo 20K plan, simply raise DAILY_CREDIT_LIMIT to 600.
 DAILY_CREDIT_LIMIT = 15
 MAX_CREDITS_PER_RUN = 5
-MIN_MONTHLY_RESERVE = 10       # Stop scanning if monthly remaining credits drop below 10
-MAX_HOURS_AHEAD = 48           # Pre-match window: next 48 hours only
-DAILY_BRIEFING_HOUR_UTC = 8    # Posts daily mindset briefing at/after 08:00 UTC
+MIN_MONTHLY_RESERVE = 10
+MAX_HOURS_AHEAD = 48
+DAILY_BRIEFING_HOUR_UTC = 8
 
 STATE_FILE = "state.json"
 CSV_FILE = "bet_history.csv"
@@ -169,7 +174,7 @@ DAILY_BRIEFINGS = [
      "Confirm whether a football pick is Match Winner (1X2) or Over/Under Goals before placing it."),
     ("Don't confuse a heavy favorite with a sure thing.",
      "A 1.35 favorite still loses roughly one out of every four matches. Backing heavy favorites at bad prices slowly drains accounts.",
-     "We only highlight favorites when the offered price genuinely beats true fair odds."),
+     "We clearly label the difference between +EV pricing edges and Fair-Price Watchlist favorites."),
     ("Stay calm during winning streaks too.",
      "Overconfidence after five straight wins causes more blown bankrolls than losing streaks. Increasing stakes too fast hands back weeks of careful work.",
      "Recalculate your stake percentages calmly rather than jumping sizes emotionally."),
@@ -219,9 +224,11 @@ def today_utc_str() -> str:
 
 def load_state() -> dict:
     default = {
-        "sent_alerts": {},          # alert_key -> ISO timestamp
-        "last_scanned": {},         # "sport|market" -> ISO timestamp
+        "sent_alerts": {},
+        "last_scanned": {},
         "last_briefing_date": "",
+        "last_tip_date": "",
+        "last_watchlist_date": "",
         "daily_credits": {"date": today_utc_str(), "used": 0},
     }
     if not os.path.exists(STATE_FILE):
@@ -287,8 +294,7 @@ def log_to_csv(alert_type: str, tournament: str, match: str, kickoff: str,
 def power_devig(odds_dict: dict) -> dict:
     """
     Removes bookmaker margin using the Power method (finds k > 1 such that
-    sum((1 / odd_i) ** k) == 1.0). Eliminates favorite-longshot bias far more
-    accurately than simple multiplicative normalization.
+    sum((1 / odd_i) ** k) == 1.0). Eliminates favorite-longshot bias.
     """
     implied = {k: 1.0 / v for k, v in odds_dict.items() if v > 1.0}
     if len(implied) < 2:
@@ -351,9 +357,8 @@ def parse_kickoff(commence_time: str):
 
 def format_outcome_label(market_key: str, name: str, home_team: str, away_team: str, point=None) -> str:
     if market_key == "totals":
-        unit = "Goals"
         pt_str = f"{point:g}" if point is not None else ""
-        return f"{name} {pt_str} {unit}".strip()
+        return f"{name} {pt_str} Goals".strip()
 
     if name.strip().lower() == "draw":
         return "Draw (X)"
@@ -415,10 +420,6 @@ def maybe_send_daily_briefing(state: dict) -> None:
 # THE ODDS API — ZERO-CREDIT DISCOVERY + QUOTA-SAFE FETCH
 # ==========================================================
 def discover_active_sports() -> dict:
-    """
-    Costs 0 API credits. Returns {sport_key: display_title} for our strict
-    Men's Top-Tier Football whitelist, NBA, and active ATP/WTA Tennis tournaments.
-    """
     url = "https://api.the-odds-api.com/v4/sports"
     try:
         resp = requests.get(url, params={"apiKey": ODDS_API_KEY}, timeout=15)
@@ -446,10 +447,6 @@ def discover_active_sports() -> dict:
 
 
 def has_upcoming_events(sport_key: str) -> bool:
-    """
-    Costs 0 API credits. Checks if the league actually has matches kicking off
-    within MAX_HOURS_AHEAD before spending a single odds credit.
-    """
     url = f"https://api.the-odds-api.com/v4/sports/{sport_key}/events"
     try:
         resp = requests.get(url, params={"apiKey": ODDS_API_KEY}, timeout=15)
@@ -462,10 +459,6 @@ def has_upcoming_events(sport_key: str) -> bool:
 
 
 def fetch_odds(sport_key: str, market_key: str):
-    """
-    Costs 1 API credit (10 approved bookmakers x 1 market).
-    Returns (events_list, remaining_credits_int_or_None).
-    """
     url = f"https://api.the-odds-api.com/v4/sports/{sport_key}/odds"
     params = {
         "apiKey": ODDS_API_KEY,
@@ -492,13 +485,6 @@ def fetch_odds(sport_key: str, market_key: str):
 # MARKET EXTRACTION & GUARDRAILS
 # ==========================================================
 def extract_market_groups(event: dict, market_key: str) -> list:
-    """
-    Groups bookmaker prices cleanly by exact line.
-    - For 'h2h': single group with point=None.
-    - For 'totals': one group per exact goal line (e.g. 2.5, 3.5) so Over/Under
-      are ONLY compared on the identical line.
-    Returns list of dicts: [{"point": pt, "books": {bm_key: {"title": ..., "outcomes": {name: price}}}}]
-    """
     grouped = {}
     approved_set = set(APPROVED_BOOKMAKERS)
 
@@ -519,7 +505,6 @@ def extract_market_groups(event: dict, market_key: str) -> list:
                 by_point.setdefault(pt, {})[o["name"]] = price
 
             for pt, outcome_map in by_point.items():
-                # Ensure complete outcomes (2 for totals/2-way, 2 or 3 for h2h)
                 if len(outcome_map) < 2:
                     continue
                 grouped.setdefault(pt, {})[bm_key] = {
@@ -529,7 +514,6 @@ def extract_market_groups(event: dict, market_key: str) -> list:
 
     results = []
     for pt, books_map in grouped.items():
-        # Filter books to only those sharing the most common outcome count (prevents partial feeds)
         counts = [len(b["outcomes"]) for b in books_map.values()]
         if not counts:
             continue
@@ -552,14 +536,13 @@ def compute_medians(books_map: dict) -> dict:
     return {name: statistics.median(vals) for name, vals in prices_by_outcome.items() if vals}
 
 
-def detect_arbitrage(event: dict, market_key: str, group: dict) -> dict:
+def detect_arbitrage(event: dict, market_key: str, group: dict, diagnostics: dict) -> dict:
     books_map = group["books"]
     medians = compute_medians(books_map)
     best_odds = {}
 
     for bm_key, bdata in books_map.items():
         for name, price in bdata["outcomes"].items():
-            # Consensus outlier guardrail: ignore broken single-book typos
             med = medians.get(name, price)
             if price > med * MAX_OUTLIER_RATIO:
                 continue
@@ -568,7 +551,6 @@ def detect_arbitrage(event: dict, market_key: str, group: dict) -> dict:
                 best_odds[name] = {"price": price, "bookmaker": bdata["title"], "bm_key": bm_key}
             else:
                 cur = best_odds[name]
-                # Prioritize 1xBet on exact tie
                 if price > cur["price"] or (price == cur["price"] and bm_key == PRIMARY_BOOK):
                     best_odds[name] = {"price": price, "bookmaker": bdata["title"], "bm_key": bm_key}
 
@@ -580,6 +562,9 @@ def detect_arbitrage(event: dict, market_key: str, group: dict) -> dict:
         return {}
 
     inv_sum = sum(1.0 / v["price"] for v in best_odds.values())
+    if diagnostics["best_arb_inv_sum"] is None or inv_sum < diagnostics["best_arb_inv_sum"]:
+        diagnostics["best_arb_inv_sum"] = inv_sum
+
     if inv_sum >= 1.0:
         return {}
 
@@ -620,27 +605,30 @@ def detect_arbitrage(event: dict, market_key: str, group: dict) -> dict:
     }
 
 
-def detect_conservative_singles(event: dict, market_key: str, group: dict) -> list:
+def evaluate_market_picks(event: dict, tournament: str, kickoff: str,
+                          market_key: str, group: dict, diagnostics: dict):
     """
-    Uses Power De-Vigging on Pinnacle + Market Consensus Guardrail.
-    Returns all qualifying conservative picks (so we can pick the best single
-    and also build same-bookmaker 2-leg bonus combos).
+    Evaluates a consensus market using Pinnacle Power De-Vigging.
+    Returns (ev_qualifying_list, watchlist_candidates_list).
     """
     books_map = group["books"]
     if SHARP_BOOK not in books_map:
-        return []
+        return [], []
 
     sharp_outcomes = books_map[SHARP_BOOK]["outcomes"]
     true_probs = power_devig(sharp_outcomes)
     if not true_probs:
-        return []
+        return [], []
 
     medians = compute_medians(books_map)
     home_team = event["home_team"]
     away_team = event["away_team"]
+    match_name = f"{home_team} vs {away_team}"
     point = group["point"]
 
-    qualifying = []
+    ev_qualifying = []
+    watchlist_candidates = []
+
     for bm_key, bdata in books_map.items():
         if bm_key == SHARP_BOOK:
             continue
@@ -648,42 +636,71 @@ def detect_conservative_singles(event: dict, market_key: str, group: dict) -> li
             true_p = true_probs.get(sel)
             if not true_p:
                 continue
-            if true_p < MIN_TRUE_PROB or not (MIN_ODD <= odd <= MAX_ODD):
-                continue
 
-            # Consensus outlier guardrail
             med = medians.get(sel, odd)
             if odd > med * MAX_OUTLIER_RATIO:
                 continue
 
             ev = (true_p * odd) - 1.0
-            if MIN_EV <= ev <= MAX_EV:
-                stake_pct = fractional_kelly_pct(true_p, odd, KELLY_FRACTION, MAX_STAKE_PCT)
-                qualifying.append({
-                    "event_id": event["id"],
-                    "match": f"{home_team} vs {away_team}",
-                    "market": market_key,
-                    "point": point,
-                    "selection": sel,
-                    "action": format_outcome_label(market_key, sel, home_team, away_team, point),
-                    "bm_key": bm_key,
-                    "bookmaker": bdata["title"],
-                    "odd": odd,
-                    "fair_odd": round(1.0 / true_p, 2),
-                    "true_prob": true_p,
-                    "ev": ev,
-                    "stake_pct": stake_pct,
-                    "example_stake": round(EXAMPLE_BUDGET * (stake_pct / 100.0), 2),
-                })
+            action_label = format_outcome_label(market_key, sel, home_team, away_team, point)
 
-    return qualifying
+            # Track closest favorite candidate for diagnostic logging
+            if true_p >= MIN_TRUE_PROB and (MIN_ODD <= odd <= MAX_ODD):
+                best_diag = diagnostics["best_ev_seen"]
+                if best_diag is None or ev > best_diag["ev"]:
+                    diagnostics["best_ev_seen"] = {
+                        "match": match_name,
+                        "action": action_label,
+                        "bookmaker": bdata["title"],
+                        "odd": odd,
+                        "true_prob": true_p,
+                        "ev": ev,
+                    }
+
+            base_pick = {
+                "event_id": event["id"],
+                "tournament": tournament,
+                "kickoff": kickoff,
+                "match": match_name,
+                "market": market_key,
+                "point": point,
+                "selection": sel,
+                "action": action_label,
+                "bm_key": bm_key,
+                "bookmaker": bdata["title"],
+                "odd": odd,
+                "fair_odd": round(1.0 / true_p, 2),
+                "true_prob": true_p,
+                "ev": ev,
+            }
+
+            # Priority 2: Strict +EV Conservative Single
+            if (
+                true_p >= MIN_TRUE_PROB
+                and (MIN_ODD <= odd <= MAX_ODD)
+                and (MIN_EV <= ev <= MAX_EV)
+            ):
+                stake_pct = fractional_kelly_pct(true_p, odd, KELLY_FRACTION, MAX_STAKE_PCT)
+                p_copy = dict(base_pick)
+                p_copy["stake_pct"] = stake_pct
+                p_copy["example_stake"] = round(EXAMPLE_BUDGET * (stake_pct / 100.0), 2)
+                ev_qualifying.append(p_copy)
+
+            # Priority 4: Daily Strongest Favorite Watchlist (Fair Price, Low Margin)
+            if (
+                true_p >= WATCHLIST_MIN_PROB
+                and (WATCHLIST_MIN_ODD <= odd <= WATCHLIST_MAX_ODD)
+                and (WATCHLIST_MIN_EV <= ev < MIN_EV)
+            ):
+                w_copy = dict(base_pick)
+                w_copy["stake_pct"] = WATCHLIST_MAX_STAKE_PCT
+                w_copy["example_stake"] = round(EXAMPLE_BUDGET * (WATCHLIST_MAX_STAKE_PCT / 100.0), 2)
+                watchlist_candidates.append(w_copy)
+
+    return ev_qualifying, watchlist_candidates
 
 
 def select_best_single_pick(qualifying: list) -> dict:
-    """
-    Picks the single best candidate for a match, prioritizing 1xBet whenever
-    1xBet qualifies within 0.5% EV of the absolute top price.
-    """
     if not qualifying:
         return {}
     best_overall = max(qualifying, key=lambda x: x["ev"])
@@ -693,6 +710,48 @@ def select_best_single_pick(qualifying: list) -> dict:
         if best_overall["ev"] - best_1x["ev"] <= 0.005:
             return best_1x
     return best_overall
+
+
+def select_best_watchlist_pick(candidates: list, sent_alerts: dict) -> dict:
+    """
+    Picks the single best Daily Watchlist favorite across all scanned matches:
+    1. Groups by match+market+selection so we pick the best bookmaker per pick
+       (prioritizing 1xBet if within 1.5% EV of the absolute best price).
+    2. Across all matches, prefers low-margin pricing (EV >= -2.5%) and the
+       highest Pinnacle Power De-Vig win probability.
+    """
+    if not candidates:
+        return {}
+
+    grouped = {}
+    for c in candidates:
+        pt_tag = f"@{c['point']}" if c["point"] is not None else ""
+        watch_key = f"WATCH|{c['event_id']}|{c['market']}{pt_tag}"
+        single_key = f"SINGLE|{c['event_id']}|{c['market']}{pt_tag}"
+        if watch_key in sent_alerts or single_key in sent_alerts:
+            continue
+        k = (c["event_id"], c["market"], c["point"], c["selection"])
+        grouped.setdefault(k, []).append(c)
+
+    best_per_selection = []
+    for picks in grouped.values():
+        best_book = max(picks, key=lambda x: x["ev"])
+        onex = [p for p in picks if p["bm_key"] == PRIMARY_BOOK]
+        if onex:
+            best_1x = max(onex, key=lambda x: x["ev"])
+            if best_book["ev"] - best_1x["ev"] <= 0.015:
+                best_book = best_1x
+        best_per_selection.append(best_book)
+
+    if not best_per_selection:
+        return {}
+
+    # Prefer ultra-fair margin (>= -2.5%) first, then highest true probability, then best price
+    best_per_selection.sort(
+        key=lambda x: (x["ev"] >= -0.025, x["true_prob"], x["ev"]),
+        reverse=True,
+    )
+    return best_per_selection[0]
 
 
 # ==========================================================
@@ -728,14 +787,14 @@ def publish_arbitrage(tournament: str, match: str, kickoff: str, market_key: str
     return False
 
 
-def publish_conservative_single(tournament: str, kickoff: str, pick: dict) -> bool:
+def publish_conservative_single(pick: dict) -> bool:
     market_label = "Over/Under Goals" if pick["market"] == "totals" else "Match Winner"
     text = (
         f"🟢 <b>CONSERVATIVE SINGLE (+EV)</b>\n\n"
-        f"🏆 <b>Tournament:</b> {html.escape(tournament)}\n"
+        f"🏆 <b>Tournament:</b> {html.escape(pick['tournament'])}\n"
         f"🏟️ <b>Match:</b> {html.escape(pick['match'])}\n"
         f"📂 <b>Market:</b> {market_label}\n"
-        f"🕒 <b>Kickoff:</b> {html.escape(kickoff)}\n\n"
+        f"🕒 <b>Kickoff:</b> {html.escape(pick['kickoff'])}\n\n"
         f"🎯 <b>PICK: {html.escape(pick['action'])}</b>\n"
         f"🏦 <b>Bookmaker:</b> {html.escape(pick['bookmaker'])}\n"
         f"📈 <b>Odds:</b> <code>{pick['odd']}</code>\n\n"
@@ -748,8 +807,8 @@ def publish_conservative_single(tournament: str, kickoff: str, pick: dict) -> bo
     )
     if send_telegram_message(text):
         details = f"{pick['action']}@{pick['odd']}({pick['bookmaker']})"
-        log_to_csv("CONSERVATIVE_SINGLE", tournament, pick["match"], kickoff, market_label,
-                   details, pick["ev"], f"{pick['stake_pct']}%")
+        log_to_csv("CONSERVATIVE_SINGLE", pick["tournament"], pick["match"], pick["kickoff"],
+                   market_label, details, pick["ev"], f"{pick['stake_pct']}%")
         return True
     return False
 
@@ -784,14 +843,38 @@ def publish_bonus_combo(leg1: dict, leg2: dict) -> bool:
     return False
 
 
+def publish_daily_watchlist(pick: dict) -> bool:
+    market_label = "Over/Under Goals" if pick["market"] == "totals" else "Match Winner"
+    margin_str = f"{pick['ev']*100:+.2f}%"
+    text = (
+        f"🔵 <b>DAILY WATCHLIST — STRONGEST FAVORITE</b>\n\n"
+        f"🏆 <b>Tournament:</b> {html.escape(pick['tournament'])}\n"
+        f"🏟️ <b>Match:</b> {html.escape(pick['match'])}\n"
+        f"📂 <b>Market:</b> {market_label}\n"
+        f"🕒 <b>Kickoff:</b> {html.escape(pick['kickoff'])}\n\n"
+        f"🎯 <b>PICK: {html.escape(pick['action'])}</b>\n"
+        f"🏦 <b>Bookmaker:</b> {html.escape(pick['bookmaker'])}\n"
+        f"📈 <b>Odds:</b> <code>{pick['odd']}</code> <i>(Pinnacle Fair Odds: <code>{pick['fair_odd']}</code>)</i>\n\n"
+        f"📊 <b>True Win Chance (Power De-Vig):</b> {pick['true_prob']*100:.1f}%\n"
+        f"💵 <b>Max Stake:</b> <code>{pick['stake_pct']}%</code> of bankroll "
+        f"<i>(e.g. {format_money(pick['example_stake'])} per {format_money(EXAMPLE_BUDGET)})</i>\n\n"
+        f"ℹ️ <i>Fair-Price Watchlist (Not +EV — margin vs. fair value: {margin_str}). "
+        f"No arbitrage or +EV pricing mistake was detected in this scan, so we highlight "
+        f"the strongest low-margin favorite.</i>\n"
+        f"<i>⚠️ Even heavy favorites can lose. Never wager money you cannot afford to lose.</i>"
+    )
+    if send_telegram_message(text):
+        details = f"{pick['action']}@{pick['odd']}({pick['bookmaker']})"
+        log_to_csv("DAILY_WATCHLIST", pick["tournament"], pick["match"], pick["kickoff"],
+                   market_label, details, pick["ev"], f"{pick['stake_pct']}%")
+        return True
+    return False
+
+
 # ==========================================================
 # MAIN SINGLE-RUN EXECUTION (24/7 GITHUB ACTIONS READY)
 # ==========================================================
 def build_scan_queue(active_sports: dict, state: dict) -> list:
-    """
-    Pre-checks upcoming matches for 0 credits, then sorts tasks so the least
-    recently scanned active leagues go first (with NBA & Tennis prioritized).
-    """
     tasks = []
     last_scanned = state.get("last_scanned", {})
 
@@ -799,7 +882,6 @@ def build_scan_queue(active_sports: dict, state: dict) -> list:
         if not has_upcoming_events(sport_key):
             continue
 
-        # Priority tier: 0 = NBA/Tennis (2-way arb engines), 1 = Top Football, 2 = Other Top Men's Football
         if sport_key == "basketball_nba" or sport_key.startswith("tennis_"):
             prio = 0
         elif sport_key in TOTALS_PRIORITY_FOOTBALL:
@@ -816,7 +898,6 @@ def build_scan_queue(active_sports: dict, state: dict) -> list:
             last_ts = last_scanned.get(task_id, "1970-01-01T00:00:00+00:00")
             tasks.append((last_ts, prio, sport_key, title, mkt))
 
-    # Sort primarily by oldest scan timestamp, then by priority
     tasks.sort(key=lambda x: (x[0], x[1]))
     return tasks
 
@@ -826,6 +907,7 @@ def main() -> None:
         print("[FATAL] ODDS_API_KEY and TELEGRAM_BOT_TOKEN must be set as environment variables.")
         sys.exit(1)
 
+    today = today_utc_str()
     print(f"=== ValueScan Pro Cloud Run Started ({utc_now().strftime('%Y-%m-%d %H:%M UTC')}) ===")
     state = load_state()
 
@@ -834,8 +916,7 @@ def main() -> None:
 
     # 2. Enforce daily credit cap
     credits_used_today = state["daily_credits"]["used"]
-    remaining_today = DAILY_CREDIT_LIMIT - credits_used_today
-    if remaining_today <= 0:
+    if DAILY_CREDIT_LIMIT - credits_used_today <= 0:
         print(f"[QUOTA] Daily limit reached ({credits_used_today}/{DAILY_CREDIT_LIMIT}). Skipping odds scan.")
         save_state(state)
         return
@@ -852,7 +933,14 @@ def main() -> None:
 
     credits_this_run = 0
     alerts_sent = 0
-    combo_pool_by_book = {}  # bm_key -> list of qualifying single picks across distinct matches
+    combo_pool_by_book = {}
+    watchlist_pool = []
+    diagnostics = {
+        "events_checked": 0,
+        "consensus_markets": 0,
+        "best_ev_seen": None,
+        "best_arb_inv_sum": None,
+    }
 
     for _, _, sport_key, tournament_name, market_key in queue:
         if credits_this_run >= MAX_CREDITS_PER_RUN or state["daily_credits"]["used"] >= DAILY_CREDIT_LIMIT:
@@ -872,51 +960,52 @@ def main() -> None:
             if not kickoff_str:
                 continue
 
+            diagnostics["events_checked"] += 1
             match_name = f"{event['home_team']} vs {event['away_team']}"
             groups = extract_market_groups(event, market_key)
 
             for group in groups:
+                diagnostics["consensus_markets"] += 1
                 pt_tag = f"@{group['point']}" if group["point"] is not None else ""
 
                 # --- PRIORITY 1: ARBITRAGE ---
                 if ENABLE_ARBITRAGE:
-                    arb = detect_arbitrage(event, market_key, group)
+                    arb = detect_arbitrage(event, market_key, group, diagnostics)
                     arb_key = f"ARB|{event['id']}|{market_key}{pt_tag}"
                     if arb and arb_key not in state["sent_alerts"]:
                         if publish_arbitrage(tournament_name, match_name, kickoff_str, market_key, arb):
                             state["sent_alerts"][arb_key] = utc_now().isoformat()
+                            state["last_tip_date"] = today
                             alerts_sent += 1
                             time.sleep(1.5)
 
-                # --- PRIORITY 2: CONSERVATIVE SINGLES ---
-                if ENABLE_CONSERVATIVE_SINGLES:
-                    qualifying = detect_conservative_singles(event, market_key, group)
-                    if qualifying:
-                        # Store eligible legs for same-bookmaker 2-leg bonus combo
-                        for q in qualifying:
-                            q_copy = dict(q)
-                            q_copy["tournament"] = tournament_name
-                            q_copy["kickoff"] = kickoff_str
-                            combo_pool_by_book.setdefault(q["bm_key"], []).append(q_copy)
+                # --- PRIORITY 2 (+ WATCHLIST CANDIDATES) ---
+                ev_qualifying, watch_cands = evaluate_market_picks(
+                    event, tournament_name, kickoff_str, market_key, group, diagnostics
+                )
+                watchlist_pool.extend(watch_cands)
 
-                        best_single = select_best_single_pick(qualifying)
-                        single_key = f"SINGLE|{event['id']}|{market_key}{pt_tag}"
-                        if best_single and single_key not in state["sent_alerts"]:
-                            if publish_conservative_single(tournament_name, kickoff_str, best_single):
-                                state["sent_alerts"][single_key] = utc_now().isoformat()
-                                alerts_sent += 1
-                                time.sleep(1.5)
+                if ENABLE_CONSERVATIVE_SINGLES and ev_qualifying:
+                    for q in ev_qualifying:
+                        combo_pool_by_book.setdefault(q["bm_key"], []).append(q)
+
+                    best_single = select_best_single_pick(ev_qualifying)
+                    single_key = f"SINGLE|{event['id']}|{market_key}{pt_tag}"
+                    if best_single and single_key not in state["sent_alerts"]:
+                        if publish_conservative_single(best_single):
+                            state["sent_alerts"][single_key] = utc_now().isoformat()
+                            state["last_tip_date"] = today
+                            alerts_sent += 1
+                            time.sleep(1.5)
 
     # --- PRIORITY 3: SAME-BOOKMAKER 2-LEG BONUS COMBO (0.5% MAX STAKE) ---
     if ENABLE_BONUS_COMBO and combo_pool_by_book:
         combos_sent = 0
-        # Prioritize 1xBet first, then other approved books
         ordered_books = [PRIMARY_BOOK] + [b for b in combo_pool_by_book if b != PRIMARY_BOOK]
         for bm_key in ordered_books:
             if combos_sent >= MAX_COMBOS_PER_RUN:
                 break
             legs = combo_pool_by_book.get(bm_key, [])
-            # Keep only the strongest pick per distinct match on this bookmaker
             best_by_match = {}
             for leg in legs:
                 eid = leg["event_id"]
@@ -935,9 +1024,43 @@ def main() -> None:
             if comb_prob >= COMBO_MIN_PROB and combo_key not in state["sent_alerts"]:
                 if publish_bonus_combo(leg1, leg2):
                     state["sent_alerts"][combo_key] = utc_now().isoformat()
+                    state["last_tip_date"] = today
                     alerts_sent += 1
                     combos_sent += 1
                     time.sleep(1.5)
+
+    # --- PRIORITY 4: DAILY STRONGEST FAVORITE WATCHLIST (ONLY IF 0 TIPS SENT TODAY) ---
+    if (
+        ENABLE_DAILY_WATCHLIST
+        and alerts_sent == 0
+        and state.get("last_tip_date") != today
+        and state.get("last_watchlist_date") != today
+        and watchlist_pool
+    ):
+        watch_pick = select_best_watchlist_pick(watchlist_pool, state["sent_alerts"])
+        if watch_pick:
+            pt_tag = f"@{watch_pick['point']}" if watch_pick["point"] is not None else ""
+            watch_key = f"WATCH|{watch_pick['event_id']}|{watch_pick['market']}{pt_tag}"
+            if publish_daily_watchlist(watch_pick):
+                state["sent_alerts"][watch_key] = utc_now().isoformat()
+                state["last_watchlist_date"] = today
+                alerts_sent += 1
+                time.sleep(1.5)
+
+    # --- DIAGNOSTIC SUMMARY ---
+    best_ev = diagnostics["best_ev_seen"]
+    ev_msg = (
+        f"{best_ev['match']} | {best_ev['action']} @ {best_ev['odd']} "
+        f"({best_ev['bookmaker']}, prob={best_ev['true_prob']*100:.1f}%, EV={best_ev['ev']*100:+.2f}%)"
+        if best_ev else "None"
+    )
+    arb_msg = f"{diagnostics['best_arb_inv_sum']:.4f}" if diagnostics["best_arb_inv_sum"] else "None"
+    print(
+        f"[DIAGNOSTICS] Upcoming matches checked: {diagnostics['events_checked']} | "
+        f"Consensus markets: {diagnostics['consensus_markets']} | "
+        f"Watchlist candidates: {len(watchlist_pool)}"
+    )
+    print(f"[DIAGNOSTICS] Closest Arb sum (<1.0000 = Arb): {arb_msg} | Best favorite EV seen: {ev_msg}")
 
     save_state(state)
     print(
