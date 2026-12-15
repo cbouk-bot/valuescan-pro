@@ -231,7 +231,7 @@
     "brooklyn nets_Grant Nelson": "Day-To-Day",
     "brooklyn nets_Moritz Wagner": "Out",
     "brooklyn nets_Nolan Traore": "Out",
-    "brooklyn nets_Trey Murphy III": "Out",
+    "brooklyn nets_Trey Murphy III": "Day-To-Day",
     "charlotte hornets_Kon Knueppel": "Out",
     "chicago bulls_Caleb Wilson": "Out",
     "chicago bulls_Leonard Miller": "Out",
@@ -316,9 +316,10 @@
     "san antonio spurs_Keldon Johnson": "Out",
     "san antonio spurs_Luke Kornet": "Out",
     "toronto raptors_Allen Graves": "Day-To-Day",
-    "toronto raptors_Collin Murray-Boyles": "Out",
-    "toronto raptors_RJ Barrett": "Out",
+    "toronto raptors_Collin Murray-Boyles": "Day-To-Day",
+    "toronto raptors_RJ Barrett": "Day-To-Day",
     "toronto raptors_Trayce Jackson-Davis": "Out",
+    "utah jazz_Darryn Peterson": "Day-To-Day",
     "utah jazz_Jaren Jackson Jr.": "Out",
     "utah jazz_Josh Green": "Out",
     "washington wizards_Jamir Watkins": "Out",
@@ -337,27 +338,7 @@
     "soccer_italy_serie_a|h2h": "2026-12-14T17:50:41.081320+00:00",
     "soccer_italy_serie_a|totals": "2026-12-14T17:50:41.276022+00:00"
   },
-  "open_picks": {
-    "MODEL|8c46b2e825f00219fbdec92b9216d252|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Philadelphia 76ers",
-      "closing_fair_odd": 2.204,
-      "home_team": "Orlando Magic",
-      "kickoff_iso": "2026-12-15T00:10:00Z",
-      "kickoff_str": "Dec 15, 2026 \u2014 00:10 UTC",
-      "logged_at": "2026-12-14T17:50:41.013573+00:00",
-      "market": "h2h",
-      "match": "Orlando Magic vs Philadelphia 76ers",
-      "odd": 2.15,
-      "open_fair_odd": 2.204,
-      "pick_id": "MODEL|8c46b2e825f00219fbdec92b9216d252|h2h",
-      "point": null,
-      "selection": "Orlando Magic",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    }
-  },
+  "open_picks": {},
   "sent_alerts": {
     "INJ|brooklyn nets_Trey Murphy III|Out|2026-12-14": "2026-12-14T19:21:14.044672+00:00",
     "INJ|chicago bulls_Leonard Miller|Out|2026-12-14": "2026-12-14T23:16:37.465001+00:00",
@@ -607,11 +588,11 @@
     }
   },
   "stats": {
-    "clv_count": 1,
-    "clv_sum": 0.0023446658851113966,
+    "clv_count": 2,
+    "clv_sum": -0.02215624155590501,
     "losses": 0,
     "pushes": 0,
-    "units": 0.71,
-    "wins": 1
+    "units": 1.86,
+    "wins": 2
   }
 }
