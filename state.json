@@ -118,15 +118,15 @@
     },
     "bade1318616ed803656414ff90a37fb5": {
       "away_team": "Denver Nuggets",
-      "cached_at": "2026-12-15T09:56:46.118817+00:00",
+      "cached_at": "2026-12-15T17:21:27.724104+00:00",
       "commence_time": "2026-12-16T04:10:00Z",
       "h2h_best_odds": {
-        "Denver Nuggets": 1.83,
-        "Portland Trail Blazers": 2.1
+        "Denver Nuggets": 1.81,
+        "Portland Trail Blazers": 2.12
       },
       "h2h_true_probs": {
-        "Denver Nuggets": 0.5386620264703903,
-        "Portland Trail Blazers": 0.4613379735296097
+        "Denver Nuggets": 0.540849093123931,
+        "Portland Trail Blazers": 0.4591509068760691
       },
       "home_team": "Portland Trail Blazers",
       "sport_key": "basketball_nba",
@@ -196,17 +196,35 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "e57194a2289b9f9bbc6466242a468a0b": {
-      "away_team": "San Antonio Spurs",
-      "cached_at": "2026-12-15T09:56:46.062719+00:00",
-      "commence_time": "2026-12-16T01:11:00Z",
+    "d1f98c3fc3a70c5b287e38df88abfb23": {
+      "away_team": "Goztepe",
+      "cached_at": "2026-12-15T17:21:27.389978+00:00",
+      "commence_time": "2026-12-18T17:00:00Z",
       "h2h_best_odds": {
-        "Cleveland Cavaliers": 2.67,
-        "San Antonio Spurs": 1.55
+        "Amed SK": 2.27,
+        "Draw": 3.65,
+        "Goztepe": 3.15
       },
       "h2h_true_probs": {
-        "Cleveland Cavaliers": 0.36787410614670357,
-        "San Antonio Spurs": 0.6321258938532964
+        "Amed SK": 0.42838851452745075,
+        "Draw": 0.2651727708096551,
+        "Goztepe": 0.3064387146628941
+      },
+      "home_team": "Amed SK",
+      "sport_key": "soccer_turkey_super_league",
+      "tournament": "Turkish S\u00fcper Lig"
+    },
+    "e57194a2289b9f9bbc6466242a468a0b": {
+      "away_team": "San Antonio Spurs",
+      "cached_at": "2026-12-15T17:21:27.652060+00:00",
+      "commence_time": "2026-12-16T01:11:00Z",
+      "h2h_best_odds": {
+        "Cleveland Cavaliers": 2.71,
+        "San Antonio Spurs": 1.54
+      },
+      "h2h_true_probs": {
+        "Cleveland Cavaliers": 0.3537031720053794,
+        "San Antonio Spurs": 0.6462968279946206
       },
       "home_team": "Cleveland Cavaliers",
       "sport_key": "basketball_nba",
@@ -228,6 +246,24 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
+    "f29d1de5158ec45a01d328bf59624bf1": {
+      "away_team": "Fenerbahce",
+      "cached_at": "2026-12-15T17:21:27.479957+00:00",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "h2h_best_odds": {
+        "Draw": 4.84,
+        "Fenerbahce": 1.5,
+        "Kasimpasa SK": 6.35
+      },
+      "h2h_true_probs": {
+        "Draw": 0.19012240125752355,
+        "Fenerbahce": 0.6685444391436081,
+        "Kasimpasa SK": 0.14133315959886852
+      },
+      "home_team": "Kasimpasa SK",
+      "sport_key": "soccer_turkey_super_league",
+      "tournament": "Turkish S\u00fcper Lig"
+    },
     "f4d948ed327d7ce30cc713731b47fee0": {
       "away_team": "Brooklyn Nets",
       "cached_at": "2026-12-14T17:50:39.195280+00:00",
@@ -247,7 +283,7 @@
   },
   "daily_credits": {
     "date": "2026-12-15",
-    "used": 4
+    "used": 7
   },
   "injuries_initialized": true,
   "known_injuries": {
@@ -367,14 +403,15 @@
   },
   "last_briefing_date": "2026-12-15",
   "last_motivation_date": "2026-12-14",
-  "last_odds_scan_ts": "2026-12-15T09:56:46.062621+00:00",
+  "last_odds_scan_ts": "2026-12-15T17:21:27.651945+00:00",
   "last_scanned": {
-    "basketball_nba|h2h": "2026-12-15T09:56:46.062610+00:00",
-    "basketball_nba|totals": "2026-12-15T09:56:46.017194+00:00",
+    "basketball_nba|h2h": "2026-12-15T17:21:27.651930+00:00",
+    "basketball_nba|totals": "2026-12-15T17:21:27.540481+00:00",
     "soccer_epl|h2h": "2026-12-14T17:50:38.994523+00:00",
     "soccer_epl|totals": "2026-12-14T17:50:39.127258+00:00",
     "soccer_italy_serie_a|h2h": "2026-12-14T17:50:41.081320+00:00",
-    "soccer_italy_serie_a|totals": "2026-12-14T17:50:41.276022+00:00"
+    "soccer_italy_serie_a|totals": "2026-12-14T17:50:41.276022+00:00",
+    "soccer_turkey_super_league|h2h": "2026-12-15T17:21:27.389821+00:00"
   },
   "open_picks": {},
   "sent_alerts": {
@@ -537,14 +574,14 @@
       "ts": "2026-12-14T17:50:39.295143+00:00"
     },
     "bade1318616ed803656414ff90a37fb5|h2h|Denver Nuggets": {
-      "last_prob": 0.5386620264703903,
+      "last_prob": 0.540849093123931,
       "open_prob": 0.5386620264703903,
-      "ts": "2026-12-15T09:56:46.118829+00:00"
+      "ts": "2026-12-15T17:21:27.724119+00:00"
     },
     "bade1318616ed803656414ff90a37fb5|h2h|Portland Trail Blazers": {
-      "last_prob": 0.4613379735296097,
+      "last_prob": 0.4591509068760691,
       "open_prob": 0.4613379735296097,
-      "ts": "2026-12-15T09:56:46.118831+00:00"
+      "ts": "2026-12-15T17:21:27.724122+00:00"
     },
     "bade1318616ed803656414ff90a37fb5|totals@231.5|Over": {
       "last_prob": 0.5027672488062294,
@@ -575,6 +612,16 @@
       "last_prob": 0.5221100549556397,
       "open_prob": 0.5221100549556397,
       "ts": "2026-12-15T09:56:46.017468+00:00"
+    },
+    "bade1318616ed803656414ff90a37fb5|totals@233.5|Over": {
+      "last_prob": 0.5183470109293319,
+      "open_prob": 0.5183470109293319,
+      "ts": "2026-12-15T17:21:27.540810+00:00"
+    },
+    "bade1318616ed803656414ff90a37fb5|totals@233.5|Under": {
+      "last_prob": 0.4816529890706681,
+      "open_prob": 0.4816529890706681,
+      "ts": "2026-12-15T17:21:27.540812+00:00"
     },
     "c1a10c3775ac149135effcb2e95d48e8|h2h|Dallas Mavericks": {
       "last_prob": 0.7278683716422661,
@@ -626,15 +673,40 @@
       "open_prob": 0.5,
       "ts": "2026-12-15T01:28:05.120665+00:00"
     },
+    "d1f98c3fc3a70c5b287e38df88abfb23|h2h|Amed SK": {
+      "last_prob": 0.42838851452745075,
+      "open_prob": 0.42838851452745075,
+      "ts": "2026-12-15T17:21:27.389986+00:00"
+    },
+    "d1f98c3fc3a70c5b287e38df88abfb23|h2h|Draw": {
+      "last_prob": 0.2651727708096551,
+      "open_prob": 0.2651727708096551,
+      "ts": "2026-12-15T17:21:27.389990+00:00"
+    },
+    "d1f98c3fc3a70c5b287e38df88abfb23|h2h|Goztepe": {
+      "last_prob": 0.3064387146628941,
+      "open_prob": 0.3064387146628941,
+      "ts": "2026-12-15T17:21:27.389988+00:00"
+    },
     "e57194a2289b9f9bbc6466242a468a0b|h2h|Cleveland Cavaliers": {
-      "last_prob": 0.36787410614670357,
+      "last_prob": 0.3537031720053794,
       "open_prob": 0.36787410614670357,
-      "ts": "2026-12-15T09:56:46.062725+00:00"
+      "ts": "2026-12-15T17:21:27.652071+00:00"
     },
     "e57194a2289b9f9bbc6466242a468a0b|h2h|San Antonio Spurs": {
-      "last_prob": 0.6321258938532964,
+      "last_prob": 0.6462968279946206,
       "open_prob": 0.6321258938532964,
-      "ts": "2026-12-15T09:56:46.062727+00:00"
+      "ts": "2026-12-15T17:21:27.652075+00:00"
+    },
+    "e57194a2289b9f9bbc6466242a468a0b|totals@224.5|Over": {
+      "last_prob": 0.49062085815062206,
+      "open_prob": 0.49062085815062206,
+      "ts": "2026-12-15T17:21:27.540738+00:00"
+    },
+    "e57194a2289b9f9bbc6466242a468a0b|totals@224.5|Under": {
+      "last_prob": 0.5093791418493779,
+      "open_prob": 0.5093791418493779,
+      "ts": "2026-12-15T17:21:27.540741+00:00"
     },
     "e57194a2289b9f9bbc6466242a468a0b|totals@225.5|Over": {
       "last_prob": 0.5,
@@ -675,6 +747,21 @@
       "last_prob": 0.5035645841830958,
       "open_prob": 0.5035645841830958,
       "ts": "2026-12-15T01:28:05.120345+00:00"
+    },
+    "f29d1de5158ec45a01d328bf59624bf1|h2h|Draw": {
+      "last_prob": 0.19012240125752355,
+      "open_prob": 0.19012240125752355,
+      "ts": "2026-12-15T17:21:27.479975+00:00"
+    },
+    "f29d1de5158ec45a01d328bf59624bf1|h2h|Fenerbahce": {
+      "last_prob": 0.6685444391436081,
+      "open_prob": 0.6685444391436081,
+      "ts": "2026-12-15T17:21:27.479971+00:00"
+    },
+    "f29d1de5158ec45a01d328bf59624bf1|h2h|Kasimpasa SK": {
+      "last_prob": 0.14133315959886852,
+      "open_prob": 0.14133315959886852,
+      "ts": "2026-12-15T17:21:27.479974+00:00"
     },
     "f4d948ed327d7ce30cc713731b47fee0|h2h|Brooklyn Nets": {
       "last_prob": 0.250104942625052,
