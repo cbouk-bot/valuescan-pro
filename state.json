@@ -18,22 +18,6 @@
       "sport_key": "soccer_germany_bundesliga",
       "tournament": "German Bundesliga"
     },
-    "18b48d840f42cf5c005542fcfa5aa5d3": {
-      "away_team": "Atlanta Hawks",
-      "cached_at": "2026-12-15T01:28:05.221207+00:00",
-      "commence_time": "2026-12-15T02:10:00Z",
-      "h2h_best_odds": {
-        "Atlanta Hawks": 2.04,
-        "Phoenix Suns": 1.89
-      },
-      "h2h_true_probs": {
-        "Atlanta Hawks": 0.4803748358912127,
-        "Phoenix Suns": 0.5196251641087872
-      },
-      "home_team": "Phoenix Suns",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "2d1953b6e59e78fc4fa48b33501f0ed4": {
       "away_team": "Inter Milan",
       "cached_at": "2026-12-16T01:04:00.073654+00:00",
@@ -51,22 +35,6 @@
       "home_team": "Lecce",
       "sport_key": "soccer_italy_serie_a",
       "tournament": "Italian Serie A"
-    },
-    "522e09623b9c203304b3d3d82d727fd4": {
-      "away_team": "Minnesota Timberwolves",
-      "cached_at": "2026-12-15T01:28:05.221974+00:00",
-      "commence_time": "2026-12-15T02:10:00Z",
-      "h2h_best_odds": {
-        "Minnesota Timberwolves": 1.52,
-        "Utah Jazz": 2.9
-      },
-      "h2h_true_probs": {
-        "Minnesota Timberwolves": 0.6491923492311525,
-        "Utah Jazz": 0.35080765076884746
-      },
-      "home_team": "Utah Jazz",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
     },
     "986482be02b11ae3818dd624e2463771": {
       "away_team": "Willem II",
@@ -120,22 +88,6 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "d14b3874b13c4a8222d11b881936eb0f": {
-      "away_team": "New Orleans Pelicans",
-      "cached_at": "2026-12-15T01:28:05.223184+00:00",
-      "commence_time": "2026-12-15T03:10:00Z",
-      "h2h_best_odds": {
-        "Los Angeles Lakers": 1.37,
-        "New Orleans Pelicans": 3.5
-      },
-      "h2h_true_probs": {
-        "Los Angeles Lakers": 0.7270753123677492,
-        "New Orleans Pelicans": 0.27292468763225086
-      },
-      "home_team": "Los Angeles Lakers",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "d1f98c3fc3a70c5b287e38df88abfb23": {
       "away_team": "Goztepe",
       "cached_at": "2026-12-15T17:21:27.389978+00:00",
@@ -167,22 +119,6 @@
         "San Antonio Spurs": 0.6462968279946206
       },
       "home_team": "Cleveland Cavaliers",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "ed41f375a2f17a48806f9238016f5ff9": {
-      "away_team": "New York Knicks",
-      "cached_at": "2026-12-15T01:28:05.179928+00:00",
-      "commence_time": "2026-12-15T01:40:00Z",
-      "h2h_best_odds": {
-        "Houston Rockets": 1.93,
-        "New York Knicks": 2.0
-      },
-      "h2h_true_probs": {
-        "Houston Rockets": 0.5078855658341582,
-        "New York Knicks": 0.49211443416584166
-      },
-      "home_team": "Houston Rockets",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
