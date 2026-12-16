@@ -320,22 +320,6 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "bade1318616ed803656414ff90a37fb5": {
-      "away_team": "Denver Nuggets",
-      "cached_at": "2026-12-15T17:21:27.724104+00:00",
-      "commence_time": "2026-12-16T04:10:00Z",
-      "h2h_best_odds": {
-        "Denver Nuggets": 1.81,
-        "Portland Trail Blazers": 2.12
-      },
-      "h2h_true_probs": {
-        "Denver Nuggets": 0.540849093123931,
-        "Portland Trail Blazers": 0.4591509068760691
-      },
-      "home_team": "Portland Trail Blazers",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "d1f98c3fc3a70c5b287e38df88abfb23": {
       "away_team": "Goztepe",
       "cached_at": "2026-12-16T08:52:17.779214+00:00",
@@ -353,22 +337,6 @@
       "home_team": "Amed SK",
       "sport_key": "soccer_turkey_super_league",
       "tournament": "Turkish S\u00fcper Lig"
-    },
-    "e57194a2289b9f9bbc6466242a468a0b": {
-      "away_team": "San Antonio Spurs",
-      "cached_at": "2026-12-15T17:21:27.652060+00:00",
-      "commence_time": "2026-12-16T01:11:00Z",
-      "h2h_best_odds": {
-        "Cleveland Cavaliers": 2.71,
-        "San Antonio Spurs": 1.54
-      },
-      "h2h_true_probs": {
-        "Cleveland Cavaliers": 0.3537031720053794,
-        "San Antonio Spurs": 0.6462968279946206
-      },
-      "home_team": "Cleveland Cavaliers",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
     },
     "e746cc4d682ab4de0e5f5f8d43e995c2": {
       "away_team": "Utah Jazz",
@@ -469,7 +437,7 @@
     "atlanta hawks_Jalen Johnson": "Out",
     "atlanta hawks_Luguentz Dort": "Out",
     "atlanta hawks_Mouhamed Gueye": "Out",
-    "boston celtics_Derrick White": "Day-To-Day",
+    "boston celtics_Derrick White": "Out",
     "boston celtics_Jayson Tatum": "Day-To-Day",
     "boston celtics_Mitchell Robinson": "Day-To-Day",
     "boston celtics_Payton Pritchard": "Day-To-Day",
@@ -485,14 +453,15 @@
     "cleveland cavaliers_Nae'Qwan Tomlin": "Out",
     "cleveland cavaliers_Norchad Omier": "Out",
     "dallas mavericks_Dereck Lively II": "Out",
-    "dallas mavericks_Jett Howard": "Day-To-Day",
+    "dallas mavericks_Jett Howard": "Out",
     "dallas mavericks_Kyrie Irving": "Day-To-Day",
     "dallas mavericks_Moussa Cisse": "Day-To-Day",
-    "dallas mavericks_P.J. Washington": "Day-To-Day",
+    "dallas mavericks_P.J. Washington": "Out",
     "dallas mavericks_Sergio de Larrea": "Out",
     "dallas mavericks_Tarik Biberovic": "Out",
     "denver nuggets_Spencer Jones": "Out",
     "detroit pistons_Cade Cunningham": "Out",
+    "detroit pistons_Isaiah Joe": "Day-To-Day",
     "detroit pistons_Jalen Duren": "Out",
     "detroit pistons_Javonte Green": "Out",
     "detroit pistons_Paul Reed": "Out",
@@ -526,13 +495,14 @@
     "milwaukee bucks_Kasparas Jakucionis": "Out",
     "milwaukee bucks_Kyle Kuzma": "Day-To-Day",
     "milwaukee bucks_Myles Turner": "Out",
-    "milwaukee bucks_Nate Ament": "Day-To-Day",
+    "milwaukee bucks_Nate Ament": "Out",
     "minnesota timberwolves_Anthony Edwards": "Out",
     "minnesota timberwolves_Donte DiVincenzo": "Out",
     "minnesota timberwolves_Jaylen Clark": "Out",
-    "minnesota timberwolves_Joan Beringer": "Day-To-Day",
+    "minnesota timberwolves_Joan Beringer": "Out",
     "minnesota timberwolves_LaMelo Ball": "Out",
     "minnesota timberwolves_Terrence Shannon Jr.": "Day-To-Day",
+    "new orleans pelicans_AJ Johnson": "Day-To-Day",
     "new orleans pelicans_Bennedict Mathurin": "Out",
     "new orleans pelicans_Karlo Matkovic": "Out",
     "new york knicks_Andre Drummond": "Day-To-Day",
@@ -555,6 +525,7 @@
     "philadelphia 76ers_Dominick Barlow": "Day-To-Day",
     "philadelphia 76ers_Jaylen Brown": "Out",
     "philadelphia 76ers_Joel Embiid": "Day-To-Day",
+    "philadelphia 76ers_Labaron Philon Jr.": "Out",
     "phoenix suns_Collin Gillespie": "Out",
     "phoenix suns_Khaman Maluach": "Day-To-Day",
     "phoenix suns_Koa Peat": "Out",
@@ -575,6 +546,7 @@
     "san antonio spurs_Luke Kornet": "Day-To-Day",
     "toronto raptors_Allen Graves": "Day-To-Day",
     "toronto raptors_Collin Murray-Boyles": "Day-To-Day",
+    "toronto raptors_Jamison Battle": "Day-To-Day",
     "toronto raptors_Kawhi Leonard": "Out",
     "toronto raptors_RJ Barrett": "Day-To-Day",
     "toronto raptors_Trayce Jackson-Davis": "Out",
@@ -900,9 +872,12 @@
     "EV|8f086ea69c49c3442192198a95bc79e8|h2h": "2026-12-16T08:52:23.704413+00:00",
     "EV|acd153129308ebf0636ee9f5f501fb72|h2h": "2026-12-16T08:52:20.197029+00:00",
     "EV|e746cc4d682ab4de0e5f5f8d43e995c2|h2h": "2026-12-16T08:52:25.463652+00:00",
+    "INJ|boston celtics_Derrick White|Out|2026-12-16": "2026-12-16T18:38:40.612738+00:00",
     "INJ|brooklyn nets_Trey Murphy III|Out|2026-12-14": "2026-12-14T19:21:14.044672+00:00",
     "INJ|chicago bulls_Leonard Miller|Out|2026-12-14": "2026-12-14T23:16:37.465001+00:00",
+    "INJ|dallas mavericks_Jett Howard|Out|2026-12-16": "2026-12-16T18:38:42.384558+00:00",
     "INJ|dallas mavericks_Kyrie Irving|Out|2026-12-14": "2026-12-14T23:16:39.103992+00:00",
+    "INJ|dallas mavericks_P.J. Washington|Out|2026-12-16": "2026-12-16T18:38:44.124634+00:00",
     "INJ|detroit pistons_Javonte Green|Out|2026-12-14": "2026-12-14T19:21:15.709876+00:00",
     "INJ|detroit pistons_Paul Reed|Out|2026-12-14": "2026-12-14T19:21:17.401323+00:00",
     "INJ|houston rockets_Alperen Sengun|Out|2026-12-15": "2026-12-15T01:28:02.258917+00:00",
@@ -916,6 +891,7 @@
     "INJ|milwaukee bucks_Jaime Jaquez Jr.|Out|2026-12-15": "2026-12-15T23:12:18.960690+00:00",
     "INJ|milwaukee bucks_Kasparas Jakucionis|Out|2026-12-16": "2026-12-16T16:33:59.269677+00:00",
     "INJ|milwaukee bucks_Kyle Kuzma|Out|2026-12-14": "2026-12-14T21:12:17.891175+00:00",
+    "INJ|milwaukee bucks_Nate Ament|Out|2026-12-16": "2026-12-16T18:38:45.875862+00:00",
     "INJ|new york knicks_Mohamed Diawara|Out|2026-12-15": "2026-12-15T23:12:20.586047+00:00",
     "INJ|phoenix suns_Koa Peat|Out|2026-12-15": "2026-12-15T01:28:03.865835+00:00",
     "INJ|portland trail blazers_Yang Hansen|Out|2026-12-15": "2026-12-15T15:34:50.832774+00:00",
