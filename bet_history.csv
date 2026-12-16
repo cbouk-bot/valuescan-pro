@@ -1,3 +1,7 @@
 pick_id,logged_utc,type,tournament,match,kickoff_utc,market,pick,odd,edge_pct,stake_units,clv_pct,result,pnl_units
 MODEL|8c46b2e825f00219fbdec92b9216d252|h2h,2026-12-14 17:50,STAT_MODEL,NBA Basketball,Orlando Magic vs Philadelphia 76ers,"Dec 15, 2026 — 00:10 UTC",Match Winner,Orlando Magic@2.15,2.15,22.81,1.0,-2.45,WIN,1.15
 MODEL|69e8360e54f526b39c6a48eb5082592d|totals@2.5,2026-12-14 17:50,STAT_MODEL,Italian Serie A,Juventus vs Monza,"Dec 14, 2026 — 19:45 UTC",Over/Under,Over@1.71,1.71,15.21,1.0,0.23,WIN,0.71
+EV|026080c40e97796947786400a5843ec9|h2h,2026-12-16 01:03,VALUE_EV,German Bundesliga,Bayern Munich vs Werder Bremen,"Dec 18, 2026 — 19:30 UTC",Match Winner,Bayern Munich@1.36,1.36,0.88,0.31,,PENDING,0.0
+MODEL|026080c40e97796947786400a5843ec9|totals@4.0,2026-12-16 01:03,STAT_MODEL,German Bundesliga,Bayern Munich vs Werder Bremen,"Dec 18, 2026 — 19:30 UTC",Over/Under,Under@1.87,1.87,11.11,1.0,,PENDING,0.0
+MODEL|986482be02b11ae3818dd624e2463771|h2h,2026-12-16 01:03,STAT_MODEL,Dutch Eredivisie,SC Telstar vs Willem II,"Dec 18, 2026 — 19:00 UTC",Match Winner,SC Telstar@1.71,1.71,11.93,1.0,,PENDING,0.0
+EV|2d1953b6e59e78fc4fa48b33501f0ed4|h2h,2026-12-16 01:04,VALUE_EV,Italian Serie A,Lecce vs Inter Milan,"Dec 18, 2026 — 19:45 UTC",Match Winner,Inter Milan@1.34,1.34,2.54,0.94,,PENDING,0.0
