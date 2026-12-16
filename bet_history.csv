@@ -10,3 +10,9 @@ MODEL|2b68e7dbac365b07cf0f50bb3b6ae033|h2h,2026-12-16 08:52,STAT_MODEL,NBA Baske
 EV|8f086ea69c49c3442192198a95bc79e8|h2h,2026-12-16 08:52,VALUE_EV,NBA Basketball,Toronto Raptors vs San Antonio Spurs,"Dec 17, 2026 — 00:40 UTC",Match Winner,Toronto Raptors@2.06,2.06,0.52,0.25,,PENDING,0.0
 EV|e746cc4d682ab4de0e5f5f8d43e995c2|h2h,2026-12-16 08:52,VALUE_EV,NBA Basketball,Chicago Bulls vs Utah Jazz,"Dec 17, 2026 — 01:10 UTC",Match Winner,Utah Jazz@2.15,2.15,2.01,0.25,,PENDING,0.0
 EV|22473e82c56f0132a1d7b7f6a17369b2|h2h,2026-12-16 08:52,VALUE_EV,NBA Basketball,Memphis Grizzlies vs Miami Heat,"Dec 17, 2026 — 01:10 UTC",Match Winner,Memphis Grizzlies@2.2,2.2,4.38,0.46,,PENDING,0.0
+MODEL|4e063d889e9d5d8bc623315204500961|h2h,2026-12-16 16:34,STAT_MODEL,Spanish La Liga,Sevilla vs Real Racing Club de Santander,"Dec 19, 2026 — 13:00 UTC",Match Winner,Sevilla@1.57,1.57,9.11,1.0,,PENDING,0.0
+EV|3e1b08cd98612c721defb58a375b1920|h2h,2026-12-16 16:34,VALUE_EV,Spanish La Liga,Valencia vs Espanyol,"Dec 19, 2026 — 15:15 UTC",Match Winner,Valencia@2.27,2.27,2.37,0.25,,PENDING,0.0
+EV|3e1b08cd98612c721defb58a375b1920|totals@2.5,2026-12-16 16:34,VALUE_EV,Spanish La Liga,Valencia vs Espanyol,"Dec 19, 2026 — 15:15 UTC",Over/Under,Under@1.86,1.86,2.73,0.4,,PENDING,0.0
+MODEL|66284619d2539becc21eabc92bcfdc67|h2h,2026-12-16 16:34,STAT_MODEL,English Premier League,Leeds United vs Fulham,"Dec 19, 2026 — 15:00 UTC",Match Winner,Leeds United@1.87,1.87,7.87,0.85,,PENDING,0.0
+MODEL|fc73f0c76cc7c7d2a4c371486578dddd|totals@3.0,2026-12-16 16:34,STAT_MODEL,English Premier League,Brentford vs Newcastle United,"Dec 19, 2026 — 12:30 UTC",Over/Under,Under@1.91,1.91,16.61,1.0,,PENDING,0.0
+MODEL|f5e520d67f4c776f3b24ba967e835d4c|totals@3.0,2026-12-16 16:34,STAT_MODEL,English Premier League,Bournemouth vs Coventry City,"Dec 19, 2026 — 15:00 UTC",Over/Under,Over@1.91,1.91,9.44,0.97,,PENDING,0.0
