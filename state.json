@@ -750,25 +750,6 @@
       "stake_units": 0.31,
       "tournament": "German Bundesliga"
     },
-    "EV|22473e82c56f0132a1d7b7f6a17369b2|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Miami Heat",
-      "closing_fair_odd": 2.219,
-      "home_team": "Memphis Grizzlies",
-      "kickoff_iso": "2026-12-17T01:10:00Z",
-      "kickoff_str": "Dec 17, 2026 \u2014 01:10 UTC",
-      "logged_at": "2026-12-16T08:52:27.264140+00:00",
-      "market": "h2h",
-      "match": "Memphis Grizzlies vs Miami Heat",
-      "odd": 2.2,
-      "open_fair_odd": 2.11,
-      "pick_id": "EV|22473e82c56f0132a1d7b7f6a17369b2|h2h",
-      "point": null,
-      "selection": "Memphis Grizzlies",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.46,
-      "tournament": "NBA Basketball"
-    },
     "EV|2d1953b6e59e78fc4fa48b33501f0ed4|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Inter Milan",
@@ -864,25 +845,6 @@
       "stake_units": 0.25,
       "tournament": "Italian Serie A"
     },
-    "EV|8f086ea69c49c3442192198a95bc79e8|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "San Antonio Spurs",
-      "closing_fair_odd": 2.05,
-      "home_team": "Toronto Raptors",
-      "kickoff_iso": "2026-12-17T00:40:00Z",
-      "kickoff_str": "Dec 17, 2026 \u2014 00:40 UTC",
-      "logged_at": "2026-12-16T08:52:23.704449+00:00",
-      "market": "h2h",
-      "match": "Toronto Raptors vs San Antonio Spurs",
-      "odd": 2.06,
-      "open_fair_odd": 2.05,
-      "pick_id": "EV|8f086ea69c49c3442192198a95bc79e8|h2h",
-      "point": null,
-      "selection": "Toronto Raptors",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
-    },
     "EV|a59c135ff20f24b122d68dc19653f8b5|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Lazio",
@@ -902,25 +864,6 @@
       "stake_units": 0.25,
       "tournament": "Italian Serie A"
     },
-    "EV|e746cc4d682ab4de0e5f5f8d43e995c2|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Utah Jazz",
-      "closing_fair_odd": 2.048,
-      "home_team": "Chicago Bulls",
-      "kickoff_iso": "2026-12-17T01:10:00Z",
-      "kickoff_str": "Dec 17, 2026 \u2014 01:10 UTC",
-      "logged_at": "2026-12-16T08:52:25.463684+00:00",
-      "market": "h2h",
-      "match": "Chicago Bulls vs Utah Jazz",
-      "odd": 2.15,
-      "open_fair_odd": 2.11,
-      "pick_id": "EV|e746cc4d682ab4de0e5f5f8d43e995c2|h2h",
-      "point": null,
-      "selection": "Utah Jazz",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
-    },
     "MODEL|026080c40e97796947786400a5843ec9|totals@4.0": {
       "alert_type": "STAT_MODEL",
       "away_team": "Werder Bremen",
@@ -939,25 +882,6 @@
       "sport_key": "soccer_germany_bundesliga",
       "stake_units": 1.0,
       "tournament": "German Bundesliga"
-    },
-    "MODEL|2b68e7dbac365b07cf0f50bb3b6ae033|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Dallas Mavericks",
-      "closing_fair_odd": 1.69,
-      "home_team": "Brooklyn Nets",
-      "kickoff_iso": "2026-12-17T00:40:00Z",
-      "kickoff_str": "Dec 17, 2026 \u2014 00:40 UTC",
-      "logged_at": "2026-12-16T08:52:21.945298+00:00",
-      "market": "h2h",
-      "match": "Brooklyn Nets vs Dallas Mavericks",
-      "odd": 1.67,
-      "open_fair_odd": 1.69,
-      "pick_id": "MODEL|2b68e7dbac365b07cf0f50bb3b6ae033|h2h",
-      "point": null,
-      "selection": "Dallas Mavericks",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
     },
     "MODEL|4e063d889e9d5d8bc623315204500961|h2h": {
       "alert_type": "STAT_MODEL",
@@ -2278,11 +2202,11 @@
     }
   },
   "stats": {
-    "clv_count": 3,
-    "clv_sum": -0.0172542807715913,
-    "losses": 1,
+    "clv_count": 7,
+    "clv_sum": 0.017031720479790735,
+    "losses": 3,
     "pushes": 0,
-    "units": 1.61,
-    "wins": 2
+    "units": 2.33,
+    "wins": 4
   }
 }
