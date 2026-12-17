@@ -21,3 +21,11 @@ EV|a59c135ff20f24b122d68dc19653f8b5|h2h,2026-12-17 00:51,VALUE_EV,Italian Serie 
 EV|609b2e14389497dc5d19d823b8afba64|h2h,2026-12-17 00:51,VALUE_EV,Italian Serie A,AS Roma vs Juventus,"Dec 19, 2026 — 19:45 UTC",Match Winner,AS Roma@1.99,1.99,1.64,0.25,,PENDING,0.0
 MODEL|b857ec611e5bcede079ed808e01ddc22|totals@2.5,2026-12-17 00:51,STAT_MODEL,Italian Serie A,Sassuolo vs Parma,"Dec 19, 2026 — 14:00 UTC",Over/Under,Under@2.07,2.07,14.37,1.0,,PENDING,0.0
 MODEL|609b2e14389497dc5d19d823b8afba64|totals@2.5,2026-12-17 00:51,STAT_MODEL,Italian Serie A,AS Roma vs Juventus,"Dec 19, 2026 — 19:45 UTC",Over/Under,Over@1.79,1.79,8.66,1.0,,PENDING,0.0
+MODEL|8ac5b003b54f97671b2b630b57721a36|h2h,2026-12-17 08:47,STAT_MODEL,Turkish Süper Lig,Basaksehir vs Erzurum BB,"Dec 19, 2026 — 13:00 UTC",Match Winner,Basaksehir@1.62,1.62,18.24,1.0,,PENDING,0.0
+EV|89ba6600a4435ce9f3105249d817181f|h2h,2026-12-17 08:47,VALUE_EV,German Bundesliga,Augsburg vs SC Paderborn,"Dec 19, 2026 — 14:30 UTC",Match Winner,Augsburg@1.7,1.7,2.47,0.44,,PENDING,0.0
+MODEL|93366399c3dcfe51628430ae56bb543d|h2h,2026-12-17 08:47,STAT_MODEL,German Bundesliga,Bayer Leverkusen vs Eintracht Frankfurt,"Dec 19, 2026 — 14:30 UTC",Match Winner,Bayer Leverkusen@1.5,1.5,8.94,1.0,,PENDING,0.0
+EV|49b6a52e56428849ae93399bf72cae75|h2h,2026-12-17 08:47,VALUE_EV,German Bundesliga,Elversberg vs Hamburger SV,"Dec 19, 2026 — 14:30 UTC",Match Winner,Elversberg@1.88,1.88,1.33,0.25,,PENDING,0.0
+EV|97932228df42d4a81f22f3863058756c|h2h,2026-12-17 08:47,VALUE_EV,German Bundesliga,RB Leipzig vs Borussia Dortmund,"Dec 19, 2026 — 17:30 UTC",Match Winner,RB Leipzig@2.22,2.22,0.86,0.25,,PENDING,0.0
+MODEL|89ba6600a4435ce9f3105249d817181f|totals@3.5,2026-12-17 08:47,STAT_MODEL,German Bundesliga,Augsburg vs SC Paderborn,"Dec 19, 2026 — 14:30 UTC",Over/Under,Over@1.99,1.99,3.17,0.3,,PENDING,0.0
+MODEL|93366399c3dcfe51628430ae56bb543d|totals@4.0,2026-12-17 08:47,STAT_MODEL,German Bundesliga,Bayer Leverkusen vs Eintracht Frankfurt,"Dec 19, 2026 — 14:30 UTC",Over/Under,Over@1.96,1.96,4.21,0.41,,PENDING,0.0
+EV|031ed5df797e224f00ff459e454c7013|h2h,2026-12-17 08:47,VALUE_EV,Spanish La Liga,CA Osasuna vs Villarreal,"Dec 19, 2026 — 17:30 UTC",Match Winner,Villarreal@2.37,2.37,0.97,0.25,,PENDING,0.0
