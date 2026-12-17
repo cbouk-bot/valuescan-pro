@@ -16,3 +16,8 @@ EV|3e1b08cd98612c721defb58a375b1920|totals@2.5,2026-12-16 16:34,VALUE_EV,Spanish
 MODEL|66284619d2539becc21eabc92bcfdc67|h2h,2026-12-16 16:34,STAT_MODEL,English Premier League,Leeds United vs Fulham,"Dec 19, 2026 — 15:00 UTC",Match Winner,Leeds United@1.87,1.87,7.87,0.85,,PENDING,0.0
 MODEL|fc73f0c76cc7c7d2a4c371486578dddd|totals@3.0,2026-12-16 16:34,STAT_MODEL,English Premier League,Brentford vs Newcastle United,"Dec 19, 2026 — 12:30 UTC",Over/Under,Under@1.91,1.91,16.61,1.0,,PENDING,0.0
 MODEL|f5e520d67f4c776f3b24ba967e835d4c|totals@3.0,2026-12-16 16:34,STAT_MODEL,English Premier League,Bournemouth vs Coventry City,"Dec 19, 2026 — 15:00 UTC",Over/Under,Over@1.91,1.91,9.44,0.97,,PENDING,0.0
+EV|4803af2228ffc2b4511612e2caea5f11|h2h,2026-12-17 00:51,VALUE_EV,Dutch Eredivisie,Excelsior vs AZ Alkmaar,"Dec 19, 2026 — 15:30 UTC",Match Winner,AZ Alkmaar@1.83,1.83,1.48,0.25,,PENDING,0.0
+EV|a59c135ff20f24b122d68dc19653f8b5|h2h,2026-12-17 00:51,VALUE_EV,Italian Serie A,Frosinone vs Lazio,"Dec 18, 2026 — 17:30 UTC",Match Winner,Lazio@2.33,2.33,2.07,0.25,,PENDING,0.0
+EV|609b2e14389497dc5d19d823b8afba64|h2h,2026-12-17 00:51,VALUE_EV,Italian Serie A,AS Roma vs Juventus,"Dec 19, 2026 — 19:45 UTC",Match Winner,AS Roma@1.99,1.99,1.64,0.25,,PENDING,0.0
+MODEL|b857ec611e5bcede079ed808e01ddc22|totals@2.5,2026-12-17 00:51,STAT_MODEL,Italian Serie A,Sassuolo vs Parma,"Dec 19, 2026 — 14:00 UTC",Over/Under,Under@2.07,2.07,14.37,1.0,,PENDING,0.0
+MODEL|609b2e14389497dc5d19d823b8afba64|totals@2.5,2026-12-17 00:51,STAT_MODEL,Italian Serie A,AS Roma vs Juventus,"Dec 19, 2026 — 19:45 UTC",Over/Under,Over@1.79,1.79,8.66,1.0,,PENDING,0.0
