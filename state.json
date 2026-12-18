@@ -126,22 +126,6 @@
       "sport_key": "soccer_netherlands_eredivisie",
       "tournament": "Dutch Eredivisie"
     },
-    "1dd29cca19d34e7c3ce46c2f17be593f": {
-      "away_team": "Atlanta Hawks",
-      "cached_at": "2026-12-17T16:37:34.194979+00:00",
-      "commence_time": "2026-12-18T02:10:00Z",
-      "h2h_best_odds": {
-        "Atlanta Hawks": 2.59,
-        "Denver Nuggets": 1.59
-      },
-      "h2h_true_probs": {
-        "Atlanta Hawks": 0.37819870597238225,
-        "Denver Nuggets": 0.6218012940276177
-      },
-      "home_team": "Denver Nuggets",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "23950bc108c9b904ab75e600724a82b9": {
       "away_team": "Los Angeles Lakers",
       "cached_at": "2026-12-18T08:46:26.263841+00:00",
@@ -828,22 +812,6 @@
       "sport_key": "soccer_italy_serie_a",
       "tournament": "Italian Serie A"
     },
-    "bbac99a30df5c40cf51a325fe9bc2847": {
-      "away_team": "Dallas Mavericks",
-      "cached_at": "2026-12-17T16:37:30.473123+00:00",
-      "commence_time": "2026-12-18T00:10:00Z",
-      "h2h_best_odds": {
-        "Dallas Mavericks": 3.6,
-        "Philadelphia 76ers": 1.35
-      },
-      "h2h_true_probs": {
-        "Dallas Mavericks": 0.25582342447031914,
-        "Philadelphia 76ers": 0.7441765755296809
-      },
-      "home_team": "Philadelphia 76ers",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "bfcd460f28a448ec83a6fc205ec7164d": {
       "away_team": "Ajax",
       "cached_at": "2026-12-18T16:32:52.885601+00:00",
@@ -1092,22 +1060,6 @@
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
     },
-    "e70266663a38061d0040939fdb73dfbf": {
-      "away_team": "Portland Trail Blazers",
-      "cached_at": "2026-12-17T16:37:32.473265+00:00",
-      "commence_time": "2026-12-18T00:10:00Z",
-      "h2h_best_odds": {
-        "Indiana Pacers": 2.16,
-        "Portland Trail Blazers": 1.8
-      },
-      "h2h_true_probs": {
-        "Indiana Pacers": 0.4564610839063216,
-        "Portland Trail Blazers": 0.5435389160936784
-      },
-      "home_team": "Indiana Pacers",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "e94f5c71026ade0f402b327edd012325": {
       "away_team": "Alanyaspor",
       "cached_at": "2026-12-18T00:49:18.344136+00:00",
@@ -1355,7 +1307,7 @@
     "detroit pistons_Paul Reed": "Out",
     "detroit pistons_Taurean Prince": "Out",
     "golden state warriors_De'Anthony Melton": "Day-To-Day",
-    "golden state warriors_Draymond Green": "Day-To-Day",
+    "golden state warriors_Draymond Green": "Out",
     "golden state warriors_Gary Payton II": "Day-To-Day",
     "golden state warriors_Jimmy Butler III": "Out",
     "golden state warriors_Kristaps Porzingis": "Out",
@@ -1384,6 +1336,8 @@
     "memphis grizzlies_Quinten Post": "Day-To-Day",
     "memphis grizzlies_Richie Saunders": "Out",
     "memphis grizzlies_Ty Jerome": "Out",
+    "miami heat_Andrew Wiggins": "Out",
+    "miami heat_Davion Mitchell": "Day-To-Day",
     "miami heat_Nikola Jovic": "Day-To-Day",
     "milwaukee bucks_Gary Trent Jr.": "Day-To-Day",
     "milwaukee bucks_Jaime Jaquez Jr.": "Out",
@@ -1402,7 +1356,7 @@
     "minnesota timberwolves_Terrence Shannon Jr.": "Out",
     "new orleans pelicans_AJ Johnson": "Day-To-Day",
     "new orleans pelicans_Bennedict Mathurin": "Out",
-    "new orleans pelicans_Bryce McGowens": "Day-To-Day",
+    "new orleans pelicans_Bryce McGowens": "Out",
     "new orleans pelicans_Karlo Matkovic": "Out",
     "new york knicks_Andre Drummond": "Day-To-Day",
     "new york knicks_Jalen Brunson": "Day-To-Day",
@@ -1420,6 +1374,7 @@
     "orlando magic_Jonathan Isaac": "Out",
     "orlando magic_Noah Penda": "Out",
     "orlando magic_Paolo Banchero": "Out",
+    "orlando magic_Wendell Carter Jr.": "Day-To-Day",
     "philadelphia 76ers_Ariel Hukporti": "Out",
     "philadelphia 76ers_Dean Wade": "Out",
     "philadelphia 76ers_Dominick Barlow": "Day-To-Day",
@@ -2641,6 +2596,7 @@
     "INJ|detroit pistons_Javonte Green|Out|2026-12-14": "2026-12-14T19:21:15.709876+00:00",
     "INJ|detroit pistons_Paul Reed|Out|2026-12-14": "2026-12-14T19:21:17.401323+00:00",
     "INJ|golden state warriors_De'Anthony Melton|Out|2026-12-17": "2026-12-17T00:51:01.440408+00:00",
+    "INJ|golden state warriors_Draymond Green|Out|2026-12-18": "2026-12-18T18:40:32.423734+00:00",
     "INJ|golden state warriors_Stephen Curry|Out|2026-12-16": "2026-12-16T22:30:34.177259+00:00",
     "INJ|houston rockets_Alperen Sengun|Out|2026-12-15": "2026-12-15T01:28:02.258917+00:00",
     "INJ|houston rockets_Fred VanVleet|Out|2026-12-14": "2026-12-14T19:21:19.073980+00:00",
@@ -2654,6 +2610,7 @@
     "INJ|los angeles lakers_Bronny James|Out|2026-12-18": "2026-12-18T00:48:59.423878+00:00",
     "INJ|los angeles lakers_Cameron Carr|Out|2026-12-17": "2026-12-17T02:42:02.341170+00:00",
     "INJ|memphis grizzlies_Karim Lopez|Out|2026-12-16": "2026-12-16T01:03:49.057168+00:00",
+    "INJ|miami heat_Andrew Wiggins|Out|2026-12-18": "2026-12-18T18:40:34.210972+00:00",
     "INJ|milwaukee bucks_Jaime Jaquez Jr.|Out|2026-12-14": "2026-12-14T21:12:19.740453+00:00",
     "INJ|milwaukee bucks_Jaime Jaquez Jr.|Out|2026-12-15": "2026-12-15T23:12:18.960690+00:00",
     "INJ|milwaukee bucks_Jaime Jaquez Jr.|Out|2026-12-18": "2026-12-18T00:49:01.086158+00:00",
@@ -2662,6 +2619,7 @@
     "INJ|milwaukee bucks_Nate Ament|Out|2026-12-16": "2026-12-16T18:38:45.875862+00:00",
     "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-17": "2026-12-17T02:42:04.068773+00:00",
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-16": "2026-12-16T20:36:12.749734+00:00",
+    "INJ|new orleans pelicans_Bryce McGowens|Out|2026-12-18": "2026-12-18T18:40:36.006707+00:00",
     "INJ|new york knicks_Mohamed Diawara|Out|2026-12-15": "2026-12-15T23:12:20.586047+00:00",
     "INJ|new york knicks_Mohamed Diawara|Out|2026-12-18": "2026-12-18T16:32:42.872920+00:00",
     "INJ|phoenix suns_Koa Peat|Out|2026-12-15": "2026-12-15T01:28:03.865835+00:00",
@@ -4169,26 +4127,6 @@
       "open_prob": 0.47720164501327744,
       "ts": "2026-12-18T00:49:13.128954+00:00"
     },
-    "bade1318616ed803656414ff90a37fb5|h2h|Denver Nuggets": {
-      "last_prob": 0.540849093123931,
-      "open_prob": 0.5386620264703903,
-      "ts": "2026-12-15T17:21:27.724119+00:00"
-    },
-    "bade1318616ed803656414ff90a37fb5|h2h|Portland Trail Blazers": {
-      "last_prob": 0.4591509068760691,
-      "open_prob": 0.4613379735296097,
-      "ts": "2026-12-15T17:21:27.724122+00:00"
-    },
-    "bade1318616ed803656414ff90a37fb5|totals@233.5|Over": {
-      "last_prob": 0.5183470109293319,
-      "open_prob": 0.5183470109293319,
-      "ts": "2026-12-15T17:21:27.540810+00:00"
-    },
-    "bade1318616ed803656414ff90a37fb5|totals@233.5|Under": {
-      "last_prob": 0.4816529890706681,
-      "open_prob": 0.4816529890706681,
-      "ts": "2026-12-15T17:21:27.540812+00:00"
-    },
     "bade1318616ed803656414ff90a37fb5|totals@234.5|Over": {
       "last_prob": 0.5174392635007726,
       "open_prob": 0.5174392635007726,
@@ -4494,16 +4432,6 @@
       "open_prob": 0.5740083906958403,
       "ts": "2026-12-18T08:46:34.103404+00:00"
     },
-    "e57194a2289b9f9bbc6466242a468a0b|h2h|Cleveland Cavaliers": {
-      "last_prob": 0.3537031720053794,
-      "open_prob": 0.36787410614670357,
-      "ts": "2026-12-15T17:21:27.652071+00:00"
-    },
-    "e57194a2289b9f9bbc6466242a468a0b|h2h|San Antonio Spurs": {
-      "last_prob": 0.6462968279946206,
-      "open_prob": 0.6321258938532964,
-      "ts": "2026-12-15T17:21:27.652075+00:00"
-    },
     "e57194a2289b9f9bbc6466242a468a0b|totals@223.5|Over": {
       "last_prob": 0.5095013181456121,
       "open_prob": 0.5095013181456121,
@@ -4513,16 +4441,6 @@
       "last_prob": 0.490498681854388,
       "open_prob": 0.490498681854388,
       "ts": "2026-12-16T01:03:57.434727+00:00"
-    },
-    "e57194a2289b9f9bbc6466242a468a0b|totals@224.5|Over": {
-      "last_prob": 0.49062085815062206,
-      "open_prob": 0.49062085815062206,
-      "ts": "2026-12-15T17:21:27.540738+00:00"
-    },
-    "e57194a2289b9f9bbc6466242a468a0b|totals@224.5|Under": {
-      "last_prob": 0.5093791418493779,
-      "open_prob": 0.5093791418493779,
-      "ts": "2026-12-15T17:21:27.540741+00:00"
     },
     "e659a79df5633ddadf312a6330fbc67b|h2h|Brighton and Hove Albion": {
       "last_prob": 0.7482031919009126,
