@@ -1320,7 +1320,7 @@
     "indiana pacers_Johnny Furphy": "Out",
     "indiana pacers_Quenton Jackson": "Out",
     "indiana pacers_T.J. McConnell": "Day-To-Day",
-    "indiana pacers_Tyrese Haliburton": "Day-To-Day",
+    "indiana pacers_Tyrese Haliburton": "Out",
     "la clippers_Aaron Gordon": "Out",
     "la clippers_Bradley Beal": "Out",
     "la clippers_Jordan Miller": "Out",
@@ -1339,12 +1339,13 @@
     "miami heat_Andrew Wiggins": "Out",
     "miami heat_Davion Mitchell": "Day-To-Day",
     "miami heat_Nikola Jovic": "Day-To-Day",
+    "milwaukee bucks_Caris LeVert": "Day-To-Day",
     "milwaukee bucks_Gary Trent Jr.": "Day-To-Day",
     "milwaukee bucks_Jaime Jaquez Jr.": "Out",
     "milwaukee bucks_Kasparas Jakucionis": "Day-To-Day",
     "milwaukee bucks_Kyle Kuzma": "Out",
     "milwaukee bucks_Myles Turner": "Out",
-    "milwaukee bucks_Nate Ament": "Day-To-Day",
+    "milwaukee bucks_Nate Ament": "Out",
     "milwaukee bucks_Tyler Herro": "Day-To-Day",
     "minnesota timberwolves_Anthony Edwards": "Out",
     "minnesota timberwolves_Bones Hyland": "Day-To-Day",
@@ -1420,7 +1421,7 @@
     "washington wizards_Tristan Vukcevic": "Out"
   },
   "last_briefing_date": "2026-12-18",
-  "last_motivation_date": "2026-12-17",
+  "last_motivation_date": "2026-12-18",
   "last_odds_scan_ts": "2026-12-18T16:32:52.823687+00:00",
   "last_scanned": {
     "basketball_nba|h2h": "2026-12-18T08:46:24.449851+00:00",
@@ -1817,44 +1818,6 @@
       "sport_key": "soccer_germany_bundesliga",
       "stake_units": 0.3,
       "tournament": "German Bundesliga"
-    },
-    "EV|a59c135ff20f24b122d68dc19653f8b5|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Lazio",
-      "closing_fair_odd": 2.188,
-      "home_team": "Frosinone",
-      "kickoff_iso": "2026-12-18T17:30:00Z",
-      "kickoff_str": "Dec 18, 2026 \u2014 17:30 UTC",
-      "logged_at": "2026-12-17T00:51:06.416088+00:00",
-      "market": "h2h",
-      "match": "Frosinone vs Lazio",
-      "odd": 2.33,
-      "open_fair_odd": 2.28,
-      "pick_id": "EV|a59c135ff20f24b122d68dc19653f8b5|h2h",
-      "point": null,
-      "selection": "Lazio",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 0.25,
-      "tournament": "Italian Serie A"
-    },
-    "EV|a59c135ff20f24b122d68dc19653f8b5|totals@3.5": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Lazio",
-      "closing_fair_odd": 1.9,
-      "home_team": "Frosinone",
-      "kickoff_iso": "2026-12-18T17:30:00Z",
-      "kickoff_str": "Dec 18, 2026 \u2014 17:30 UTC",
-      "logged_at": "2026-12-18T00:49:11.460627+00:00",
-      "market": "totals",
-      "match": "Frosinone vs Lazio",
-      "odd": 1.92,
-      "open_fair_odd": 1.9,
-      "pick_id": "EV|a59c135ff20f24b122d68dc19653f8b5|totals@3.5",
-      "point": 3.5,
-      "selection": "Over",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 0.25,
-      "tournament": "Italian Serie A"
     },
     "EV|cfd920b2d2ab74a4aca0d260556fd330|h2h": {
       "alert_type": "VALUE_EV",
@@ -2520,25 +2483,6 @@
       "sport_key": "soccer_epl",
       "stake_units": 1.0,
       "tournament": "English Premier League"
-    },
-    "STEAM|a59c135ff20f24b122d68dc19653f8b5|h2h|Lazio": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Lazio",
-      "closing_fair_odd": 2.19,
-      "home_team": "Frosinone",
-      "kickoff_iso": "2026-12-18T17:30:00Z",
-      "kickoff_str": "Dec 18, 2026 \u2014 17:30 UTC",
-      "logged_at": "2026-12-18T00:49:06.020794+00:00",
-      "market": "h2h",
-      "match": "Frosinone vs Lazio",
-      "odd": 2.22,
-      "open_fair_odd": 2.19,
-      "pick_id": "STEAM|a59c135ff20f24b122d68dc19653f8b5|h2h|Lazio",
-      "point": null,
-      "selection": "Lazio",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 1.0,
-      "tournament": "Italian Serie A"
     }
   },
   "sent_alerts": {
@@ -2617,6 +2561,7 @@
     "INJ|milwaukee bucks_Kasparas Jakucionis|Out|2026-12-16": "2026-12-16T16:33:59.269677+00:00",
     "INJ|milwaukee bucks_Kyle Kuzma|Out|2026-12-14": "2026-12-14T21:12:17.891175+00:00",
     "INJ|milwaukee bucks_Nate Ament|Out|2026-12-16": "2026-12-16T18:38:45.875862+00:00",
+    "INJ|milwaukee bucks_Nate Ament|Out|2026-12-18": "2026-12-18T20:30:18.190273+00:00",
     "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-17": "2026-12-17T02:42:04.068773+00:00",
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-16": "2026-12-16T20:36:12.749734+00:00",
     "INJ|new orleans pelicans_Bryce McGowens|Out|2026-12-18": "2026-12-18T18:40:36.006707+00:00",
@@ -4764,11 +4709,11 @@
     }
   },
   "stats": {
-    "clv_count": 9,
-    "clv_sum": 0.010345616540336944,
+    "clv_count": 12,
+    "clv_sum": 0.09947001402072753,
     "losses": 4,
     "pushes": 0,
-    "units": 1.75,
-    "wins": 5
+    "units": 3.53,
+    "wins": 8
   }
 }
