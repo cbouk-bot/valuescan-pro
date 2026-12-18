@@ -39,3 +39,13 @@ EV|66284619d2539becc21eabc92bcfdc67|totals@2.5,2026-12-17 16:37,VALUE_EV,English
 MODEL|e659a79df5633ddadf312a6330fbc67b|totals@3.0,2026-12-17 16:37,STAT_MODEL,English Premier League,Brighton and Hove Albion vs Ipswich Town,"Dec 20, 2026 — 14:00 UTC",Over/Under,Over@1.85,1.85,16.16,1.0,,PENDING,0.0
 MODEL|d77966ec6ba0c8de6c15541c939b1485|totals@2.5,2026-12-17 16:37,STAT_MODEL,English Premier League,Sunderland vs Crystal Palace,"Dec 20, 2026 — 14:00 UTC",Over/Under,Over@2.06,2.06,12.07,1.0,,PENDING,0.0
 MODEL|4f187b95a94aa710c1110225c05a7313|totals@2.5,2026-12-17 16:37,STAT_MODEL,English Premier League,Nottingham Forest vs Everton,"Dec 20, 2026 — 14:00 UTC",Over/Under,Under@1.84,1.84,19.71,1.0,,PENDING,0.0
+EV|cfd920b2d2ab74a4aca0d260556fd330|h2h,2026-12-18 00:49,VALUE_EV,Dutch Eredivisie,NEC Nijmegen vs ADO Den Haag,"Dec 20, 2026 — 11:15 UTC",Match Winner,NEC Nijmegen@1.51,1.51,0.95,0.25,,PENDING,0.0
+STEAM|a59c135ff20f24b122d68dc19653f8b5|h2h|Lazio,2026-12-18 00:49,SHARP_STEAM,Italian Serie A,Frosinone vs Lazio,"Dec 18, 2026 — 17:30 UTC",Match Winner,Lazio@2.22,2.22,1.45,1.0,,PENDING,0.0
+MODEL|e00b62b544ba4129ded230c9b0070d16|h2h,2026-12-18 00:49,STAT_MODEL,Italian Serie A,Torino vs Cagliari,"Dec 20, 2026 — 14:00 UTC",Match Winner,Torino@2.11,2.11,14.32,1.0,,PENDING,0.0
+MODEL|2876473402d898662157c4c2fbf7a033|h2h,2026-12-18 00:49,STAT_MODEL,Italian Serie A,Genoa vs Udinese,"Dec 20, 2026 — 17:00 UTC",Match Winner,Genoa@2.35,2.35,18.6,1.0,,PENDING,0.0
+EV|a59c135ff20f24b122d68dc19653f8b5|totals@3.5,2026-12-18 00:49,VALUE_EV,Italian Serie A,Frosinone vs Lazio,"Dec 18, 2026 — 17:30 UTC",Over/Under,Over@1.92,1.92,1.13,0.25,,PENDING,0.0
+EV|2d1953b6e59e78fc4fa48b33501f0ed4|totals@3.5,2026-12-18 00:49,VALUE_EV,Italian Serie A,Lecce vs Inter Milan,"Dec 18, 2026 — 19:45 UTC",Over/Under,Under@1.9,1.9,0.81,0.25,,PENDING,0.0
+MODEL|e00b62b544ba4129ded230c9b0070d16|totals@2.5,2026-12-18 00:49,STAT_MODEL,Italian Serie A,Torino vs Cagliari,"Dec 20, 2026 — 14:00 UTC",Over/Under,Under@1.8,1.8,14.56,1.0,,PENDING,0.0
+MODEL|3696f180e157affafd42bcf81e2e1f5f|totals@2.5,2026-12-18 00:49,STAT_MODEL,Italian Serie A,Venezia vs Monza,"Dec 20, 2026 — 14:00 UTC",Over/Under,Under@2.07,2.07,7.23,0.63,,PENDING,0.0
+EV|8ac5b003b54f97671b2b630b57721a36|h2h,2026-12-18 00:49,VALUE_EV,Turkish Süper Lig,Basaksehir vs Erzurum BB,"Dec 19, 2026 — 13:00 UTC",Match Winner,Basaksehir@1.62,1.62,2.51,0.51,,PENDING,0.0
+MODEL|cfdbc40962627b9044756e16a0cc7bb0|h2h,2026-12-18 00:49,STAT_MODEL,Turkish Süper Lig,Samsunspor vs Gazişehir Gaziantep,"Dec 20, 2026 — 13:00 UTC",Match Winner,Samsunspor@2.09,2.09,9.16,0.79,,PENDING,0.0
