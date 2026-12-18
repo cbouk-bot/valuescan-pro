@@ -61,3 +61,8 @@ EV|26db0f34cd9185b4ee432fa46b96cbcb|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Lig
 MODEL|b6df888a4e89e3e431437e7d5bc8c56b|h2h,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Match Winner,Alavés@1.84,1.84,8.61,0.96,,PENDING,0.0
 MODEL|e37452b3e3fadd50727efd890672c99b|totals@2.5,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Getafe vs Levante,"Dec 20, 2026 — 17:30 UTC",Over/Under,Under@1.73,1.73,16.9,1.0,,PENDING,0.0
 EV|f39ad3b2d7ee539f8c661ce41b931a29|totals@3.5,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Deportivo La Coruña vs Real Madrid,"Dec 20, 2026 — 20:00 UTC",Over/Under,Over@1.97,1.97,1.69,0.25,,PENDING,0.0
+EV|f5e520d67f4c776f3b24ba967e835d4c|h2h,2026-12-18 16:32,VALUE_EV,English Premier League,Bournemouth vs Coventry City,"Dec 19, 2026 — 15:00 UTC",Match Winner,Bournemouth@1.43,1.43,0.53,0.25,,PENDING,0.0
+EV|66284619d2539becc21eabc92bcfdc67|h2h,2026-12-18 16:32,VALUE_EV,English Premier League,Leeds United vs Fulham,"Dec 19, 2026 — 15:00 UTC",Match Winner,Leeds United@1.87,1.87,0.7,0.25,,PENDING,0.0
+EV|4f187b95a94aa710c1110225c05a7313|h2h,2026-12-18 16:32,VALUE_EV,English Premier League,Nottingham Forest vs Everton,"Dec 20, 2026 — 14:00 UTC",Match Winner,Nottingham Forest@2.22,2.22,2.5,0.26,,PENDING,0.0
+EV|d77966ec6ba0c8de6c15541c939b1485|totals@2.5,2026-12-18 16:32,VALUE_EV,English Premier League,Sunderland vs Crystal Palace,"Dec 20, 2026 — 14:00 UTC",Over/Under,Over@2.06,2.06,0.52,0.25,,PENDING,0.0
+MODEL|dd2aa42799b26ee608f10caf910b2c74|h2h,2026-12-18 16:32,STAT_MODEL,Portuguese Primeira Liga,Santa Clara vs Vitória SC,"Dec 20, 2026 — 20:30 UTC",Match Winner,Santa Clara@2.45,2.45,24.28,1.0,,PENDING,0.0
