@@ -1261,7 +1261,7 @@
   },
   "injuries_initialized": true,
   "known_injuries": {
-    "atlanta hawks_Aaron Wiggins": "Day-To-Day",
+    "atlanta hawks_Aaron Wiggins": "Out",
     "atlanta hawks_Asa Newell": "Out",
     "atlanta hawks_CJ McCollum": "Out",
     "atlanta hawks_Henri Veesaar": "Out",
@@ -1306,7 +1306,7 @@
     "detroit pistons_Javonte Green": "Out",
     "detroit pistons_Paul Reed": "Out",
     "detroit pistons_Taurean Prince": "Out",
-    "golden state warriors_De'Anthony Melton": "Day-To-Day",
+    "golden state warriors_De'Anthony Melton": "Out",
     "golden state warriors_Draymond Green": "Out",
     "golden state warriors_Gary Payton II": "Day-To-Day",
     "golden state warriors_Jimmy Butler III": "Out",
@@ -1439,25 +1439,6 @@
     "soccer_turkey_super_league|h2h": "2026-12-18T00:49:16.637686+00:00"
   },
   "open_picks": {
-    "EV|026080c40e97796947786400a5843ec9|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Werder Bremen",
-      "closing_fair_odd": 1.36,
-      "home_team": "Bayern Munich",
-      "kickoff_iso": "2026-12-18T19:30:00Z",
-      "kickoff_str": "Dec 18, 2026 \u2014 19:30 UTC",
-      "logged_at": "2026-12-16T01:03:54.920368+00:00",
-      "market": "h2h",
-      "match": "Bayern Munich vs Werder Bremen",
-      "odd": 1.36,
-      "open_fair_odd": 1.35,
-      "pick_id": "EV|026080c40e97796947786400a5843ec9|h2h",
-      "point": null,
-      "selection": "Bayern Munich",
-      "sport_key": "soccer_germany_bundesliga",
-      "stake_units": 0.31,
-      "tournament": "German Bundesliga"
-    },
     "EV|031ed5df797e224f00ff459e454c7013|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Villarreal",
@@ -1514,44 +1495,6 @@
       "sport_key": "soccer_spain_la_liga",
       "stake_units": 0.27,
       "tournament": "Spanish La Liga"
-    },
-    "EV|2d1953b6e59e78fc4fa48b33501f0ed4|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Inter Milan",
-      "closing_fair_odd": 1.318,
-      "home_team": "Lecce",
-      "kickoff_iso": "2026-12-18T19:45:00Z",
-      "kickoff_str": "Dec 18, 2026 \u2014 19:45 UTC",
-      "logged_at": "2026-12-16T01:04:01.893603+00:00",
-      "market": "h2h",
-      "match": "Lecce vs Inter Milan",
-      "odd": 1.34,
-      "open_fair_odd": 1.31,
-      "pick_id": "EV|2d1953b6e59e78fc4fa48b33501f0ed4|h2h",
-      "point": null,
-      "selection": "Inter Milan",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 0.94,
-      "tournament": "Italian Serie A"
-    },
-    "EV|2d1953b6e59e78fc4fa48b33501f0ed4|totals@3.5": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Inter Milan",
-      "closing_fair_odd": 1.88,
-      "home_team": "Lecce",
-      "kickoff_iso": "2026-12-18T19:45:00Z",
-      "kickoff_str": "Dec 18, 2026 \u2014 19:45 UTC",
-      "logged_at": "2026-12-18T00:49:13.128431+00:00",
-      "market": "totals",
-      "match": "Lecce vs Inter Milan",
-      "odd": 1.9,
-      "open_fair_odd": 1.88,
-      "pick_id": "EV|2d1953b6e59e78fc4fa48b33501f0ed4|totals@3.5",
-      "point": 3.5,
-      "selection": "Under",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 0.25,
-      "tournament": "Italian Serie A"
     },
     "EV|3e1b08cd98612c721defb58a375b1920|h2h": {
       "alert_type": "VALUE_EV",
@@ -1933,25 +1876,6 @@
       "stake_units": 0.25,
       "tournament": "English Premier League"
     },
-    "MODEL|026080c40e97796947786400a5843ec9|totals@4.0": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Werder Bremen",
-      "closing_fair_odd": 1.853,
-      "home_team": "Bayern Munich",
-      "kickoff_iso": "2026-12-18T19:30:00Z",
-      "kickoff_str": "Dec 18, 2026 \u2014 19:30 UTC",
-      "logged_at": "2026-12-16T01:03:57.313417+00:00",
-      "market": "totals",
-      "match": "Bayern Munich vs Werder Bremen",
-      "odd": 1.87,
-      "open_fair_odd": 1.918,
-      "pick_id": "MODEL|026080c40e97796947786400a5843ec9|totals@4.0",
-      "point": 4.0,
-      "selection": "Under",
-      "sport_key": "soccer_germany_bundesliga",
-      "stake_units": 1.0,
-      "tournament": "German Bundesliga"
-    },
     "MODEL|031ed5df797e224f00ff459e454c7013|totals@2.5": {
       "alert_type": "STAT_MODEL",
       "away_team": "Villarreal",
@@ -2217,25 +2141,6 @@
       "sport_key": "soccer_germany_bundesliga",
       "stake_units": 0.41,
       "tournament": "German Bundesliga"
-    },
-    "MODEL|986482be02b11ae3818dd624e2463771|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Willem II",
-      "closing_fair_odd": 1.734,
-      "home_team": "SC Telstar",
-      "kickoff_iso": "2026-12-18T19:00:00Z",
-      "kickoff_str": "Dec 18, 2026 \u2014 19:00 UTC",
-      "logged_at": "2026-12-16T01:03:59.701451+00:00",
-      "market": "h2h",
-      "match": "SC Telstar vs Willem II",
-      "odd": 1.71,
-      "open_fair_odd": 1.761,
-      "pick_id": "MODEL|986482be02b11ae3818dd624e2463771|h2h",
-      "point": null,
-      "selection": "SC Telstar",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "stake_units": 1.0,
-      "tournament": "Dutch Eredivisie"
     },
     "MODEL|a62f407f6e1208dcff81d624346911e9|h2h": {
       "alert_type": "STAT_MODEL",
@@ -2540,6 +2445,7 @@
     "INJ|detroit pistons_Javonte Green|Out|2026-12-14": "2026-12-14T19:21:15.709876+00:00",
     "INJ|detroit pistons_Paul Reed|Out|2026-12-14": "2026-12-14T19:21:17.401323+00:00",
     "INJ|golden state warriors_De'Anthony Melton|Out|2026-12-17": "2026-12-17T00:51:01.440408+00:00",
+    "INJ|golden state warriors_De'Anthony Melton|Out|2026-12-18": "2026-12-18T22:29:28.253306+00:00",
     "INJ|golden state warriors_Draymond Green|Out|2026-12-18": "2026-12-18T18:40:32.423734+00:00",
     "INJ|golden state warriors_Stephen Curry|Out|2026-12-16": "2026-12-16T22:30:34.177259+00:00",
     "INJ|houston rockets_Alperen Sengun|Out|2026-12-15": "2026-12-15T01:28:02.258917+00:00",
@@ -4709,11 +4615,11 @@
     }
   },
   "stats": {
-    "clv_count": 12,
-    "clv_sum": 0.09947001402072753,
-    "losses": 4,
+    "clv_count": 17,
+    "clv_sum": 0.12213375088122758,
+    "losses": 5,
     "pushes": 0,
-    "units": 3.53,
-    "wins": 8
+    "units": 5.29,
+    "wins": 12
   }
 }
