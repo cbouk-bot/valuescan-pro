@@ -54,7 +54,7 @@ MODEL|2e239394231e332cde58e71075761dab|h2h,2026-12-18 08:46,STAT_MODEL,German Bu
 EV|89ba6600a4435ce9f3105249d817181f|totals@3.5,2026-12-18 08:46,VALUE_EV,German Bundesliga,Augsburg vs SC Paderborn,"Dec 19, 2026 — 14:30 UTC",Over/Under,Under@1.95,1.95,0.9,0.25,,PENDING,0.0
 EV|97932228df42d4a81f22f3863058756c|totals@3.5,2026-12-18 08:46,VALUE_EV,German Bundesliga,RB Leipzig vs Borussia Dortmund,"Dec 19, 2026 — 17:30 UTC",Over/Under,Over@1.91,1.91,2.15,0.3,,PENDING,0.0
 MODEL|2e239394231e332cde58e71075761dab|totals@3.5,2026-12-18 08:46,STAT_MODEL,German Bundesliga,Union Berlin vs TSG Hoffenheim,"Dec 20, 2026 — 16:30 UTC",Over/Under,Under@1.77,1.77,16.53,1.0,,PENDING,0.0
-MODEL|a62f407f6e1208dcff81d624346911e9|h2h,2026-12-18 08:46,STAT_MODEL,NBA Basketball,Charlotte Hornets vs Oklahoma City Thunder,"Dec 19, 2026 — 00:10 UTC",Match Winner,Oklahoma City Thunder@1.61,1.61,13.21,1.0,,PENDING,0.0
+MODEL|a62f407f6e1208dcff81d624346911e9|h2h,2026-12-18 08:46,STAT_MODEL,NBA Basketball,Charlotte Hornets vs Oklahoma City Thunder,"Dec 19, 2026 — 00:10 UTC",Match Winner,Oklahoma City Thunder@1.61,1.61,13.21,1.0,-1.04,LOSS,-1.0
 MODEL|d635602acc416b9ef25bd0c0fa032440|h2h,2026-12-18 08:46,STAT_MODEL,NBA Basketball,Milwaukee Bucks vs Phoenix Suns,"Dec 19, 2026 — 01:10 UTC",Match Winner,Phoenix Suns@1.45,1.45,5.31,1.0,,PENDING,0.0
 EV|28bfbdee12aebdbb2d7447d3b355f1ef|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Rayo Vallecano vs Málaga,"Dec 20, 2026 — 13:00 UTC",Match Winner,Rayo Vallecano@1.65,1.65,1.43,0.27,,PENDING,0.0
 EV|26db0f34cd9185b4ee432fa46b96cbcb|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Celta Vigo vs Atlético Madrid,"Dec 20, 2026 — 15:15 UTC",Match Winner,Atlético Madrid@1.98,1.98,1.64,0.25,,PENDING,0.0
