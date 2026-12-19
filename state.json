@@ -2233,25 +2233,6 @@
       "stake_units": 0.79,
       "tournament": "Turkish S\u00fcper Lig"
     },
-    "MODEL|d635602acc416b9ef25bd0c0fa032440|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Phoenix Suns",
-      "closing_fair_odd": 1.413,
-      "home_team": "Milwaukee Bucks",
-      "kickoff_iso": "2026-12-19T01:10:00Z",
-      "kickoff_str": "Dec 19, 2026 \u2014 01:10 UTC",
-      "logged_at": "2026-12-18T08:46:28.036356+00:00",
-      "market": "h2h",
-      "match": "Milwaukee Bucks vs Phoenix Suns",
-      "odd": 1.45,
-      "open_fair_odd": 1.479,
-      "pick_id": "MODEL|d635602acc416b9ef25bd0c0fa032440|h2h",
-      "point": null,
-      "selection": "Phoenix Suns",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
     "MODEL|d77966ec6ba0c8de6c15541c939b1485|totals@2.5": {
       "alert_type": "STAT_MODEL",
       "away_team": "Crystal Palace",
@@ -4603,11 +4584,11 @@
     }
   },
   "stats": {
-    "clv_count": 18,
-    "clv_sum": 0.11168507233175007,
+    "clv_count": 19,
+    "clv_sum": 0.1378704934216296,
     "losses": 6,
     "pushes": 0,
-    "units": 4.29,
-    "wins": 12
+    "units": 4.74,
+    "wins": 13
   }
 }
