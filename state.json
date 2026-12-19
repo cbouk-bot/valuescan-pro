@@ -1354,11 +1354,12 @@
     "toronto raptors_Allen Graves": "Day-To-Day",
     "toronto raptors_Collin Murray-Boyles": "Out",
     "toronto raptors_Jakob Poeltl": "Day-To-Day",
+    "toronto raptors_Jamal Shead": "Day-To-Day",
     "toronto raptors_Jamison Battle": "Day-To-Day",
     "toronto raptors_Kawhi Leonard": "Out",
     "toronto raptors_Kevin McCullar Jr.": "Day-To-Day",
     "toronto raptors_RJ Barrett": "Day-To-Day",
-    "toronto raptors_Scottie Barnes": "Day-To-Day",
+    "toronto raptors_Scottie Barnes": "Out",
     "toronto raptors_Trayce Jackson-Davis": "Out",
     "utah jazz_Darryn Peterson": "Out",
     "utah jazz_Jaren Jackson Jr.": "Out",
@@ -1368,6 +1369,7 @@
     "washington wizards_Jamir Watkins": "Out",
     "washington wizards_Justin Champagnie": "Out",
     "washington wizards_Kyshawn George": "Day-To-Day",
+    "washington wizards_Tre Johnson": "Day-To-Day",
     "washington wizards_Tristan Vukcevic": "Out"
   },
   "last_briefing_date": "2026-12-19",
@@ -1465,25 +1467,6 @@
       "stake_units": 0.26,
       "tournament": "English Premier League"
     },
-    "EV|609b2e14389497dc5d19d823b8afba64|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Juventus",
-      "closing_fair_odd": 2.168,
-      "home_team": "AS Roma",
-      "kickoff_iso": "2026-12-19T19:45:00Z",
-      "kickoff_str": "Dec 19, 2026 \u2014 19:45 UTC",
-      "logged_at": "2026-12-17T00:51:08.129814+00:00",
-      "market": "h2h",
-      "match": "AS Roma vs Juventus",
-      "odd": 1.99,
-      "open_fair_odd": 1.96,
-      "pick_id": "EV|609b2e14389497dc5d19d823b8afba64|h2h",
-      "point": null,
-      "selection": "AS Roma",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 0.25,
-      "tournament": "Italian Serie A"
-    },
     "EV|62a071dd8ec7c330800083b0cec9f74c|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Manchester United",
@@ -1577,25 +1560,6 @@
       "selection": "Over",
       "sport_key": "soccer_spain_la_liga",
       "stake_units": 0.25,
-      "tournament": "Spanish La Liga"
-    },
-    "EV|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Real Sociedad",
-      "closing_fair_odd": 1.85,
-      "home_team": "Barcelona",
-      "kickoff_iso": "2026-12-19T20:00:00Z",
-      "kickoff_str": "Dec 19, 2026 \u2014 20:00 UTC",
-      "logged_at": "2026-12-19T08:36:04.617861+00:00",
-      "market": "totals",
-      "match": "Barcelona vs Real Sociedad",
-      "odd": 1.9,
-      "open_fair_odd": 1.85,
-      "pick_id": "EV|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5",
-      "point": 4.5,
-      "selection": "Under",
-      "sport_key": "soccer_spain_la_liga",
-      "stake_units": 0.34,
       "tournament": "Spanish La Liga"
     },
     "EV|cfd920b2d2ab74a4aca0d260556fd330|h2h": {
@@ -1883,25 +1847,6 @@
       "stake_units": 1.0,
       "tournament": "English Premier League"
     },
-    "MODEL|609b2e14389497dc5d19d823b8afba64|totals@2.5": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Juventus",
-      "closing_fair_odd": 1.784,
-      "home_team": "AS Roma",
-      "kickoff_iso": "2026-12-19T19:45:00Z",
-      "kickoff_str": "Dec 19, 2026 \u2014 19:45 UTC",
-      "logged_at": "2026-12-17T00:51:11.481866+00:00",
-      "market": "totals",
-      "match": "AS Roma vs Juventus",
-      "odd": 1.79,
-      "open_fair_odd": 1.802,
-      "pick_id": "MODEL|609b2e14389497dc5d19d823b8afba64|totals@2.5",
-      "point": 2.5,
-      "selection": "Over",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 1.0,
-      "tournament": "Italian Serie A"
-    },
     "MODEL|6fd275fee7cbf5509870e05b57267375|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "Portland Trail Blazers",
@@ -2129,25 +2074,6 @@
       "sport_key": "soccer_germany_bundesliga",
       "stake_units": 0.96,
       "tournament": "German Bundesliga"
-    },
-    "STEAM|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5|Under": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Real Sociedad",
-      "closing_fair_odd": 1.85,
-      "home_team": "Barcelona",
-      "kickoff_iso": "2026-12-19T20:00:00Z",
-      "kickoff_str": "Dec 19, 2026 \u2014 20:00 UTC",
-      "logged_at": "2026-12-19T08:36:02.721311+00:00",
-      "market": "totals",
-      "match": "Barcelona vs Real Sociedad",
-      "odd": 1.9,
-      "open_fair_odd": 1.85,
-      "pick_id": "STEAM|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5|Under",
-      "point": 4.5,
-      "selection": "Under",
-      "sport_key": "soccer_spain_la_liga",
-      "stake_units": 1.0,
-      "tournament": "Spanish La Liga"
     }
   },
   "sent_alerts": {
@@ -2261,6 +2187,7 @@
     "INJ|san antonio spurs_Tobias Harris|Out|2026-12-16": "2026-12-16T20:36:16.363370+00:00",
     "INJ|toronto raptors_Kawhi Leonard|Out|2026-12-15": "2026-12-15T15:34:52.547173+00:00",
     "INJ|toronto raptors_Scottie Barnes|Out|2026-12-17": "2026-12-17T22:30:39.478442+00:00",
+    "INJ|toronto raptors_Scottie Barnes|Out|2026-12-19": "2026-12-19T22:26:09.783982+00:00",
     "INJ|utah jazz_Darryn Peterson|Out|2026-12-15": "2026-12-15T19:17:27.378977+00:00",
     "MODEL|026080c40e97796947786400a5843ec9|totals@4.0": "2026-12-16T01:03:57.313373+00:00",
     "MODEL|031ed5df797e224f00ff459e454c7013|totals@2.5": "2026-12-17T16:37:24.809473+00:00",
@@ -4290,11 +4217,11 @@
     }
   },
   "stats": {
-    "clv_count": 49,
-    "clv_sum": 0.48803213854632155,
-    "losses": 20,
+    "clv_count": 53,
+    "clv_sum": 0.46334610026671663,
+    "losses": 21,
     "pushes": 0,
-    "units": 3.19,
-    "wins": 29
+    "units": 4.94,
+    "wins": 32
   }
 }

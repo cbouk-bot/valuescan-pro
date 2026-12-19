@@ -18,9 +18,9 @@ MODEL|fc73f0c76cc7c7d2a4c371486578dddd|totals@3.0,2026-12-16 16:34,STAT_MODEL,En
 MODEL|f5e520d67f4c776f3b24ba967e835d4c|totals@3.0,2026-12-16 16:34,STAT_MODEL,English Premier League,Bournemouth vs Coventry City,"Dec 19, 2026 — 15:00 UTC",Over/Under,Over@1.91,1.91,9.44,0.97,-1.9,LOSS,-0.97
 EV|4803af2228ffc2b4511612e2caea5f11|h2h,2026-12-17 00:51,VALUE_EV,Dutch Eredivisie,Excelsior vs AZ Alkmaar,"Dec 19, 2026 — 15:30 UTC",Match Winner,AZ Alkmaar@1.83,1.83,1.48,0.25,-1.19,WIN,0.21
 EV|a59c135ff20f24b122d68dc19653f8b5|h2h,2026-12-17 00:51,VALUE_EV,Italian Serie A,Frosinone vs Lazio,"Dec 18, 2026 — 17:30 UTC",Match Winner,Lazio@2.33,2.33,2.07,0.25,6.49,WIN,0.33
-EV|609b2e14389497dc5d19d823b8afba64|h2h,2026-12-17 00:51,VALUE_EV,Italian Serie A,AS Roma vs Juventus,"Dec 19, 2026 — 19:45 UTC",Match Winner,AS Roma@1.99,1.99,1.64,0.25,,PENDING,0.0
+EV|609b2e14389497dc5d19d823b8afba64|h2h,2026-12-17 00:51,VALUE_EV,Italian Serie A,AS Roma vs Juventus,"Dec 19, 2026 — 19:45 UTC",Match Winner,AS Roma@1.99,1.99,1.64,0.25,-8.21,LOSS,-0.25
 MODEL|b857ec611e5bcede079ed808e01ddc22|totals@2.5,2026-12-17 00:51,STAT_MODEL,Italian Serie A,Sassuolo vs Parma,"Dec 19, 2026 — 14:00 UTC",Over/Under,Under@2.07,2.07,14.37,1.0,-0.24,LOSS,-1.0
-MODEL|609b2e14389497dc5d19d823b8afba64|totals@2.5,2026-12-17 00:51,STAT_MODEL,Italian Serie A,AS Roma vs Juventus,"Dec 19, 2026 — 19:45 UTC",Over/Under,Over@1.79,1.79,8.66,1.0,,PENDING,0.0
+MODEL|609b2e14389497dc5d19d823b8afba64|totals@2.5,2026-12-17 00:51,STAT_MODEL,Italian Serie A,AS Roma vs Juventus,"Dec 19, 2026 — 19:45 UTC",Over/Under,Over@1.79,1.79,8.66,1.0,0.34,WIN,0.79
 MODEL|8ac5b003b54f97671b2b630b57721a36|h2h,2026-12-17 08:47,STAT_MODEL,Turkish Süper Lig,Basaksehir vs Erzurum BB,"Dec 19, 2026 — 13:00 UTC",Match Winner,Basaksehir@1.62,1.62,18.24,1.0,3.12,LOSS,-1.0
 EV|89ba6600a4435ce9f3105249d817181f|h2h,2026-12-17 08:47,VALUE_EV,German Bundesliga,Augsburg vs SC Paderborn,"Dec 19, 2026 — 14:30 UTC",Match Winner,Augsburg@1.7,1.7,2.47,0.44,5.0,WIN,0.31
 MODEL|93366399c3dcfe51628430ae56bb543d|h2h,2026-12-17 08:47,STAT_MODEL,German Bundesliga,Bayer Leverkusen vs Eintracht Frankfurt,"Dec 19, 2026 — 14:30 UTC",Match Winner,Bayer Leverkusen@1.5,1.5,8.94,1.0,3.31,WIN,0.5
@@ -77,8 +77,8 @@ EV|4e063d889e9d5d8bc623315204500961|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Lig
 EV|b6df888a4e89e3e431437e7d5bc8c56b|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Match Winner,Alavés@1.84,1.84,1.39,0.25,,PENDING,0.0
 EV|757d17128db67ba3b3eb351149229ff8|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Athletic Bilbao vs Real Betis,"Dec 21, 2026 — 20:00 UTC",Match Winner,Athletic Bilbao@2.09,2.09,4.47,0.51,,PENDING,0.0
 MODEL|031ed5df797e224f00ff459e454c7013|totals@3.0,2026-12-19 08:36,STAT_MODEL,Spanish La Liga,CA Osasuna vs Villarreal,"Dec 19, 2026 — 17:30 UTC",Over/Under,Under@1.83,1.83,18.51,1.0,-2.61,LOSS,-1.0
-STEAM|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5|Under,2026-12-19 08:36,SHARP_STEAM,Spanish La Liga,Barcelona vs Real Sociedad,"Dec 19, 2026 — 20:00 UTC",Over/Under,Under@1.9,1.9,2.44,1.0,,PENDING,0.0
-EV|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5,2026-12-19 08:36,VALUE_EV,Spanish La Liga,Barcelona vs Real Sociedad,"Dec 19, 2026 — 20:00 UTC",Over/Under,Under@1.9,1.9,2.44,0.34,,PENDING,0.0
+STEAM|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5|Under,2026-12-19 08:36,SHARP_STEAM,Spanish La Liga,Barcelona vs Real Sociedad,"Dec 19, 2026 — 20:00 UTC",Over/Under,Under@1.9,1.9,2.44,1.0,2.7,WIN,0.9
+EV|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5,2026-12-19 08:36,VALUE_EV,Spanish La Liga,Barcelona vs Real Sociedad,"Dec 19, 2026 — 20:00 UTC",Over/Under,Under@1.9,1.9,2.44,0.34,2.7,WIN,0.31
 EV|b6df888a4e89e3e431437e7d5bc8c56b|totals@2.5,2026-12-19 08:36,VALUE_EV,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Over/Under,Over@1.93,1.93,0.91,0.25,,PENDING,0.0
 MODEL|d77966ec6ba0c8de6c15541c939b1485|h2h,2026-12-19 08:36,STAT_MODEL,English Premier League,Sunderland vs Crystal Palace,"Dec 20, 2026 — 14:00 UTC",Match Winner,Sunderland@2.42,2.42,3.03,0.25,,PENDING,0.0
 MODEL|fe59758373b7846d56700630748200ca|h2h,2026-12-19 16:30,STAT_MODEL,Portuguese Primeira Liga,Alverca vs Gil Vicente,"Dec 19, 2026 — 18:00 UTC",Match Winner,Alverca@2.41,2.41,3.0,0.25,-2.43,LOSS,-0.25
