@@ -42,7 +42,7 @@ MODEL|4f187b95a94aa710c1110225c05a7313|totals@2.5,2026-12-17 16:37,STAT_MODEL,En
 EV|cfd920b2d2ab74a4aca0d260556fd330|h2h,2026-12-18 00:49,VALUE_EV,Dutch Eredivisie,NEC Nijmegen vs ADO Den Haag,"Dec 20, 2026 — 11:15 UTC",Match Winner,NEC Nijmegen@1.51,1.51,0.95,0.25,0.73,WIN,0.13
 STEAM|a59c135ff20f24b122d68dc19653f8b5|h2h|Lazio,2026-12-18 00:49,SHARP_STEAM,Italian Serie A,Frosinone vs Lazio,"Dec 18, 2026 — 17:30 UTC",Match Winner,Lazio@2.22,2.22,1.45,1.0,1.37,WIN,1.22
 MODEL|e00b62b544ba4129ded230c9b0070d16|h2h,2026-12-18 00:49,STAT_MODEL,Italian Serie A,Torino vs Cagliari,"Dec 20, 2026 — 14:00 UTC",Match Winner,Torino@2.11,2.11,14.32,1.0,2.73,WIN,1.11
-MODEL|2876473402d898662157c4c2fbf7a033|h2h,2026-12-18 00:49,STAT_MODEL,Italian Serie A,Genoa vs Udinese,"Dec 20, 2026 — 17:00 UTC",Match Winner,Genoa@2.35,2.35,18.6,1.0,,PENDING,0.0
+MODEL|2876473402d898662157c4c2fbf7a033|h2h,2026-12-18 00:49,STAT_MODEL,Italian Serie A,Genoa vs Udinese,"Dec 20, 2026 — 17:00 UTC",Match Winner,Genoa@2.35,2.35,18.6,1.0,2.4,LOSS,-1.0
 EV|a59c135ff20f24b122d68dc19653f8b5|totals@3.5,2026-12-18 00:49,VALUE_EV,Italian Serie A,Frosinone vs Lazio,"Dec 18, 2026 — 17:30 UTC",Over/Under,Over@1.92,1.92,1.13,0.25,1.05,WIN,0.23
 EV|2d1953b6e59e78fc4fa48b33501f0ed4|totals@3.5,2026-12-18 00:49,VALUE_EV,Italian Serie A,Lecce vs Inter Milan,"Dec 18, 2026 — 19:45 UTC",Over/Under,Under@1.9,1.9,0.81,0.25,1.06,LOSS,-0.25
 MODEL|e00b62b544ba4129ded230c9b0070d16|totals@2.5,2026-12-18 00:49,STAT_MODEL,Italian Serie A,Torino vs Cagliari,"Dec 20, 2026 — 14:00 UTC",Over/Under,Under@1.8,1.8,14.56,1.0,-0.94,WIN,0.8
@@ -58,8 +58,8 @@ MODEL|a62f407f6e1208dcff81d624346911e9|h2h,2026-12-18 08:46,STAT_MODEL,NBA Baske
 MODEL|d635602acc416b9ef25bd0c0fa032440|h2h,2026-12-18 08:46,STAT_MODEL,NBA Basketball,Milwaukee Bucks vs Phoenix Suns,"Dec 19, 2026 — 01:10 UTC",Match Winner,Phoenix Suns@1.45,1.45,5.31,1.0,2.62,WIN,0.45
 EV|28bfbdee12aebdbb2d7447d3b355f1ef|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Rayo Vallecano vs Málaga,"Dec 20, 2026 — 13:00 UTC",Match Winner,Rayo Vallecano@1.65,1.65,1.43,0.27,7.42,WIN,0.18
 EV|26db0f34cd9185b4ee432fa46b96cbcb|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Celta Vigo vs Atlético Madrid,"Dec 20, 2026 — 15:15 UTC",Match Winner,Atlético Madrid@1.98,1.98,1.64,0.25,-6.95,WIN,0.24
-MODEL|b6df888a4e89e3e431437e7d5bc8c56b|h2h,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Match Winner,Alavés@1.84,1.84,8.61,0.96,,PENDING,0.0
-MODEL|e37452b3e3fadd50727efd890672c99b|totals@2.5,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Getafe vs Levante,"Dec 20, 2026 — 17:30 UTC",Over/Under,Under@1.73,1.73,16.9,1.0,,PENDING,0.0
+MODEL|b6df888a4e89e3e431437e7d5bc8c56b|h2h,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Match Winner,Alavés@1.84,1.84,8.61,0.96,-1.5,WIN,0.81
+MODEL|e37452b3e3fadd50727efd890672c99b|totals@2.5,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Getafe vs Levante,"Dec 20, 2026 — 17:30 UTC",Over/Under,Under@1.73,1.73,16.9,1.0,-5.21,WIN,0.73
 EV|f39ad3b2d7ee539f8c661ce41b931a29|totals@3.5,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Deportivo La Coruña vs Real Madrid,"Dec 20, 2026 — 20:00 UTC",Over/Under,Over@1.97,1.97,1.69,0.25,,PENDING,0.0
 EV|f5e520d67f4c776f3b24ba967e835d4c|h2h,2026-12-18 16:32,VALUE_EV,English Premier League,Bournemouth vs Coventry City,"Dec 19, 2026 — 15:00 UTC",Match Winner,Bournemouth@1.43,1.43,0.53,0.25,-1.17,LOSS,-0.25
 EV|66284619d2539becc21eabc92bcfdc67|h2h,2026-12-18 16:32,VALUE_EV,English Premier League,Leeds United vs Fulham,"Dec 19, 2026 — 15:00 UTC",Match Winner,Leeds United@1.87,1.87,0.7,0.25,-3.71,WIN,0.22
@@ -74,12 +74,12 @@ STEAM|97932228df42d4a81f22f3863058756c|h2h|RB Leipzig,2026-12-19 00:48,SHARP_STE
 MODEL|ee0009f28c6f14f1b2a19ced97417757|totals@3.0,2026-12-19 08:35,STAT_MODEL,German Bundesliga,SC Freiburg vs VfB Stuttgart,"Dec 20, 2026 — 14:30 UTC",Over/Under,Over@2.0,2.0,10.28,0.96,-2.39,PUSH,0.0
 STEAM|4e063d889e9d5d8bc623315204500961|h2h|Sevilla,2026-12-19 08:35,SHARP_STEAM,Spanish La Liga,Sevilla vs Real Racing Club de Santander,"Dec 19, 2026 — 13:00 UTC",Match Winner,Sevilla@1.52,1.52,3.22,1.0,3.4,WIN,0.52
 EV|4e063d889e9d5d8bc623315204500961|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Sevilla vs Real Racing Club de Santander,"Dec 19, 2026 — 13:00 UTC",Match Winner,Sevilla@1.52,1.52,3.22,0.78,3.4,WIN,0.41
-EV|b6df888a4e89e3e431437e7d5bc8c56b|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Match Winner,Alavés@1.84,1.84,1.39,0.25,,PENDING,0.0
+EV|b6df888a4e89e3e431437e7d5bc8c56b|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Match Winner,Alavés@1.84,1.84,1.39,0.25,-1.5,WIN,0.21
 EV|757d17128db67ba3b3eb351149229ff8|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Athletic Bilbao vs Real Betis,"Dec 21, 2026 — 20:00 UTC",Match Winner,Athletic Bilbao@2.09,2.09,4.47,0.51,,PENDING,0.0
 MODEL|031ed5df797e224f00ff459e454c7013|totals@3.0,2026-12-19 08:36,STAT_MODEL,Spanish La Liga,CA Osasuna vs Villarreal,"Dec 19, 2026 — 17:30 UTC",Over/Under,Under@1.83,1.83,18.51,1.0,-2.61,LOSS,-1.0
 STEAM|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5|Under,2026-12-19 08:36,SHARP_STEAM,Spanish La Liga,Barcelona vs Real Sociedad,"Dec 19, 2026 — 20:00 UTC",Over/Under,Under@1.9,1.9,2.44,1.0,2.7,WIN,0.9
 EV|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5,2026-12-19 08:36,VALUE_EV,Spanish La Liga,Barcelona vs Real Sociedad,"Dec 19, 2026 — 20:00 UTC",Over/Under,Under@1.9,1.9,2.44,0.34,2.7,WIN,0.31
-EV|b6df888a4e89e3e431437e7d5bc8c56b|totals@2.5,2026-12-19 08:36,VALUE_EV,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Over/Under,Over@1.93,1.93,0.91,0.25,,PENDING,0.0
+EV|b6df888a4e89e3e431437e7d5bc8c56b|totals@2.5,2026-12-19 08:36,VALUE_EV,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Over/Under,Over@1.93,1.93,0.91,0.25,-1.18,LOSS,-0.25
 MODEL|d77966ec6ba0c8de6c15541c939b1485|h2h,2026-12-19 08:36,STAT_MODEL,English Premier League,Sunderland vs Crystal Palace,"Dec 20, 2026 — 14:00 UTC",Match Winner,Sunderland@2.42,2.42,3.03,0.25,-6.71,LOSS,-0.25
 MODEL|fe59758373b7846d56700630748200ca|h2h,2026-12-19 16:30,STAT_MODEL,Portuguese Primeira Liga,Alverca vs Gil Vicente,"Dec 19, 2026 — 18:00 UTC",Match Winner,Alverca@2.41,2.41,3.0,0.25,-2.43,LOSS,-0.25
 MODEL|31348cffd76312794d62f735906f8617|h2h,2026-12-19 16:31,STAT_MODEL,Portuguese Primeira Liga,Famalicão vs FC Porto,"Dec 21, 2026 — 20:45 UTC",Match Winner,FC Porto@1.45,1.45,6.98,1.0,,PENDING,0.0
@@ -94,4 +94,4 @@ EV|f619028bc3348673fa24593a827e1b4f|h2h,2026-12-20 08:38,VALUE_EV,NBA Basketball
 MODEL|b1721a91fff98ad0e9ea93c9efdff72e|h2h,2026-12-20 08:38,STAT_MODEL,NBA Basketball,Milwaukee Bucks vs Golden State Warriors,"Dec 21, 2026 — 01:10 UTC",Match Winner,Golden State Warriors@1.51,1.51,13.19,1.0,,PENDING,0.0
 EV|0f149fbe9cee55717a879f879613bbc2|h2h,2026-12-20 08:38,VALUE_EV,NBA Basketball,Los Angeles Clippers vs Indiana Pacers,"Dec 21, 2026 — 03:10 UTC",Match Winner,Indiana Pacers@1.65,1.65,1.41,0.27,,PENDING,0.0
 EV|4d243c3c96b31d13fc381239e6cec042|totals@233.5,2026-12-20 16:51,VALUE_EV,NBA Basketball,Miami Heat vs Sacramento Kings,"Dec 20, 2026 — 23:10 UTC",Over/Under,Under@1.94,1.94,0.91,0.25,,PENDING,0.0
-EV|2876473402d898662157c4c2fbf7a033|totals@2.0,2026-12-20 16:51,VALUE_EV,Italian Serie A,Genoa vs Udinese,"Dec 20, 2026 — 17:00 UTC",Over/Under,Under@2.0,2.0,1.32,0.25,,PENDING,0.0
+EV|2876473402d898662157c4c2fbf7a033|totals@2.0,2026-12-20 16:51,VALUE_EV,Italian Serie A,Genoa vs Udinese,"Dec 20, 2026 — 17:00 UTC",Over/Under,Under@2.0,2.0,1.32,0.25,1.52,PUSH,0.0
