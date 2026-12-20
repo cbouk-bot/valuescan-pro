@@ -1154,25 +1154,6 @@
       "stake_units": 0.27,
       "tournament": "NBA Basketball"
     },
-    "EV|14c4687a6704cdfd2e1fbec6e1830d9d|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Bologna",
-      "closing_fair_odd": 2.23,
-      "home_team": "Fiorentina",
-      "kickoff_iso": "2026-12-20T11:30:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 11:30 UTC",
-      "logged_at": "2026-12-19T16:31:17.025050+00:00",
-      "market": "h2h",
-      "match": "Fiorentina vs Bologna",
-      "odd": 2.32,
-      "open_fair_odd": 2.23,
-      "pick_id": "EV|14c4687a6704cdfd2e1fbec6e1830d9d|h2h",
-      "point": null,
-      "selection": "Fiorentina",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 0.39,
-      "tournament": "Italian Serie A"
-    },
     "EV|26db0f34cd9185b4ee432fa46b96cbcb|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Atl\u00e9tico Madrid",
@@ -1324,25 +1305,6 @@
       "sport_key": "soccer_spain_la_liga",
       "stake_units": 0.25,
       "tournament": "Spanish La Liga"
-    },
-    "EV|cfd920b2d2ab74a4aca0d260556fd330|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "ADO Den Haag",
-      "closing_fair_odd": 1.499,
-      "home_team": "NEC Nijmegen",
-      "kickoff_iso": "2026-12-20T11:15:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 11:15 UTC",
-      "logged_at": "2026-12-18T00:49:04.242959+00:00",
-      "market": "h2h",
-      "match": "NEC Nijmegen vs ADO Den Haag",
-      "odd": 1.51,
-      "open_fair_odd": 1.5,
-      "pick_id": "EV|cfd920b2d2ab74a4aca0d260556fd330|h2h",
-      "point": null,
-      "selection": "NEC Nijmegen",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "stake_units": 0.25,
-      "tournament": "Dutch Eredivisie"
     },
     "EV|cfdbc40962627b9044756e16a0cc7bb0|h2h": {
       "alert_type": "VALUE_EV",
@@ -4022,11 +3984,11 @@
     }
   },
   "stats": {
-    "clv_count": 56,
-    "clv_sum": 0.4508932078824349,
-    "losses": 21,
+    "clv_count": 58,
+    "clv_sum": 0.49859017776070924,
+    "losses": 22,
     "pushes": 0,
-    "units": 6.12,
-    "wins": 35
+    "units": 5.86,
+    "wins": 36
   }
 }
