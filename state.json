@@ -1063,6 +1063,7 @@
     "oklahoma city thunder_Jaylin Williams": "Day-To-Day",
     "oklahoma city thunder_Thomas Sorber": "Out",
     "orlando magic_Franz Wagner": "Out",
+    "orlando magic_Goga Bitadze": "Out",
     "orlando magic_Izaiyah Nelson": "Out",
     "orlando magic_Jonathan Isaac": "Out",
     "orlando magic_Noah Penda": "Out",
@@ -1744,25 +1745,6 @@
       "stake_units": 1.0,
       "tournament": "English Premier League"
     },
-    "MODEL|eda6e3b9d9b1bbf5672382761b9196bf|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Chicago Bulls",
-      "closing_fair_odd": 1.485,
-      "home_team": "Dallas Mavericks",
-      "kickoff_iso": "2026-12-20T01:10:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 01:10 UTC",
-      "logged_at": "2026-12-19T16:31:12.786661+00:00",
-      "market": "h2h",
-      "match": "Dallas Mavericks vs Chicago Bulls",
-      "odd": 1.46,
-      "open_fair_odd": 1.485,
-      "pick_id": "MODEL|eda6e3b9d9b1bbf5672382761b9196bf|h2h",
-      "point": null,
-      "selection": "Dallas Mavericks",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
     "MODEL|ee0009f28c6f14f1b2a19ced97417757|totals@3.0": {
       "alert_type": "STAT_MODEL",
       "away_team": "VfB Stuttgart",
@@ -1893,6 +1875,7 @@
     "INJ|new york knicks_Mohamed Diawara|Out|2026-12-15": "2026-12-15T23:12:20.586047+00:00",
     "INJ|new york knicks_Mohamed Diawara|Out|2026-12-18": "2026-12-18T16:32:42.872920+00:00",
     "INJ|oklahoma city thunder_Ajay Mitchell|Out|2026-12-19": "2026-12-19T20:28:52.452862+00:00",
+    "INJ|orlando magic_Goga Bitadze|Out|2026-12-20": "2026-12-20T04:36:30.536940+00:00",
     "INJ|phoenix suns_Koa Peat|Out|2026-12-15": "2026-12-15T01:28:03.865835+00:00",
     "INJ|portland trail blazers_Yang Hansen|Out|2026-12-15": "2026-12-15T15:34:50.832774+00:00",
     "INJ|san antonio spurs_Dylan Harper|Out|2026-12-16": "2026-12-16T01:03:50.913556+00:00",
@@ -3891,11 +3874,11 @@
     }
   },
   "stats": {
-    "clv_count": 55,
-    "clv_sum": 0.4677282247174518,
+    "clv_count": 56,
+    "clv_sum": 0.4508932078824349,
     "losses": 21,
     "pushes": 0,
-    "units": 5.66,
-    "wins": 34
+    "units": 6.12,
+    "wins": 35
   }
 }
