@@ -52,42 +52,6 @@
       "sport_key": "soccer_turkey_super_league",
       "tournament": "Turkish S\u00fcper Lig"
     },
-    "14c4687a6704cdfd2e1fbec6e1830d9d": {
-      "away_team": "Bologna",
-      "cached_at": "2026-12-19T16:31:15.151559+00:00",
-      "commence_time": "2026-12-20T11:30:00Z",
-      "h2h_best_odds": {
-        "Bologna": 3.55,
-        "Draw": 3.47,
-        "Fiorentina": 2.32
-      },
-      "h2h_true_probs": {
-        "Bologna": 0.27326112883484815,
-        "Draw": 0.2781222698149804,
-        "Fiorentina": 0.44861660135017134
-      },
-      "home_team": "Fiorentina",
-      "sport_key": "soccer_italy_serie_a",
-      "tournament": "Italian Serie A"
-    },
-    "17eac1300540c6ee370a04dc0f45d6e0": {
-      "away_team": "Heerenveen",
-      "cached_at": "2026-12-19T16:31:13.037644+00:00",
-      "commence_time": "2026-12-19T20:00:00Z",
-      "h2h_best_odds": {
-        "Draw": 3.81,
-        "FC Utrecht": 2.87,
-        "Heerenveen": 2.42
-      },
-      "h2h_true_probs": {
-        "Draw": 0.2526881211016539,
-        "FC Utrecht": 0.3443262022894875,
-        "Heerenveen": 0.40298567660885853
-      },
-      "home_team": "FC Utrecht",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "tournament": "Dutch Eredivisie"
-    },
     "26db0f34cd9185b4ee432fa46b96cbcb": {
       "away_team": "Atl\u00e9tico Madrid",
       "cached_at": "2026-12-20T08:38:48.196487+00:00",
@@ -108,39 +72,21 @@
     },
     "2876473402d898662157c4c2fbf7a033": {
       "away_team": "Udinese",
-      "cached_at": "2026-12-19T16:31:17.026598+00:00",
+      "cached_at": "2026-12-20T16:51:12.941729+00:00",
       "commence_time": "2026-12-20T17:00:00Z",
       "h2h_best_odds": {
-        "Draw": 3.31,
-        "Genoa": 2.35,
-        "Udinese": 3.62
+        "Draw": 3.03,
+        "Genoa": 2.3,
+        "Udinese": 3.98
       },
       "h2h_true_probs": {
-        "Draw": 0.3158538619447219,
-        "Genoa": 0.41749043133193176,
-        "Udinese": 0.2666557067233463
+        "Draw": 0.3212625418403176,
+        "Genoa": 0.43577342865429886,
+        "Udinese": 0.24296402950538362
       },
       "home_team": "Genoa",
       "sport_key": "soccer_italy_serie_a",
       "tournament": "Italian Serie A"
-    },
-    "28a04266220d03cc0b3885aff45d3750": {
-      "away_team": "Casa Pia",
-      "cached_at": "2026-12-19T16:30:59.556922+00:00",
-      "commence_time": "2026-12-19T20:30:00Z",
-      "h2h_best_odds": {
-        "Arouca": 2.12,
-        "Casa Pia": 3.82,
-        "Draw": 3.35
-      },
-      "h2h_true_probs": {
-        "Arouca": 0.4610084091178062,
-        "Casa Pia": 0.25129280357451206,
-        "Draw": 0.2876987873076818
-      },
-      "home_team": "Arouca",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
     },
     "28bfbdee12aebdbb2d7447d3b355f1ef": {
       "away_team": "M\u00e1laga",
@@ -180,39 +126,21 @@
     },
     "31348cffd76312794d62f735906f8617": {
       "away_team": "FC Porto",
-      "cached_at": "2026-12-19T16:30:59.559213+00:00",
+      "cached_at": "2026-12-20T16:51:10.876610+00:00",
       "commence_time": "2026-12-21T20:45:00Z",
       "h2h_best_odds": {
-        "Draw": 4.53,
-        "FC Porto": 1.45,
-        "Famalic\u00e3o": 7.3
+        "Draw": 4.59,
+        "FC Porto": 1.44,
+        "Famalic\u00e3o": 7.29
       },
       "h2h_true_probs": {
-        "Draw": 0.20070177387852386,
-        "FC Porto": 0.6736926046076012,
-        "Famalic\u00e3o": 0.12560562151387497
+        "Draw": 0.19689493183167223,
+        "FC Porto": 0.6828851593034381,
+        "Famalic\u00e3o": 0.12021990886488955
       },
       "home_team": "Famalic\u00e3o",
       "sport_key": "soccer_portugal_primeira_liga",
       "tournament": "Portuguese Primeira Liga"
-    },
-    "3696f180e157affafd42bcf81e2e1f5f": {
-      "away_team": "Monza",
-      "cached_at": "2026-12-19T16:31:17.026136+00:00",
-      "commence_time": "2026-12-20T14:00:00Z",
-      "h2h_best_odds": {
-        "Draw": 3.46,
-        "Monza": 3.25,
-        "Venezia": 2.39
-      },
-      "h2h_true_probs": {
-        "Draw": 0.28796587266822965,
-        "Monza": 0.29898846678101504,
-        "Venezia": 0.4130456605507554
-      },
-      "home_team": "Venezia",
-      "sport_key": "soccer_italy_serie_a",
-      "tournament": "Italian Serie A"
     },
     "4d243c3c96b31d13fc381239e6cec042": {
       "away_team": "Sacramento Kings",
@@ -229,6 +157,24 @@
       "home_team": "Miami Heat",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
+    },
+    "4f1841a9aef77583f8479fb1c91b014b": {
+      "away_team": "Estoril",
+      "cached_at": "2026-12-20T16:51:10.877415+00:00",
+      "commence_time": "2026-12-22T20:45:00Z",
+      "h2h_best_odds": {
+        "Draw": 8.0,
+        "Estoril": 14.0,
+        "Sporting Lisbon": 1.18
+      },
+      "h2h_true_probs": {
+        "Draw": 0.10326825225244401,
+        "Estoril": 0.062699260117926,
+        "Sporting Lisbon": 0.83403248762963
+      },
+      "home_team": "Sporting Lisbon",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "tournament": "Portuguese Primeira Liga"
     },
     "4f187b95a94aa710c1110225c05a7313": {
       "away_team": "Everton",
@@ -250,37 +196,19 @@
     },
     "552b63b2a82982737926242c050629ef": {
       "away_team": "Napoli",
-      "cached_at": "2026-12-19T16:31:17.027028+00:00",
+      "cached_at": "2026-12-20T16:51:12.987317+00:00",
       "commence_time": "2026-12-20T19:45:00Z",
       "h2h_best_odds": {
-        "Atalanta BC": 2.54,
+        "Atalanta BC": 2.52,
         "Draw": 4.01,
-        "Napoli": 2.7
+        "Napoli": 2.74
       },
       "h2h_true_probs": {
-        "Atalanta BC": 0.3928941693319018,
-        "Draw": 0.2415312475931325,
-        "Napoli": 0.3655745830749656
+        "Atalanta BC": 0.3916350573395554,
+        "Draw": 0.2517883900524271,
+        "Napoli": 0.35657655260801757
       },
       "home_team": "Atalanta BC",
-      "sport_key": "soccer_italy_serie_a",
-      "tournament": "Italian Serie A"
-    },
-    "609b2e14389497dc5d19d823b8afba64": {
-      "away_team": "Juventus",
-      "cached_at": "2026-12-19T16:31:15.151328+00:00",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "h2h_best_odds": {
-        "AS Roma": 2.17,
-        "Draw": 3.62,
-        "Juventus": 3.66
-      },
-      "h2h_true_probs": {
-        "AS Roma": 0.4613288181918105,
-        "Draw": 0.2735399423171125,
-        "Juventus": 0.265131239491077
-      },
-      "home_team": "AS Roma",
       "sport_key": "soccer_italy_serie_a",
       "tournament": "Italian Serie A"
     },
@@ -318,57 +246,23 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "63ec986b44f57f7b3ac8236fcb1f5436": {
-      "away_team": "Como",
-      "cached_at": "2026-12-19T16:31:15.027569+00:00",
-      "commence_time": "2026-12-19T17:00:00Z",
-      "h2h_best_odds": {
-        "AC Milan": 2.75,
-        "Como": 2.71,
-        "Draw": 3.63
-      },
-      "h2h_true_probs": {
-        "AC Milan": 0.36325912882998646,
-        "Como": 0.36325912882998646,
-        "Draw": 0.27348174234002715
-      },
-      "home_team": "AC Milan",
-      "sport_key": "soccer_italy_serie_a",
-      "tournament": "Italian Serie A"
-    },
     "64ebd69afb820c20cacf734c23e4325e": {
       "away_team": "FC Zwolle",
-      "cached_at": "2026-12-19T16:31:14.893253+00:00",
+      "cached_at": "2026-12-20T16:51:10.946744+00:00",
       "commence_time": "2026-12-20T19:00:00Z",
       "h2h_best_odds": {
-        "Draw": 10.8,
-        "FC Zwolle": 18.0,
-        "PSV Eindhoven": 1.14
+        "Draw": 12.89,
+        "FC Zwolle": 24.0,
+        "PSV Eindhoven": 1.11
       },
       "h2h_true_probs": {
-        "Draw": 0.07269357875726482,
-        "FC Zwolle": 0.04572903924488718,
-        "PSV Eindhoven": 0.881577381997848
+        "Draw": 0.05843895160296224,
+        "FC Zwolle": 0.032850267512305326,
+        "PSV Eindhoven": 0.9087107808847323
       },
       "home_team": "PSV Eindhoven",
       "sport_key": "soccer_netherlands_eredivisie",
       "tournament": "Dutch Eredivisie"
-    },
-    "6fd275fee7cbf5509870e05b57267375": {
-      "away_team": "Portland Trail Blazers",
-      "cached_at": "2026-12-19T16:31:07.086223+00:00",
-      "commence_time": "2026-12-19T23:10:00Z",
-      "h2h_best_odds": {
-        "Charlotte Hornets": 2.62,
-        "Portland Trail Blazers": 1.57
-      },
-      "h2h_true_probs": {
-        "Charlotte Hornets": 0.3641736354051234,
-        "Portland Trail Blazers": 0.6358263645948767
-      },
-      "home_team": "Charlotte Hornets",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
     },
     "6fdd4538821eefca9fd66cd4626e5a69": {
       "away_team": "\u00c7orum FK",
@@ -390,7 +284,7 @@
     },
     "70331a1e2004af674f62c3517c3839c5": {
       "away_team": "Benfica",
-      "cached_at": "2026-12-19T16:30:59.558863+00:00",
+      "cached_at": "2026-12-20T16:51:10.876144+00:00",
       "commence_time": "2026-12-21T18:45:00Z",
       "h2h_best_odds": {
         "Benfica": 1.13,
@@ -398,9 +292,9 @@
         "Rio Ave FC": 19.0
       },
       "h2h_true_probs": {
-        "Benfica": 0.8813202615354367,
-        "Draw": 0.07593176112629862,
-        "Rio Ave FC": 0.04274797733826449
+        "Benfica": 0.8812775123154806,
+        "Draw": 0.07585664000329967,
+        "Rio Ave FC": 0.042865847681219656
       },
       "home_team": "Rio Ave FC",
       "sport_key": "soccer_portugal_primeira_liga",
@@ -440,40 +334,6 @@
       "sport_key": "soccer_spain_la_liga",
       "tournament": "Spanish La Liga"
     },
-    "8da3d43eeaf0f9bfd42607bad6dd5899": {
-      "away_team": "Los Angeles Lakers",
-      "cached_at": "2026-12-19T16:31:12.786902+00:00",
-      "commence_time": "2026-12-20T02:10:00Z",
-      "h2h_best_odds": {
-        "Denver Nuggets": 1.52,
-        "Los Angeles Lakers": 2.86
-      },
-      "h2h_true_probs": {
-        "Denver Nuggets": 0.6474689307782496,
-        "Los Angeles Lakers": 0.3525310692217504
-      },
-      "home_team": "Denver Nuggets",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "9900b61fc793825ddc8148f9efeb34ea": {
-      "away_team": "FC Twente Enschede",
-      "cached_at": "2026-12-19T16:31:13.038587+00:00",
-      "commence_time": "2026-12-20T13:30:00Z",
-      "h2h_best_odds": {
-        "Draw": 4.11,
-        "FC Twente Enschede": 3.14,
-        "Feyenoord": 2.18
-      },
-      "h2h_true_probs": {
-        "Draw": 0.23107899220094102,
-        "FC Twente Enschede": 0.3054488553537832,
-        "Feyenoord": 0.4634721524452758
-      },
-      "home_team": "Feyenoord",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "tournament": "Dutch Eredivisie"
-    },
     "99bda48fd8bed04e7157ac15a1b50a9a": {
       "away_team": "Aston Villa",
       "cached_at": "2026-12-20T08:38:55.677785+00:00",
@@ -509,6 +369,24 @@
       "home_team": "Trabzonspor",
       "sport_key": "soccer_turkey_super_league",
       "tournament": "Turkish S\u00fcper Lig"
+    },
+    "a93e4f2c350026246c0a25c01fc0ee76": {
+      "away_team": "Acad\u00e9mico de Viseu",
+      "cached_at": "2026-12-20T16:51:10.877003+00:00",
+      "commence_time": "2026-12-22T18:45:00Z",
+      "h2h_best_odds": {
+        "Acad\u00e9mico de Viseu": 7.7,
+        "Braga": 1.43,
+        "Draw": 4.75
+      },
+      "h2h_true_probs": {
+        "Acad\u00e9mico de Viseu": 0.11222819264659588,
+        "Braga": 0.6973005092532866,
+        "Draw": 0.1904712981001176
+      },
+      "home_team": "Braga",
+      "sport_key": "soccer_portugal_primeira_liga",
+      "tournament": "Portuguese Primeira Liga"
     },
     "b1721a91fff98ad0e9ea93c9efdff72e": {
       "away_team": "Golden State Warriors",
@@ -560,77 +438,23 @@
       "sport_key": "soccer_spain_la_liga",
       "tournament": "Spanish La Liga"
     },
-    "bfcd460f28a448ec83a6fc205ec7164d": {
-      "away_team": "Ajax",
-      "cached_at": "2026-12-19T16:31:14.892715+00:00",
-      "commence_time": "2026-12-20T15:45:00Z",
-      "h2h_best_odds": {
-        "Ajax": 1.67,
-        "Draw": 4.64,
-        "Go Ahead Eagles": 4.75
-      },
-      "h2h_true_probs": {
-        "Ajax": 0.5863460876688257,
-        "Draw": 0.20990610969451876,
-        "Go Ahead Eagles": 0.2037478026366556
-      },
-      "home_team": "Go Ahead Eagles",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "tournament": "Dutch Eredivisie"
-    },
     "c19707b1c9aa31f54b1c19e3f646a8fe": {
       "away_team": "CS Maritimo",
-      "cached_at": "2026-12-19T16:30:59.557902+00:00",
+      "cached_at": "2026-12-20T16:51:10.791882+00:00",
       "commence_time": "2026-12-20T18:00:00Z",
       "h2h_best_odds": {
-        "CF Estrela": 2.01,
-        "CS Maritimo": 3.76,
-        "Draw": 3.52
+        "CF Estrela": 2.27,
+        "CS Maritimo": 3.54,
+        "Draw": 3.25
       },
       "h2h_true_probs": {
-        "CF Estrela": 0.48174244484917805,
-        "CS Maritimo": 0.25019222810671254,
-        "Draw": 0.2680653270441094
+        "CF Estrela": 0.430229846116305,
+        "CS Maritimo": 0.27236701195180785,
+        "Draw": 0.29740314193188716
       },
       "home_team": "CF Estrela",
       "sport_key": "soccer_portugal_primeira_liga",
       "tournament": "Portuguese Primeira Liga"
-    },
-    "ce674cd40905622e485f4f077a734c84": {
-      "away_team": "Moreirense FC",
-      "cached_at": "2026-12-19T16:30:59.557444+00:00",
-      "commence_time": "2026-12-20T15:30:00Z",
-      "h2h_best_odds": {
-        "Draw": 3.01,
-        "Moreirense FC": 3.18,
-        "Nacional": 2.6
-      },
-      "h2h_true_probs": {
-        "Draw": 0.3202885853460184,
-        "Moreirense FC": 0.3026136284201588,
-        "Nacional": 0.37709778623382284
-      },
-      "home_team": "Nacional",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
-    },
-    "cfd920b2d2ab74a4aca0d260556fd330": {
-      "away_team": "ADO Den Haag",
-      "cached_at": "2026-12-19T16:31:13.037997+00:00",
-      "commence_time": "2026-12-20T11:15:00Z",
-      "h2h_best_odds": {
-        "ADO Den Haag": 6.4,
-        "Draw": 5.0,
-        "NEC Nijmegen": 1.51
-      },
-      "h2h_true_probs": {
-        "ADO Den Haag": 0.14821147557259953,
-        "Draw": 0.1845141932036771,
-        "NEC Nijmegen": 0.6672743312237235
-      },
-      "home_team": "NEC Nijmegen",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "tournament": "Dutch Eredivisie"
     },
     "cfdbc40962627b9044756e16a0cc7bb0": {
       "away_team": "Gazi\u015fehir Gaziantep",
@@ -670,39 +494,21 @@
     },
     "dd2aa42799b26ee608f10caf910b2c74": {
       "away_team": "Vit\u00f3ria SC",
-      "cached_at": "2026-12-19T16:30:59.558512+00:00",
+      "cached_at": "2026-12-20T16:51:10.875605+00:00",
       "commence_time": "2026-12-20T20:30:00Z",
       "h2h_best_odds": {
-        "Draw": 3.2,
-        "Santa Clara": 2.5,
-        "Vit\u00f3ria SC": 3.0
+        "Draw": 3.16,
+        "Santa Clara": 2.72,
+        "Vit\u00f3ria SC": 2.89
       },
       "h2h_true_probs": {
-        "Draw": 0.29798698475385305,
-        "Santa Clara": 0.38430220962086786,
-        "Vit\u00f3ria SC": 0.3177108056252791
+        "Draw": 0.3064884737051824,
+        "Santa Clara": 0.3575555996041116,
+        "Vit\u00f3ria SC": 0.335955926690706
       },
       "home_team": "Santa Clara",
       "sport_key": "soccer_portugal_primeira_liga",
       "tournament": "Portuguese Primeira Liga"
-    },
-    "e00b62b544ba4129ded230c9b0070d16": {
-      "away_team": "Cagliari",
-      "cached_at": "2026-12-19T16:31:17.025708+00:00",
-      "commence_time": "2026-12-20T14:00:00Z",
-      "h2h_best_odds": {
-        "Cagliari": 4.37,
-        "Draw": 3.35,
-        "Torino": 2.11
-      },
-      "h2h_true_probs": {
-        "Cagliari": 0.21852715631224068,
-        "Draw": 0.29469594052577625,
-        "Torino": 0.4867769031619831
-      },
-      "home_team": "Torino",
-      "sport_key": "soccer_italy_serie_a",
-      "tournament": "Italian Serie A"
     },
     "e37452b3e3fadd50727efd890672c99b": {
       "away_team": "Levante",
@@ -756,38 +562,6 @@
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
     },
-    "eb144fd68b70fe42e639abfb73c195cd": {
-      "away_team": "Orlando Magic",
-      "cached_at": "2026-12-19T16:31:09.025814+00:00",
-      "commence_time": "2026-12-20T00:10:00Z",
-      "h2h_best_odds": {
-        "Atlanta Hawks": 1.6,
-        "Orlando Magic": 2.6
-      },
-      "h2h_true_probs": {
-        "Atlanta Hawks": 0.6291039213234818,
-        "Orlando Magic": 0.3708960786765182
-      },
-      "home_team": "Atlanta Hawks",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "eda6e3b9d9b1bbf5672382761b9196bf": {
-      "away_team": "Chicago Bulls",
-      "cached_at": "2026-12-19T16:31:10.898092+00:00",
-      "commence_time": "2026-12-20T01:10:00Z",
-      "h2h_best_odds": {
-        "Chicago Bulls": 2.98,
-        "Dallas Mavericks": 1.46
-      },
-      "h2h_true_probs": {
-        "Chicago Bulls": 0.32651146990750035,
-        "Dallas Mavericks": 0.6734885300924996
-      },
-      "home_team": "Dallas Mavericks",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "ee0009f28c6f14f1b2a19ced97417757": {
       "away_team": "VfB Stuttgart",
       "cached_at": "2026-12-20T00:42:37.444698+00:00",
@@ -805,24 +579,6 @@
       "home_team": "SC Freiburg",
       "sport_key": "soccer_germany_bundesliga",
       "tournament": "German Bundesliga"
-    },
-    "f0f30a5f5ac0b01b1d2fdea1c2ab38b7": {
-      "away_team": "Sparta Rotterdam",
-      "cached_at": "2026-12-19T16:31:12.910599+00:00",
-      "commence_time": "2026-12-19T17:45:00Z",
-      "h2h_best_odds": {
-        "Draw": 3.58,
-        "Fortuna Sittard": 2.69,
-        "Sparta Rotterdam": 2.64
-      },
-      "h2h_true_probs": {
-        "Draw": 0.26961193653042925,
-        "Fortuna Sittard": 0.36167308839937107,
-        "Sparta Rotterdam": 0.3687149750701996
-      },
-      "home_team": "Fortuna Sittard",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "tournament": "Dutch Eredivisie"
     },
     "f39ad3b2d7ee539f8c661ce41b931a29": {
       "away_team": "Real Madrid",
@@ -858,24 +614,6 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "f899fb2ee707e3a74b06585d50c49aab": {
-      "away_team": "Groningen",
-      "cached_at": "2026-12-19T16:31:14.892322+00:00",
-      "commence_time": "2026-12-20T13:30:00Z",
-      "h2h_best_odds": {
-        "Draw": 3.86,
-        "Groningen": 2.52,
-        "SC Cambuur": 2.65
-      },
-      "h2h_true_probs": {
-        "Draw": 0.24736595617655455,
-        "Groningen": 0.3876525588085138,
-        "SC Cambuur": 0.3649814850149316
-      },
-      "home_team": "SC Cambuur",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "tournament": "Dutch Eredivisie"
-    },
     "f8ac339a665eda5683d45e0493363148": {
       "away_team": "Phoenix Suns",
       "cached_at": "2026-12-20T08:38:50.290620+00:00",
@@ -907,29 +645,11 @@
       "home_team": "Brooklyn Nets",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
-    },
-    "fe59758373b7846d56700630748200ca": {
-      "away_team": "Gil Vicente",
-      "cached_at": "2026-12-19T16:30:57.469652+00:00",
-      "commence_time": "2026-12-19T18:00:00Z",
-      "h2h_best_odds": {
-        "Alverca": 2.41,
-        "Draw": 3.17,
-        "Gil Vicente": 3.34
-      },
-      "h2h_true_probs": {
-        "Alverca": 0.40493293629851435,
-        "Draw": 0.3055187087901653,
-        "Gil Vicente": 0.2895483549113204
-      },
-      "home_team": "Alverca",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
     }
   },
   "daily_credits": {
     "date": "2026-12-20",
-    "used": 10
+    "used": 15
   },
   "injuries_initialized": true,
   "known_injuries": {
@@ -957,10 +677,10 @@
     "charlotte hornets_Coby White": "Out",
     "charlotte hornets_Kon Knueppel": "Out",
     "chicago bulls_Caleb Wilson": "Out",
-    "chicago bulls_Jalen Smith": "Out",
+    "chicago bulls_Jalen Smith": "Day-To-Day",
     "chicago bulls_Josh Giddey": "Day-To-Day",
     "chicago bulls_Leonard Miller": "Out",
-    "chicago bulls_Noa Essengue": "Out",
+    "chicago bulls_Noa Essengue": "Day-To-Day",
     "chicago bulls_Norman Powell": "Day-To-Day",
     "chicago bulls_Patrick Williams": "Day-To-Day",
     "chicago bulls_Tre Jones": "Day-To-Day",
@@ -969,7 +689,7 @@
     "cleveland cavaliers_Norchad Omier": "Out",
     "dallas mavericks_Dereck Lively II": "Out",
     "dallas mavericks_Jett Howard": "Out",
-    "dallas mavericks_Kyrie Irving": "Out",
+    "dallas mavericks_Kyrie Irving": "Day-To-Day",
     "dallas mavericks_Moussa Cisse": "Day-To-Day",
     "dallas mavericks_P.J. Washington": "Out",
     "dallas mavericks_Sergio de Larrea": "Out",
@@ -979,7 +699,7 @@
     "denver nuggets_Kris Dunn": "Day-To-Day",
     "denver nuggets_Rui Hachimura": "Day-To-Day",
     "denver nuggets_Spencer Jones": "Out",
-    "denver nuggets_Trevon Brazile": "Out",
+    "denver nuggets_Trevon Brazile": "Day-To-Day",
     "detroit pistons_Cade Cunningham": "Out",
     "detroit pistons_Isaiah Joe": "Day-To-Day",
     "detroit pistons_Jalen Duren": "Day-To-Day",
@@ -1010,11 +730,11 @@
     "la clippers_Jordan Miller": "Out",
     "la clippers_Yanic Konan Niederhauser": "Out",
     "la clippers_Zeke Nnaji": "Day-To-Day",
-    "los angeles lakers_Adou Thiero": "Out",
+    "los angeles lakers_Adou Thiero": "Day-To-Day",
     "los angeles lakers_Bronny James": "Out",
     "los angeles lakers_Cameron Carr": "Day-To-Day",
-    "los angeles lakers_Luka Doncic": "Out",
-    "los angeles lakers_Matisse Thybulle": "Out",
+    "los angeles lakers_Luka Doncic": "Day-To-Day",
+    "los angeles lakers_Matisse Thybulle": "Day-To-Day",
     "memphis grizzlies_Cameron Boozer": "Out",
     "memphis grizzlies_GG Jackson": "Out",
     "memphis grizzlies_Karim Lopez": "Out",
@@ -1061,7 +781,7 @@
     "oklahoma city thunder_Jaylin Williams": "Day-To-Day",
     "oklahoma city thunder_Thomas Sorber": "Out",
     "orlando magic_Franz Wagner": "Out",
-    "orlando magic_Goga Bitadze": "Out",
+    "orlando magic_Goga Bitadze": "Day-To-Day",
     "orlando magic_Izaiyah Nelson": "Out",
     "orlando magic_Jonathan Isaac": "Out",
     "orlando magic_Noah Penda": "Out",
@@ -1118,18 +838,18 @@
   },
   "last_briefing_date": "2026-12-20",
   "last_motivation_date": "2026-12-19",
-  "last_odds_scan_ts": "2026-12-20T08:38:55.777428+00:00",
+  "last_odds_scan_ts": "2026-12-20T16:51:13.064031+00:00",
   "last_scanned": {
     "basketball_nba|h2h": "2026-12-20T08:38:48.425448+00:00",
-    "basketball_nba|totals": "2026-12-20T00:42:37.335105+00:00",
+    "basketball_nba|totals": "2026-12-20T16:51:11.159519+00:00",
     "soccer_epl|h2h": "2026-12-20T08:38:55.549277+00:00",
     "soccer_epl|totals": "2026-12-20T08:38:55.777415+00:00",
     "soccer_germany_bundesliga|h2h": "2026-12-20T00:42:37.444483+00:00",
     "soccer_germany_bundesliga|totals": "2026-12-20T00:42:37.582249+00:00",
-    "soccer_italy_serie_a|h2h": "2026-12-19T16:31:15.027393+00:00",
-    "soccer_italy_serie_a|totals": "2026-12-20T00:42:36.970301+00:00",
-    "soccer_netherlands_eredivisie|h2h": "2026-12-19T16:31:12.910420+00:00",
-    "soccer_portugal_primeira_liga|h2h": "2026-12-19T16:30:57.469485+00:00",
+    "soccer_italy_serie_a|h2h": "2026-12-20T16:51:12.941551+00:00",
+    "soccer_italy_serie_a|totals": "2026-12-20T16:51:13.064012+00:00",
+    "soccer_netherlands_eredivisie|h2h": "2026-12-20T16:51:10.946586+00:00",
+    "soccer_portugal_primeira_liga|h2h": "2026-12-20T16:51:10.791664+00:00",
     "soccer_spain_la_liga|h2h": "2026-12-20T08:38:46.401450+00:00",
     "soccer_spain_la_liga|totals": "2026-12-20T08:38:48.296965+00:00",
     "soccer_turkey_super_league|h2h": "2026-12-20T00:42:37.151086+00:00"
@@ -1173,43 +893,43 @@
       "stake_units": 0.25,
       "tournament": "Spanish La Liga"
     },
-    "EV|28bfbdee12aebdbb2d7447d3b355f1ef|h2h": {
+    "EV|2876473402d898662157c4c2fbf7a033|totals@2.0": {
       "alert_type": "VALUE_EV",
-      "away_team": "M\u00e1laga",
-      "closing_fair_odd": 1.536,
-      "home_team": "Rayo Vallecano",
-      "kickoff_iso": "2026-12-20T13:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 13:00 UTC",
-      "logged_at": "2026-12-18T08:46:30.269034+00:00",
-      "market": "h2h",
-      "match": "Rayo Vallecano vs M\u00e1laga",
-      "odd": 1.65,
-      "open_fair_odd": 1.63,
-      "pick_id": "EV|28bfbdee12aebdbb2d7447d3b355f1ef|h2h",
-      "point": null,
-      "selection": "Rayo Vallecano",
-      "sport_key": "soccer_spain_la_liga",
-      "stake_units": 0.27,
-      "tournament": "Spanish La Liga"
+      "away_team": "Udinese",
+      "closing_fair_odd": 1.97,
+      "home_team": "Genoa",
+      "kickoff_iso": "2026-12-20T17:00:00Z",
+      "kickoff_str": "Dec 20, 2026 \u2014 17:00 UTC",
+      "logged_at": "2026-12-20T16:51:14.742638+00:00",
+      "market": "totals",
+      "match": "Genoa vs Udinese",
+      "odd": 2.0,
+      "open_fair_odd": 1.97,
+      "pick_id": "EV|2876473402d898662157c4c2fbf7a033|totals@2.0",
+      "point": 2.0,
+      "selection": "Under",
+      "sport_key": "soccer_italy_serie_a",
+      "stake_units": 0.25,
+      "tournament": "Italian Serie A"
     },
-    "EV|4f187b95a94aa710c1110225c05a7313|h2h": {
+    "EV|4d243c3c96b31d13fc381239e6cec042|totals@233.5": {
       "alert_type": "VALUE_EV",
-      "away_team": "Everton",
-      "closing_fair_odd": 2.408,
-      "home_team": "Nottingham Forest",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-18T16:32:49.093175+00:00",
-      "market": "h2h",
-      "match": "Nottingham Forest vs Everton",
-      "odd": 2.22,
-      "open_fair_odd": 2.17,
-      "pick_id": "EV|4f187b95a94aa710c1110225c05a7313|h2h",
-      "point": null,
-      "selection": "Nottingham Forest",
-      "sport_key": "soccer_epl",
-      "stake_units": 0.26,
-      "tournament": "English Premier League"
+      "away_team": "Sacramento Kings",
+      "closing_fair_odd": 1.92,
+      "home_team": "Miami Heat",
+      "kickoff_iso": "2026-12-20T23:10:00Z",
+      "kickoff_str": "Dec 20, 2026 \u2014 23:10 UTC",
+      "logged_at": "2026-12-20T16:51:12.853455+00:00",
+      "market": "totals",
+      "match": "Miami Heat vs Sacramento Kings",
+      "odd": 1.94,
+      "open_fair_odd": 1.92,
+      "pick_id": "EV|4d243c3c96b31d13fc381239e6cec042|totals@233.5",
+      "point": 233.5,
+      "selection": "Under",
+      "sport_key": "basketball_nba",
+      "stake_units": 0.25,
+      "tournament": "NBA Basketball"
     },
     "EV|62a071dd8ec7c330800083b0cec9f74c|h2h": {
       "alert_type": "VALUE_EV",
@@ -1249,25 +969,6 @@
       "stake_units": 0.51,
       "tournament": "Spanish La Liga"
     },
-    "EV|9900b61fc793825ddc8148f9efeb34ea|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "FC Twente Enschede",
-      "closing_fair_odd": 2.16,
-      "home_team": "Feyenoord",
-      "kickoff_iso": "2026-12-20T13:30:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 13:30 UTC",
-      "logged_at": "2026-12-19T16:31:14.891747+00:00",
-      "market": "h2h",
-      "match": "Feyenoord vs FC Twente Enschede",
-      "odd": 2.18,
-      "open_fair_odd": 2.16,
-      "pick_id": "EV|9900b61fc793825ddc8148f9efeb34ea|h2h",
-      "point": null,
-      "selection": "Feyenoord",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "stake_units": 0.25,
-      "tournament": "Dutch Eredivisie"
-    },
     "EV|b6df888a4e89e3e431437e7d5bc8c56b|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Elche CF",
@@ -1305,101 +1006,6 @@
       "sport_key": "soccer_spain_la_liga",
       "stake_units": 0.25,
       "tournament": "Spanish La Liga"
-    },
-    "EV|cfdbc40962627b9044756e16a0cc7bb0|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Gazi\u015fehir Gaziantep",
-      "closing_fair_odd": 2.062,
-      "home_team": "Samsunspor",
-      "kickoff_iso": "2026-12-20T13:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 13:00 UTC",
-      "logged_at": "2026-12-19T00:48:23.264630+00:00",
-      "market": "h2h",
-      "match": "Samsunspor vs Gazi\u015fehir Gaziantep",
-      "odd": 2.09,
-      "open_fair_odd": 2.08,
-      "pick_id": "EV|cfdbc40962627b9044756e16a0cc7bb0|h2h",
-      "point": null,
-      "selection": "Samsunspor",
-      "sport_key": "soccer_turkey_super_league",
-      "stake_units": 0.25,
-      "tournament": "Turkish S\u00fcper Lig"
-    },
-    "EV|d77966ec6ba0c8de6c15541c939b1485|totals@2.5": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Crystal Palace",
-      "closing_fair_odd": 2.191,
-      "home_team": "Sunderland",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-18T16:32:50.858226+00:00",
-      "market": "totals",
-      "match": "Sunderland vs Crystal Palace",
-      "odd": 2.06,
-      "open_fair_odd": 2.05,
-      "pick_id": "EV|d77966ec6ba0c8de6c15541c939b1485|totals@2.5",
-      "point": 2.5,
-      "selection": "Over",
-      "sport_key": "soccer_epl",
-      "stake_units": 0.25,
-      "tournament": "English Premier League"
-    },
-    "EV|e00b62b544ba4129ded230c9b0070d16|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Cagliari",
-      "closing_fair_odd": 2.054,
-      "home_team": "Torino",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-19T00:48:20.973854+00:00",
-      "market": "h2h",
-      "match": "Torino vs Cagliari",
-      "odd": 2.11,
-      "open_fair_odd": 2.06,
-      "pick_id": "EV|e00b62b544ba4129ded230c9b0070d16|h2h",
-      "point": null,
-      "selection": "Torino",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 0.26,
-      "tournament": "Italian Serie A"
-    },
-    "EV|e659a79df5633ddadf312a6330fbc67b|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Ipswich Town",
-      "closing_fair_odd": 1.315,
-      "home_team": "Brighton and Hove Albion",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-17T16:37:28.620226+00:00",
-      "market": "h2h",
-      "match": "Brighton and Hove Albion vs Ipswich Town",
-      "odd": 1.35,
-      "open_fair_odd": 1.34,
-      "pick_id": "EV|e659a79df5633ddadf312a6330fbc67b|h2h",
-      "point": null,
-      "selection": "Brighton and Hove Albion",
-      "sport_key": "soccer_epl",
-      "stake_units": 0.32,
-      "tournament": "English Premier League"
-    },
-    "EV|ee0009f28c6f14f1b2a19ced97417757|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "VfB Stuttgart",
-      "closing_fair_odd": 2.073,
-      "home_team": "SC Freiburg",
-      "kickoff_iso": "2026-12-20T14:30:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:30 UTC",
-      "logged_at": "2026-12-18T08:46:16.896918+00:00",
-      "market": "h2h",
-      "match": "SC Freiburg vs VfB Stuttgart",
-      "odd": 2.02,
-      "open_fair_odd": 1.98,
-      "pick_id": "EV|ee0009f28c6f14f1b2a19ced97417757|h2h",
-      "point": null,
-      "selection": "SC Freiburg",
-      "sport_key": "soccer_germany_bundesliga",
-      "stake_units": 0.25,
-      "tournament": "German Bundesliga"
     },
     "EV|f39ad3b2d7ee539f8c661ce41b931a29|totals@3.5": {
       "alert_type": "VALUE_EV",
@@ -1461,7 +1067,7 @@
     "MODEL|2876473402d898662157c4c2fbf7a033|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "Udinese",
-      "closing_fair_odd": 2.395,
+      "closing_fair_odd": 2.295,
       "home_team": "Genoa",
       "kickoff_iso": "2026-12-20T17:00:00Z",
       "kickoff_str": "Dec 20, 2026 \u2014 17:00 UTC",
@@ -1518,7 +1124,7 @@
     "MODEL|31348cffd76312794d62f735906f8617|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "FC Porto",
-      "closing_fair_odd": 1.484,
+      "closing_fair_odd": 1.464,
       "home_team": "Famalic\u00e3o",
       "kickoff_iso": "2026-12-21T20:45:00Z",
       "kickoff_str": "Dec 21, 2026 \u2014 20:45 UTC",
@@ -1533,44 +1139,6 @@
       "sport_key": "soccer_portugal_primeira_liga",
       "stake_units": 1.0,
       "tournament": "Portuguese Primeira Liga"
-    },
-    "MODEL|3696f180e157affafd42bcf81e2e1f5f|totals@2.5": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Monza",
-      "closing_fair_odd": 2.0,
-      "home_team": "Venezia",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-18T00:49:16.531842+00:00",
-      "market": "totals",
-      "match": "Venezia vs Monza",
-      "odd": 2.07,
-      "open_fair_odd": 2.1,
-      "pick_id": "MODEL|3696f180e157affafd42bcf81e2e1f5f|totals@2.5",
-      "point": 2.5,
-      "selection": "Under",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 0.63,
-      "tournament": "Italian Serie A"
-    },
-    "MODEL|4f187b95a94aa710c1110225c05a7313|totals@2.5": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Everton",
-      "closing_fair_odd": 1.802,
-      "home_team": "Nottingham Forest",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-17T16:37:41.317146+00:00",
-      "market": "totals",
-      "match": "Nottingham Forest vs Everton",
-      "odd": 1.84,
-      "open_fair_odd": 1.847,
-      "pick_id": "MODEL|4f187b95a94aa710c1110225c05a7313|totals@2.5",
-      "point": 2.5,
-      "selection": "Under",
-      "sport_key": "soccer_epl",
-      "stake_units": 1.0,
-      "tournament": "English Premier League"
     },
     "MODEL|b1721a91fff98ad0e9ea93c9efdff72e|h2h": {
       "alert_type": "STAT_MODEL",
@@ -1610,67 +1178,10 @@
       "stake_units": 0.96,
       "tournament": "Spanish La Liga"
     },
-    "MODEL|cfdbc40962627b9044756e16a0cc7bb0|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Gazi\u015fehir Gaziantep",
-      "closing_fair_odd": 2.062,
-      "home_team": "Samsunspor",
-      "kickoff_iso": "2026-12-20T13:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 13:00 UTC",
-      "logged_at": "2026-12-18T00:49:20.075053+00:00",
-      "market": "h2h",
-      "match": "Samsunspor vs Gazi\u015fehir Gaziantep",
-      "odd": 2.09,
-      "open_fair_odd": 2.098,
-      "pick_id": "MODEL|cfdbc40962627b9044756e16a0cc7bb0|h2h",
-      "point": null,
-      "selection": "Samsunspor",
-      "sport_key": "soccer_turkey_super_league",
-      "stake_units": 0.79,
-      "tournament": "Turkish S\u00fcper Lig"
-    },
-    "MODEL|d77966ec6ba0c8de6c15541c939b1485|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Crystal Palace",
-      "closing_fair_odd": 2.594,
-      "home_team": "Sunderland",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-19T08:36:08.630820+00:00",
-      "market": "h2h",
-      "match": "Sunderland vs Crystal Palace",
-      "odd": 2.42,
-      "open_fair_odd": 2.429,
-      "pick_id": "MODEL|d77966ec6ba0c8de6c15541c939b1485|h2h",
-      "point": null,
-      "selection": "Sunderland",
-      "sport_key": "soccer_epl",
-      "stake_units": 0.25,
-      "tournament": "English Premier League"
-    },
-    "MODEL|d77966ec6ba0c8de6c15541c939b1485|totals@2.5": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Crystal Palace",
-      "closing_fair_odd": 2.191,
-      "home_team": "Sunderland",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-17T16:37:39.467098+00:00",
-      "market": "totals",
-      "match": "Sunderland vs Crystal Palace",
-      "odd": 2.06,
-      "open_fair_odd": 2.096,
-      "pick_id": "MODEL|d77966ec6ba0c8de6c15541c939b1485|totals@2.5",
-      "point": 2.5,
-      "selection": "Over",
-      "sport_key": "soccer_epl",
-      "stake_units": 1.0,
-      "tournament": "English Premier League"
-    },
     "MODEL|dd2aa42799b26ee608f10caf910b2c74|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "Vit\u00f3ria SC",
-      "closing_fair_odd": 2.602,
+      "closing_fair_odd": 2.797,
       "home_team": "Santa Clara",
       "kickoff_iso": "2026-12-20T20:30:00Z",
       "kickoff_str": "Dec 20, 2026 \u2014 20:30 UTC",
@@ -1685,44 +1196,6 @@
       "sport_key": "soccer_portugal_primeira_liga",
       "stake_units": 1.0,
       "tournament": "Portuguese Primeira Liga"
-    },
-    "MODEL|e00b62b544ba4129ded230c9b0070d16|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Cagliari",
-      "closing_fair_odd": 2.054,
-      "home_team": "Torino",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-18T00:49:07.881273+00:00",
-      "market": "h2h",
-      "match": "Torino vs Cagliari",
-      "odd": 2.11,
-      "open_fair_odd": 2.117,
-      "pick_id": "MODEL|e00b62b544ba4129ded230c9b0070d16|h2h",
-      "point": null,
-      "selection": "Torino",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 1.0,
-      "tournament": "Italian Serie A"
-    },
-    "MODEL|e00b62b544ba4129ded230c9b0070d16|totals@2.5": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Cagliari",
-      "closing_fair_odd": 1.817,
-      "home_team": "Torino",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-18T00:49:14.829266+00:00",
-      "market": "totals",
-      "match": "Torino vs Cagliari",
-      "odd": 1.8,
-      "open_fair_odd": 1.817,
-      "pick_id": "MODEL|e00b62b544ba4129ded230c9b0070d16|totals@2.5",
-      "point": 2.5,
-      "selection": "Under",
-      "sport_key": "soccer_italy_serie_a",
-      "stake_units": 1.0,
-      "tournament": "Italian Serie A"
     },
     "MODEL|e37452b3e3fadd50727efd890672c99b|totals@2.5": {
       "alert_type": "STAT_MODEL",
@@ -1743,44 +1216,6 @@
       "stake_units": 1.0,
       "tournament": "Spanish La Liga"
     },
-    "MODEL|e659a79df5633ddadf312a6330fbc67b|totals@3.0": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Ipswich Town",
-      "closing_fair_odd": 1.924,
-      "home_team": "Brighton and Hove Albion",
-      "kickoff_iso": "2026-12-20T14:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:00 UTC",
-      "logged_at": "2026-12-17T16:37:37.768601+00:00",
-      "market": "totals",
-      "match": "Brighton and Hove Albion vs Ipswich Town",
-      "odd": 1.85,
-      "open_fair_odd": 1.903,
-      "pick_id": "MODEL|e659a79df5633ddadf312a6330fbc67b|totals@3.0",
-      "point": 3.0,
-      "selection": "Over",
-      "sport_key": "soccer_epl",
-      "stake_units": 1.0,
-      "tournament": "English Premier League"
-    },
-    "MODEL|ee0009f28c6f14f1b2a19ced97417757|totals@3.0": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "VfB Stuttgart",
-      "closing_fair_odd": 2.049,
-      "home_team": "SC Freiburg",
-      "kickoff_iso": "2026-12-20T14:30:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 14:30 UTC",
-      "logged_at": "2026-12-19T08:35:47.662096+00:00",
-      "market": "totals",
-      "match": "SC Freiburg vs VfB Stuttgart",
-      "odd": 2.0,
-      "open_fair_odd": 2.061,
-      "pick_id": "MODEL|ee0009f28c6f14f1b2a19ced97417757|totals@3.0",
-      "point": 3.0,
-      "selection": "Over",
-      "sport_key": "soccer_germany_bundesliga",
-      "stake_units": 0.96,
-      "tournament": "German Bundesliga"
-    },
     "MODEL|fc1961ecd80ca6764043b43bd20d2888|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "Washington Wizards",
@@ -1799,25 +1234,6 @@
       "sport_key": "basketball_nba",
       "stake_units": 1.0,
       "tournament": "NBA Basketball"
-    },
-    "STEAM|28bfbdee12aebdbb2d7447d3b355f1ef|h2h|Rayo Vallecano": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "M\u00e1laga",
-      "closing_fair_odd": 1.54,
-      "home_team": "Rayo Vallecano",
-      "kickoff_iso": "2026-12-20T13:00:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 13:00 UTC",
-      "logged_at": "2026-12-20T08:38:48.110795+00:00",
-      "market": "h2h",
-      "match": "Rayo Vallecano vs M\u00e1laga",
-      "odd": 1.56,
-      "open_fair_odd": 1.54,
-      "pick_id": "STEAM|28bfbdee12aebdbb2d7447d3b355f1ef|h2h|Rayo Vallecano",
-      "point": null,
-      "selection": "Rayo Vallecano",
-      "sport_key": "soccer_spain_la_liga",
-      "stake_units": 1.0,
-      "tournament": "Spanish La Liga"
     }
   },
   "sent_alerts": {
@@ -1829,6 +1245,7 @@
     "EV|14c4687a6704cdfd2e1fbec6e1830d9d|h2h": "2026-12-19T16:31:17.025017+00:00",
     "EV|22473e82c56f0132a1d7b7f6a17369b2|h2h": "2026-12-16T08:52:27.264106+00:00",
     "EV|26db0f34cd9185b4ee432fa46b96cbcb|h2h": "2026-12-18T08:46:32.048770+00:00",
+    "EV|2876473402d898662157c4c2fbf7a033|totals@2.0": "2026-12-20T16:51:14.742586+00:00",
     "EV|28bfbdee12aebdbb2d7447d3b355f1ef|h2h": "2026-12-18T08:46:30.268999+00:00",
     "EV|2d1953b6e59e78fc4fa48b33501f0ed4|h2h": "2026-12-16T01:04:01.893563+00:00",
     "EV|2d1953b6e59e78fc4fa48b33501f0ed4|totals@3.5": "2026-12-18T00:49:13.128394+00:00",
@@ -1836,6 +1253,7 @@
     "EV|3e1b08cd98612c721defb58a375b1920|totals@2.5": "2026-12-16T16:34:05.262106+00:00",
     "EV|4803af2228ffc2b4511612e2caea5f11|h2h": "2026-12-17T00:51:04.590758+00:00",
     "EV|49b6a52e56428849ae93399bf72cae75|h2h": "2026-12-17T08:47:26.026102+00:00",
+    "EV|4d243c3c96b31d13fc381239e6cec042|totals@233.5": "2026-12-20T16:51:12.853419+00:00",
     "EV|4e063d889e9d5d8bc623315204500961|h2h": "2026-12-19T08:35:51.426203+00:00",
     "EV|4f187b95a94aa710c1110225c05a7313|h2h": "2026-12-18T16:32:49.093147+00:00",
     "EV|609b2e14389497dc5d19d823b8afba64|h2h": "2026-12-17T00:51:08.129782+00:00",
@@ -2112,6 +1530,26 @@
       "open_prob": 0.38541219965822554,
       "ts": "2026-12-20T08:38:53.712125+00:00"
     },
+    "0f149fbe9cee55717a879f879613bbc2|totals@223.5|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:12.854339+00:00"
+    },
+    "0f149fbe9cee55717a879f879613bbc2|totals@223.5|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:12.854341+00:00"
+    },
+    "0f149fbe9cee55717a879f879613bbc2|totals@224.0|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:12.854292+00:00"
+    },
+    "0f149fbe9cee55717a879f879613bbc2|totals@224.0|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:12.854295+00:00"
+    },
     "132facbf6ef2a7f8791d6a0b23353b2e|h2h|Besiktas JK": {
       "last_prob": 0.7181147667844077,
       "open_prob": 0.7083927633421053,
@@ -2166,16 +1604,6 @@
       "last_prob": 0.40298567660885853,
       "open_prob": 0.4405449923527288,
       "ts": "2026-12-19T16:31:13.037661+00:00"
-    },
-    "1dd29cca19d34e7c3ce46c2f17be593f|h2h|Atlanta Hawks": {
-      "last_prob": 0.37819870597238225,
-      "open_prob": 0.37819870597238225,
-      "ts": "2026-12-17T16:37:34.194989+00:00"
-    },
-    "1dd29cca19d34e7c3ce46c2f17be593f|h2h|Denver Nuggets": {
-      "last_prob": 0.6218012940276177,
-      "open_prob": 0.6218012940276177,
-      "ts": "2026-12-17T16:37:34.194992+00:00"
     },
     "1dd29cca19d34e7c3ce46c2f17be593f|totals@234.0|Over": {
       "last_prob": 0.4973041104288842,
@@ -2263,29 +1691,39 @@
       "ts": "2026-12-20T08:38:48.298058+00:00"
     },
     "2876473402d898662157c4c2fbf7a033|h2h|Draw": {
-      "last_prob": 0.3158538619447219,
+      "last_prob": 0.3212625418403176,
       "open_prob": 0.3161417255568839,
-      "ts": "2026-12-19T16:31:17.026607+00:00"
+      "ts": "2026-12-20T16:51:12.941747+00:00"
     },
     "2876473402d898662157c4c2fbf7a033|h2h|Genoa": {
-      "last_prob": 0.41749043133193176,
+      "last_prob": 0.43577342865429886,
       "open_prob": 0.41489070806158596,
-      "ts": "2026-12-19T16:31:17.026603+00:00"
+      "ts": "2026-12-20T16:51:12.941740+00:00"
     },
     "2876473402d898662157c4c2fbf7a033|h2h|Udinese": {
-      "last_prob": 0.2666557067233463,
+      "last_prob": 0.24296402950538362,
       "open_prob": 0.2689675663815302,
-      "ts": "2026-12-19T16:31:17.026605+00:00"
+      "ts": "2026-12-20T16:51:12.941744+00:00"
+    },
+    "2876473402d898662157c4c2fbf7a033|totals@2.0|Over": {
+      "last_prob": 0.49338747720592563,
+      "open_prob": 0.49338747720592563,
+      "ts": "2026-12-20T16:51:13.064180+00:00"
+    },
+    "2876473402d898662157c4c2fbf7a033|totals@2.0|Under": {
+      "last_prob": 0.5066125227940743,
+      "open_prob": 0.5066125227940743,
+      "ts": "2026-12-20T16:51:13.064185+00:00"
     },
     "2876473402d898662157c4c2fbf7a033|totals@2.5|Over": {
-      "last_prob": 0.40129562187570794,
+      "last_prob": 0.35860188149228955,
       "open_prob": 0.4046596400307083,
-      "ts": "2026-12-20T00:42:37.021395+00:00"
+      "ts": "2026-12-20T16:51:14.743536+00:00"
     },
     "2876473402d898662157c4c2fbf7a033|totals@2.5|Under": {
-      "last_prob": 0.598704378124292,
+      "last_prob": 0.6413981185077106,
       "open_prob": 0.5953403599692918,
-      "ts": "2026-12-20T00:42:37.021400+00:00"
+      "ts": "2026-12-20T16:51:14.743543+00:00"
     },
     "289f751f39fdc169b7f561f73c13c116|h2h|Houston Rockets": {
       "last_prob": 0.6628426875313642,
@@ -2438,19 +1876,19 @@
       "ts": "2026-12-20T00:42:37.583113+00:00"
     },
     "31348cffd76312794d62f735906f8617|h2h|Draw": {
-      "last_prob": 0.20070177387852386,
+      "last_prob": 0.19689493183167223,
       "open_prob": 0.20070177387852386,
-      "ts": "2026-12-19T16:30:59.559221+00:00"
+      "ts": "2026-12-20T16:51:10.876625+00:00"
     },
     "31348cffd76312794d62f735906f8617|h2h|FC Porto": {
-      "last_prob": 0.6736926046076012,
+      "last_prob": 0.6828851593034381,
       "open_prob": 0.6736926046076012,
-      "ts": "2026-12-19T16:30:59.559219+00:00"
+      "ts": "2026-12-20T16:51:10.876622+00:00"
     },
     "31348cffd76312794d62f735906f8617|h2h|Famalic\u00e3o": {
-      "last_prob": 0.12560562151387497,
+      "last_prob": 0.12021990886488955,
       "open_prob": 0.12560562151387497,
-      "ts": "2026-12-19T16:30:59.559218+00:00"
+      "ts": "2026-12-20T16:51:10.876619+00:00"
     },
     "337a082604acb078e9485c194fca3c0f|h2h|Los Angeles Clippers": {
       "last_prob": 0.23296780650560384,
@@ -2677,6 +2115,26 @@
       "open_prob": 0.14929673131302537,
       "ts": "2026-12-20T08:38:50.292629+00:00"
     },
+    "4d243c3c96b31d13fc381239e6cec042|totals@232.5|Over": {
+      "last_prob": 0.5221100549556397,
+      "open_prob": 0.5221100549556397,
+      "ts": "2026-12-20T16:51:12.853706+00:00"
+    },
+    "4d243c3c96b31d13fc381239e6cec042|totals@232.5|Under": {
+      "last_prob": 0.4778899450443604,
+      "open_prob": 0.4778899450443604,
+      "ts": "2026-12-20T16:51:12.853710+00:00"
+    },
+    "4d243c3c96b31d13fc381239e6cec042|totals@233.5|Over": {
+      "last_prob": 0.47986651461175195,
+      "open_prob": 0.47986651461175195,
+      "ts": "2026-12-20T16:51:11.160094+00:00"
+    },
+    "4d243c3c96b31d13fc381239e6cec042|totals@233.5|Under": {
+      "last_prob": 0.520133485388248,
+      "open_prob": 0.520133485388248,
+      "ts": "2026-12-20T16:51:11.160097+00:00"
+    },
     "4e063d889e9d5d8bc623315204500961|h2h|Draw": {
       "last_prob": 0.1825242276371541,
       "open_prob": 0.19420004894804205,
@@ -2701,6 +2159,21 @@
       "last_prob": 0.5262992719120055,
       "open_prob": 0.5648017125089458,
       "ts": "2026-12-19T08:35:57.265956+00:00"
+    },
+    "4f1841a9aef77583f8479fb1c91b014b|h2h|Draw": {
+      "last_prob": 0.10326825225244401,
+      "open_prob": 0.10326825225244401,
+      "ts": "2026-12-20T16:51:10.877425+00:00"
+    },
+    "4f1841a9aef77583f8479fb1c91b014b|h2h|Estoril": {
+      "last_prob": 0.062699260117926,
+      "open_prob": 0.062699260117926,
+      "ts": "2026-12-20T16:51:10.877420+00:00"
+    },
+    "4f1841a9aef77583f8479fb1c91b014b|h2h|Sporting Lisbon": {
+      "last_prob": 0.83403248762963,
+      "open_prob": 0.83403248762963,
+      "ts": "2026-12-20T16:51:10.877423+00:00"
     },
     "4f187b95a94aa710c1110225c05a7313|h2h|Draw": {
       "last_prob": 0.2973507125153618,
@@ -2728,19 +2201,29 @@
       "ts": "2026-12-20T08:38:55.779092+00:00"
     },
     "552b63b2a82982737926242c050629ef|h2h|Atalanta BC": {
-      "last_prob": 0.3928941693319018,
+      "last_prob": 0.3916350573395554,
       "open_prob": 0.3770430382350896,
-      "ts": "2026-12-19T16:31:17.027033+00:00"
+      "ts": "2026-12-20T16:51:12.987333+00:00"
     },
     "552b63b2a82982737926242c050629ef|h2h|Draw": {
-      "last_prob": 0.2415312475931325,
+      "last_prob": 0.2517883900524271,
       "open_prob": 0.24134814102820312,
-      "ts": "2026-12-19T16:31:17.027037+00:00"
+      "ts": "2026-12-20T16:51:12.987339+00:00"
     },
     "552b63b2a82982737926242c050629ef|h2h|Napoli": {
-      "last_prob": 0.3655745830749656,
+      "last_prob": 0.35657655260801757,
       "open_prob": 0.38160882073670727,
-      "ts": "2026-12-19T16:31:17.027035+00:00"
+      "ts": "2026-12-20T16:51:12.987337+00:00"
+    },
+    "552b63b2a82982737926242c050629ef|totals@3.5|Over": {
+      "last_prob": 0.4880909376452514,
+      "open_prob": 0.4880909376452514,
+      "ts": "2026-12-20T16:51:14.744247+00:00"
+    },
+    "552b63b2a82982737926242c050629ef|totals@3.5|Under": {
+      "last_prob": 0.5119090623547486,
+      "open_prob": 0.5119090623547486,
+      "ts": "2026-12-20T16:51:14.744252+00:00"
     },
     "592b678b0f51776333175cc4990ca4fd|h2h|1. FC K\u00f6ln": {
       "last_prob": 0.27305818569722773,
@@ -2827,6 +2310,16 @@
       "open_prob": 0.2789962926525579,
       "ts": "2026-12-20T08:38:50.291980+00:00"
     },
+    "63710a92da97008a76f8505525594146|totals@237.5|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:11.160020+00:00"
+    },
+    "63710a92da97008a76f8505525594146|totals@237.5|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:11.160023+00:00"
+    },
     "63ec986b44f57f7b3ac8236fcb1f5436|h2h|AC Milan": {
       "last_prob": 0.36325912882998646,
       "open_prob": 0.37140842186877165,
@@ -2853,19 +2346,19 @@
       "ts": "2026-12-19T00:48:21.121279+00:00"
     },
     "64ebd69afb820c20cacf734c23e4325e|h2h|Draw": {
-      "last_prob": 0.07269357875726482,
+      "last_prob": 0.05843895160296224,
       "open_prob": 0.07280365667277498,
-      "ts": "2026-12-19T16:31:14.893264+00:00"
+      "ts": "2026-12-20T16:51:10.946788+00:00"
     },
     "64ebd69afb820c20cacf734c23e4325e|h2h|FC Zwolle": {
-      "last_prob": 0.04572903924488718,
+      "last_prob": 0.032850267512305326,
       "open_prob": 0.046050270084225596,
-      "ts": "2026-12-19T16:31:14.893260+00:00"
+      "ts": "2026-12-20T16:51:10.946760+00:00"
     },
     "64ebd69afb820c20cacf734c23e4325e|h2h|PSV Eindhoven": {
-      "last_prob": 0.881577381997848,
+      "last_prob": 0.9087107808847323,
       "open_prob": 0.8811460732429994,
-      "ts": "2026-12-19T16:31:14.893262+00:00"
+      "ts": "2026-12-20T16:51:10.946765+00:00"
     },
     "66284619d2539becc21eabc92bcfdc67|h2h|Draw": {
       "last_prob": 0.27200764091381097,
@@ -2963,19 +2456,19 @@
       "ts": "2026-12-20T00:42:37.151347+00:00"
     },
     "70331a1e2004af674f62c3517c3839c5|h2h|Benfica": {
-      "last_prob": 0.8813202615354367,
+      "last_prob": 0.8812775123154806,
       "open_prob": 0.8813202615354367,
-      "ts": "2026-12-19T16:30:59.558868+00:00"
+      "ts": "2026-12-20T16:51:10.876153+00:00"
     },
     "70331a1e2004af674f62c3517c3839c5|h2h|Draw": {
-      "last_prob": 0.07593176112629862,
+      "last_prob": 0.07585664000329967,
       "open_prob": 0.07593176112629862,
-      "ts": "2026-12-19T16:30:59.558872+00:00"
+      "ts": "2026-12-20T16:51:10.876160+00:00"
     },
     "70331a1e2004af674f62c3517c3839c5|h2h|Rio Ave FC": {
-      "last_prob": 0.04274797733826449,
+      "last_prob": 0.042865847681219656,
       "open_prob": 0.04274797733826449,
-      "ts": "2026-12-19T16:30:59.558870+00:00"
+      "ts": "2026-12-20T16:51:10.876157+00:00"
     },
     "7368856be3f6d4491e4926d982f05ff8|h2h|New Orleans Pelicans": {
       "last_prob": 0.20661776721699526,
@@ -2986,6 +2479,16 @@
       "last_prob": 0.7933822327830048,
       "open_prob": 0.7933822327830048,
       "ts": "2026-12-20T08:38:52.010582+00:00"
+    },
+    "7368856be3f6d4491e4926d982f05ff8|totals@225.5|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:12.853996+00:00"
+    },
+    "7368856be3f6d4491e4926d982f05ff8|totals@225.5|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:12.853998+00:00"
     },
     "757d17128db67ba3b3eb351149229ff8|h2h|Athletic Bilbao": {
       "last_prob": 0.510351202047195,
@@ -3277,6 +2780,21 @@
       "open_prob": 0.5,
       "ts": "2026-12-18T16:32:50.935053+00:00"
     },
+    "a93e4f2c350026246c0a25c01fc0ee76|h2h|Acad\u00e9mico de Viseu": {
+      "last_prob": 0.11222819264659588,
+      "open_prob": 0.11222819264659588,
+      "ts": "2026-12-20T16:51:10.877009+00:00"
+    },
+    "a93e4f2c350026246c0a25c01fc0ee76|h2h|Braga": {
+      "last_prob": 0.6973005092532866,
+      "open_prob": 0.6973005092532866,
+      "ts": "2026-12-20T16:51:10.877013+00:00"
+    },
+    "a93e4f2c350026246c0a25c01fc0ee76|h2h|Draw": {
+      "last_prob": 0.1904712981001176,
+      "open_prob": 0.1904712981001176,
+      "ts": "2026-12-20T16:51:10.877015+00:00"
+    },
     "b1721a91fff98ad0e9ea93c9efdff72e|h2h|Golden State Warriors": {
       "last_prob": 0.6488292847866596,
       "open_prob": 0.6488292847866596,
@@ -3287,6 +2805,16 @@
       "open_prob": 0.3511707152133405,
       "ts": "2026-12-20T08:38:52.013014+00:00"
     },
+    "b1721a91fff98ad0e9ea93c9efdff72e|totals@232.5|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:12.854213+00:00"
+    },
+    "b1721a91fff98ad0e9ea93c9efdff72e|totals@232.5|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-20T16:51:12.854215+00:00"
+    },
     "b6dbc24afd9de9febdc6ca54794f18b1|h2h|Houston Rockets": {
       "last_prob": 0.7161991344525939,
       "open_prob": 0.7161991344525939,
@@ -3296,6 +2824,16 @@
       "last_prob": 0.2838008655474062,
       "open_prob": 0.2838008655474062,
       "ts": "2026-12-20T08:38:50.289489+00:00"
+    },
+    "b6dbc24afd9de9febdc6ca54794f18b1|totals@223.5|Over": {
+      "last_prob": 0.4825607364992273,
+      "open_prob": 0.4825607364992273,
+      "ts": "2026-12-20T16:51:11.159812+00:00"
+    },
+    "b6dbc24afd9de9febdc6ca54794f18b1|totals@223.5|Under": {
+      "last_prob": 0.5174392635007726,
+      "open_prob": 0.5174392635007726,
+      "ts": "2026-12-20T16:51:11.159815+00:00"
     },
     "b6df888a4e89e3e431437e7d5bc8c56b|h2h|Alav\u00e9s": {
       "last_prob": 0.5354397964350153,
@@ -3347,16 +2885,6 @@
       "open_prob": 0.47720164501327744,
       "ts": "2026-12-19T00:48:21.120824+00:00"
     },
-    "bbac99a30df5c40cf51a325fe9bc2847|h2h|Dallas Mavericks": {
-      "last_prob": 0.25582342447031914,
-      "open_prob": 0.25582342447031914,
-      "ts": "2026-12-17T16:37:30.473132+00:00"
-    },
-    "bbac99a30df5c40cf51a325fe9bc2847|h2h|Philadelphia 76ers": {
-      "last_prob": 0.7441765755296809,
-      "open_prob": 0.7441765755296809,
-      "ts": "2026-12-17T16:37:30.473136+00:00"
-    },
     "bfcd460f28a448ec83a6fc205ec7164d|h2h|Ajax": {
       "last_prob": 0.5863460876688257,
       "open_prob": 0.6046316800034824,
@@ -3398,19 +2926,19 @@
       "ts": "2026-12-19T08:36:00.900843+00:00"
     },
     "c19707b1c9aa31f54b1c19e3f646a8fe|h2h|CF Estrela": {
-      "last_prob": 0.48174244484917805,
+      "last_prob": 0.430229846116305,
       "open_prob": 0.4670338496173357,
-      "ts": "2026-12-19T16:30:59.557908+00:00"
+      "ts": "2026-12-20T16:51:10.791894+00:00"
     },
     "c19707b1c9aa31f54b1c19e3f646a8fe|h2h|CS Maritimo": {
-      "last_prob": 0.25019222810671254,
+      "last_prob": 0.27236701195180785,
       "open_prob": 0.2609688641336044,
-      "ts": "2026-12-19T16:30:59.557910+00:00"
+      "ts": "2026-12-20T16:51:10.791899+00:00"
     },
     "c19707b1c9aa31f54b1c19e3f646a8fe|h2h|Draw": {
-      "last_prob": 0.2680653270441094,
+      "last_prob": 0.29740314193188716,
       "open_prob": 0.27199728624906,
-      "ts": "2026-12-19T16:30:59.557912+00:00"
+      "ts": "2026-12-20T16:51:10.791902+00:00"
     },
     "ce2e98943ea5c6540da03670737b9fd1|h2h|New York Knicks": {
       "last_prob": 0.6959032407119948,
@@ -3558,19 +3086,19 @@
       "ts": "2026-12-20T08:38:55.778167+00:00"
     },
     "dd2aa42799b26ee608f10caf910b2c74|h2h|Draw": {
-      "last_prob": 0.29798698475385305,
+      "last_prob": 0.3064884737051824,
       "open_prob": 0.29247102948638803,
-      "ts": "2026-12-19T16:30:59.558524+00:00"
+      "ts": "2026-12-20T16:51:10.875628+00:00"
     },
     "dd2aa42799b26ee608f10caf910b2c74|h2h|Santa Clara": {
-      "last_prob": 0.38430220962086786,
+      "last_prob": 0.3575555996041116,
       "open_prob": 0.3960914616918802,
-      "ts": "2026-12-19T16:30:59.558519+00:00"
+      "ts": "2026-12-20T16:51:10.875621+00:00"
     },
     "dd2aa42799b26ee608f10caf910b2c74|h2h|Vit\u00f3ria SC": {
-      "last_prob": 0.3177108056252791,
+      "last_prob": 0.335955926690706,
       "open_prob": 0.3114375088217319,
-      "ts": "2026-12-19T16:30:59.558522+00:00"
+      "ts": "2026-12-20T16:51:10.875625+00:00"
     },
     "e00b62b544ba4129ded230c9b0070d16|h2h|Cagliari": {
       "last_prob": 0.21852715631224068,
@@ -3632,6 +3160,26 @@
       "open_prob": 0.2779377274332563,
       "ts": "2026-12-20T08:38:52.012262+00:00"
     },
+    "e58faf763286daa4529f08c169a0f70a|totals@213.5|Over": {
+      "last_prob": 0.5136692314299908,
+      "open_prob": 0.5136692314299908,
+      "ts": "2026-12-20T16:51:12.854129+00:00"
+    },
+    "e58faf763286daa4529f08c169a0f70a|totals@213.5|Under": {
+      "last_prob": 0.4863307685700092,
+      "open_prob": 0.4863307685700092,
+      "ts": "2026-12-20T16:51:12.854132+00:00"
+    },
+    "e58faf763286daa4529f08c169a0f70a|totals@214.5|Over": {
+      "last_prob": 0.4853822288712376,
+      "open_prob": 0.4853822288712376,
+      "ts": "2026-12-20T16:51:12.854080+00:00"
+    },
+    "e58faf763286daa4529f08c169a0f70a|totals@214.5|Under": {
+      "last_prob": 0.5146177711287624,
+      "open_prob": 0.5146177711287624,
+      "ts": "2026-12-20T16:51:12.854083+00:00"
+    },
     "e659a79df5633ddadf312a6330fbc67b|h2h|Brighton and Hove Albion": {
       "last_prob": 0.7603175744188597,
       "open_prob": 0.7473701188817855,
@@ -3656,16 +3204,6 @@
       "last_prob": 0.480123538031955,
       "open_prob": 0.4744628599434417,
       "ts": "2026-12-20T08:38:55.777571+00:00"
-    },
-    "e70266663a38061d0040939fdb73dfbf|h2h|Indiana Pacers": {
-      "last_prob": 0.4564610839063216,
-      "open_prob": 0.4564610839063216,
-      "ts": "2026-12-17T16:37:32.473280+00:00"
-    },
-    "e70266663a38061d0040939fdb73dfbf|h2h|Portland Trail Blazers": {
-      "last_prob": 0.5435389160936784,
-      "open_prob": 0.5435389160936784,
-      "ts": "2026-12-17T16:37:32.473283+00:00"
     },
     "e94f5c71026ade0f402b327edd012325|h2h|Alanyaspor": {
       "last_prob": 0.06074994028360551,
@@ -3877,6 +3415,26 @@
       "open_prob": 0.4973041104288842,
       "ts": "2026-12-20T08:38:50.293490+00:00"
     },
+    "f619028bc3348673fa24593a827e1b4f|totals@225.5|Over": {
+      "last_prob": 0.5221100549556397,
+      "open_prob": 0.5221100549556397,
+      "ts": "2026-12-20T16:51:12.853848+00:00"
+    },
+    "f619028bc3348673fa24593a827e1b4f|totals@225.5|Under": {
+      "last_prob": 0.4778899450443604,
+      "open_prob": 0.4778899450443604,
+      "ts": "2026-12-20T16:51:12.853852+00:00"
+    },
+    "f619028bc3348673fa24593a827e1b4f|totals@226.5|Over": {
+      "last_prob": 0.5007128702556444,
+      "open_prob": 0.5007128702556444,
+      "ts": "2026-12-20T16:51:12.853903+00:00"
+    },
+    "f619028bc3348673fa24593a827e1b4f|totals@226.5|Under": {
+      "last_prob": 0.4992871297443555,
+      "open_prob": 0.4992871297443555,
+      "ts": "2026-12-20T16:51:12.853906+00:00"
+    },
     "f899fb2ee707e3a74b06585d50c49aab|h2h|Draw": {
       "last_prob": 0.24736595617655455,
       "open_prob": 0.2482117130523427,
@@ -3901,6 +3459,26 @@
       "last_prob": 0.3802850862075511,
       "open_prob": 0.3802850862075511,
       "ts": "2026-12-20T08:38:50.290629+00:00"
+    },
+    "f8ac339a665eda5683d45e0493363148|totals@220.5|Over": {
+      "last_prob": 0.5041786351974206,
+      "open_prob": 0.5041786351974206,
+      "ts": "2026-12-20T16:51:11.159944+00:00"
+    },
+    "f8ac339a665eda5683d45e0493363148|totals@220.5|Under": {
+      "last_prob": 0.4958213648025794,
+      "open_prob": 0.4958213648025794,
+      "ts": "2026-12-20T16:51:11.159947+00:00"
+    },
+    "f8ac339a665eda5683d45e0493363148|totals@221.5|Over": {
+      "last_prob": 0.4778899450443604,
+      "open_prob": 0.4778899450443604,
+      "ts": "2026-12-20T16:51:11.159894+00:00"
+    },
+    "f8ac339a665eda5683d45e0493363148|totals@221.5|Under": {
+      "last_prob": 0.5221100549556397,
+      "open_prob": 0.5221100549556397,
+      "ts": "2026-12-20T16:51:11.159897+00:00"
     },
     "f8d1f260b9ff6b176b16106428da0105|h2h|Boston Celtics": {
       "last_prob": 0.843048450148472,
@@ -3941,6 +3519,16 @@
       "last_prob": 0.41493110075865275,
       "open_prob": 0.41493110075865275,
       "ts": "2026-12-20T08:38:48.425653+00:00"
+    },
+    "fc1961ecd80ca6764043b43bd20d2888|totals@223.5|Over": {
+      "last_prob": 0.514941563825777,
+      "open_prob": 0.514941563825777,
+      "ts": "2026-12-20T16:51:11.159695+00:00"
+    },
+    "fc1961ecd80ca6764043b43bd20d2888|totals@223.5|Under": {
+      "last_prob": 0.485058436174223,
+      "open_prob": 0.485058436174223,
+      "ts": "2026-12-20T16:51:11.159700+00:00"
     },
     "fc73f0c76cc7c7d2a4c371486578dddd|h2h|Brentford": {
       "last_prob": 0.4790365138213396,
@@ -3984,11 +3572,11 @@
     }
   },
   "stats": {
-    "clv_count": 58,
-    "clv_sum": 0.49859017776070924,
-    "losses": 22,
-    "pushes": 0,
-    "units": 5.86,
-    "wins": 36
+    "clv_count": 76,
+    "clv_sum": 0.39741510174300465,
+    "losses": 28,
+    "pushes": 1,
+    "units": 8.5,
+    "wins": 47
   }
 }
