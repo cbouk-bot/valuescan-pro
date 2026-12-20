@@ -60,12 +60,12 @@ EV|28bfbdee12aebdbb2d7447d3b355f1ef|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Lig
 EV|26db0f34cd9185b4ee432fa46b96cbcb|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Celta Vigo vs Atlético Madrid,"Dec 20, 2026 — 15:15 UTC",Match Winner,Atlético Madrid@1.98,1.98,1.64,0.25,-6.95,WIN,0.24
 MODEL|b6df888a4e89e3e431437e7d5bc8c56b|h2h,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Match Winner,Alavés@1.84,1.84,8.61,0.96,-1.5,WIN,0.81
 MODEL|e37452b3e3fadd50727efd890672c99b|totals@2.5,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Getafe vs Levante,"Dec 20, 2026 — 17:30 UTC",Over/Under,Under@1.73,1.73,16.9,1.0,-5.21,WIN,0.73
-EV|f39ad3b2d7ee539f8c661ce41b931a29|totals@3.5,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Deportivo La Coruña vs Real Madrid,"Dec 20, 2026 — 20:00 UTC",Over/Under,Over@1.97,1.97,1.69,0.25,,PENDING,0.0
+EV|f39ad3b2d7ee539f8c661ce41b931a29|totals@3.5,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Deportivo La Coruña vs Real Madrid,"Dec 20, 2026 — 20:00 UTC",Over/Under,Over@1.97,1.97,1.69,0.25,2.23,LOSS,-0.25
 EV|f5e520d67f4c776f3b24ba967e835d4c|h2h,2026-12-18 16:32,VALUE_EV,English Premier League,Bournemouth vs Coventry City,"Dec 19, 2026 — 15:00 UTC",Match Winner,Bournemouth@1.43,1.43,0.53,0.25,-1.17,LOSS,-0.25
 EV|66284619d2539becc21eabc92bcfdc67|h2h,2026-12-18 16:32,VALUE_EV,English Premier League,Leeds United vs Fulham,"Dec 19, 2026 — 15:00 UTC",Match Winner,Leeds United@1.87,1.87,0.7,0.25,-3.71,WIN,0.22
 EV|4f187b95a94aa710c1110225c05a7313|h2h,2026-12-18 16:32,VALUE_EV,English Premier League,Nottingham Forest vs Everton,"Dec 20, 2026 — 14:00 UTC",Match Winner,Nottingham Forest@2.22,2.22,2.5,0.26,-7.81,WIN,0.32
 EV|d77966ec6ba0c8de6c15541c939b1485|totals@2.5,2026-12-18 16:32,VALUE_EV,English Premier League,Sunderland vs Crystal Palace,"Dec 20, 2026 — 14:00 UTC",Over/Under,Over@2.06,2.06,0.52,0.25,-5.98,WIN,0.27
-MODEL|dd2aa42799b26ee608f10caf910b2c74|h2h,2026-12-18 16:32,STAT_MODEL,Portuguese Primeira Liga,Santa Clara vs Vitória SC,"Dec 20, 2026 — 20:30 UTC",Match Winner,Santa Clara@2.45,2.45,24.28,1.0,,PENDING,0.0
+MODEL|dd2aa42799b26ee608f10caf910b2c74|h2h,2026-12-18 16:32,STAT_MODEL,Portuguese Primeira Liga,Santa Clara vs Vitória SC,"Dec 20, 2026 — 20:30 UTC",Match Winner,Santa Clara@2.45,2.45,24.28,1.0,-12.41,LOSS,-1.0
 EV|b857ec611e5bcede079ed808e01ddc22|h2h,2026-12-19 00:48,VALUE_EV,Italian Serie A,Sassuolo vs Parma,"Dec 19, 2026 — 14:00 UTC",Match Winner,Sassuolo@1.92,1.92,1.11,0.25,1.05,WIN,0.23
 EV|e00b62b544ba4129ded230c9b0070d16|h2h,2026-12-19 00:48,VALUE_EV,Italian Serie A,Torino vs Cagliari,"Dec 20, 2026 — 14:00 UTC",Match Winner,Torino@2.11,2.11,2.33,0.26,2.73,WIN,0.29
 EV|cfdbc40962627b9044756e16a0cc7bb0|h2h,2026-12-19 00:48,VALUE_EV,Turkish Süper Lig,Samsunspor vs Gazişehir Gaziantep,"Dec 20, 2026 — 13:00 UTC",Match Winner,Samsunspor@2.09,2.09,0.62,0.25,1.36,LOSS,-0.25
@@ -89,7 +89,7 @@ MODEL|eda6e3b9d9b1bbf5672382761b9196bf|h2h,2026-12-19 16:31,STAT_MODEL,NBA Baske
 EV|9900b61fc793825ddc8148f9efeb34ea|h2h,2026-12-19 16:31,VALUE_EV,Dutch Eredivisie,Feyenoord vs FC Twente Enschede,"Dec 20, 2026 — 13:30 UTC",Match Winner,Feyenoord@2.18,2.18,1.04,0.25,0.93,LOSS,-0.25
 EV|14c4687a6704cdfd2e1fbec6e1830d9d|h2h,2026-12-19 16:31,VALUE_EV,Italian Serie A,Fiorentina vs Bologna,"Dec 20, 2026 — 11:30 UTC",Match Winner,Fiorentina@2.32,2.32,4.08,0.39,4.04,LOSS,-0.39
 STEAM|28bfbdee12aebdbb2d7447d3b355f1ef|h2h|Rayo Vallecano,2026-12-20 08:38,SHARP_STEAM,Spanish La Liga,Rayo Vallecano vs Málaga,"Dec 20, 2026 — 13:00 UTC",Match Winner,Rayo Vallecano@1.56,1.56,1.58,1.0,1.3,WIN,0.56
-MODEL|fc1961ecd80ca6764043b43bd20d2888|h2h,2026-12-20 08:38,STAT_MODEL,NBA Basketball,Brooklyn Nets vs Washington Wizards,"Dec 20, 2026 — 20:10 UTC",Match Winner,Brooklyn Nets@1.68,1.68,8.43,1.0,,PENDING,0.0
+MODEL|fc1961ecd80ca6764043b43bd20d2888|h2h,2026-12-20 08:38,STAT_MODEL,NBA Basketball,Brooklyn Nets vs Washington Wizards,"Dec 20, 2026 — 20:10 UTC",Match Winner,Brooklyn Nets@1.68,1.68,8.43,1.0,-1.7,WIN,0.68
 EV|f619028bc3348673fa24593a827e1b4f|h2h,2026-12-20 08:38,VALUE_EV,NBA Basketball,Atlanta Hawks vs Oklahoma City Thunder,"Dec 21, 2026 — 00:10 UTC",Match Winner,Atlanta Hawks@2.05,2.05,3.05,0.36,,PENDING,0.0
 MODEL|b1721a91fff98ad0e9ea93c9efdff72e|h2h,2026-12-20 08:38,STAT_MODEL,NBA Basketball,Milwaukee Bucks vs Golden State Warriors,"Dec 21, 2026 — 01:10 UTC",Match Winner,Golden State Warriors@1.51,1.51,13.19,1.0,,PENDING,0.0
 EV|0f149fbe9cee55717a879f879613bbc2|h2h,2026-12-20 08:38,VALUE_EV,NBA Basketball,Los Angeles Clippers vs Indiana Pacers,"Dec 21, 2026 — 03:10 UTC",Match Winner,Indiana Pacers@1.65,1.65,1.41,0.27,,PENDING,0.0
