@@ -30,9 +30,9 @@ MODEL|89ba6600a4435ce9f3105249d817181f|totals@3.5,2026-12-17 08:47,STAT_MODEL,Ge
 MODEL|93366399c3dcfe51628430ae56bb543d|totals@4.0,2026-12-17 08:47,STAT_MODEL,German Bundesliga,Bayer Leverkusen vs Eintracht Frankfurt,"Dec 19, 2026 — 14:30 UTC",Over/Under,Over@1.96,1.96,4.21,0.41,0.87,WIN,0.39
 EV|031ed5df797e224f00ff459e454c7013|h2h,2026-12-17 08:47,VALUE_EV,Spanish La Liga,CA Osasuna vs Villarreal,"Dec 19, 2026 — 17:30 UTC",Match Winner,Villarreal@2.37,2.37,0.97,0.25,5.71,WIN,0.34
 MODEL|031ed5df797e224f00ff459e454c7013|totals@2.5,2026-12-17 16:37,STAT_MODEL,Spanish La Liga,CA Osasuna vs Villarreal,"Dec 19, 2026 — 17:30 UTC",Over/Under,Under@2.19,2.19,10.74,0.85,-7.12,LOSS,-0.85
-MODEL|26db0f34cd9185b4ee432fa46b96cbcb|totals@2.5,2026-12-17 16:37,STAT_MODEL,Spanish La Liga,Celta Vigo vs Atlético Madrid,"Dec 20, 2026 — 15:15 UTC",Over/Under,Under@1.93,1.93,12.35,1.0,,PENDING,0.0
+MODEL|26db0f34cd9185b4ee432fa46b96cbcb|totals@2.5,2026-12-17 16:37,STAT_MODEL,Spanish La Liga,Celta Vigo vs Atlético Madrid,"Dec 20, 2026 — 15:15 UTC",Over/Under,Under@1.93,1.93,12.35,1.0,9.29,WIN,0.93
 EV|e659a79df5633ddadf312a6330fbc67b|h2h,2026-12-17 16:37,VALUE_EV,English Premier League,Brighton and Hove Albion vs Ipswich Town,"Dec 20, 2026 — 14:00 UTC",Match Winner,Brighton and Hove Albion@1.35,1.35,0.89,0.32,2.66,WIN,0.11
-EV|62a071dd8ec7c330800083b0cec9f74c|h2h,2026-12-17 16:37,VALUE_EV,English Premier League,Arsenal vs Manchester United,"Dec 20, 2026 — 16:30 UTC",Match Winner,Arsenal@1.41,1.41,0.73,0.25,,PENDING,0.0
+EV|62a071dd8ec7c330800083b0cec9f74c|h2h,2026-12-17 16:37,VALUE_EV,English Premier League,Arsenal vs Manchester United,"Dec 20, 2026 — 16:30 UTC",Match Winner,Arsenal@1.41,1.41,0.73,0.25,0.07,WIN,0.1
 EV|bbac99a30df5c40cf51a325fe9bc2847|h2h,2026-12-17 16:37,VALUE_EV,NBA Basketball,Philadelphia 76ers vs Dallas Mavericks,"Dec 18, 2026 — 00:10 UTC",Match Winner,Philadelphia 76ers@1.35,1.35,0.46,0.25,0.75,WIN,0.09
 MODEL|e70266663a38061d0040939fdb73dfbf|h2h,2026-12-17 16:37,STAT_MODEL,NBA Basketball,Indiana Pacers vs Portland Trail Blazers,"Dec 18, 2026 — 00:10 UTC",Match Winner,Indiana Pacers@2.16,2.16,8.26,0.67,-1.41,LOSS,-0.67
 EV|66284619d2539becc21eabc92bcfdc67|totals@2.5,2026-12-17 16:37,VALUE_EV,English Premier League,Leeds United vs Fulham,"Dec 19, 2026 — 15:00 UTC",Over/Under,Under@1.91,1.91,0.6,0.25,0.58,LOSS,-0.25
@@ -50,14 +50,14 @@ MODEL|3696f180e157affafd42bcf81e2e1f5f|totals@2.5,2026-12-18 00:49,STAT_MODEL,It
 EV|8ac5b003b54f97671b2b630b57721a36|h2h,2026-12-18 00:49,VALUE_EV,Turkish Süper Lig,Basaksehir vs Erzurum BB,"Dec 19, 2026 — 13:00 UTC",Match Winner,Basaksehir@1.62,1.62,2.51,0.51,3.12,LOSS,-0.51
 MODEL|cfdbc40962627b9044756e16a0cc7bb0|h2h,2026-12-18 00:49,STAT_MODEL,Turkish Süper Lig,Samsunspor vs Gazişehir Gaziantep,"Dec 20, 2026 — 13:00 UTC",Match Winner,Samsunspor@2.09,2.09,9.16,0.79,1.36,LOSS,-0.79
 EV|ee0009f28c6f14f1b2a19ced97417757|h2h,2026-12-18 08:46,VALUE_EV,German Bundesliga,SC Freiburg vs VfB Stuttgart,"Dec 20, 2026 — 14:30 UTC",Match Winner,SC Freiburg@2.02,2.02,2.01,0.25,-2.56,WIN,0.26
-MODEL|2e239394231e332cde58e71075761dab|h2h,2026-12-18 08:46,STAT_MODEL,German Bundesliga,Union Berlin vs TSG Hoffenheim,"Dec 20, 2026 — 16:30 UTC",Match Winner,TSG Hoffenheim@1.84,1.84,9.42,1.0,,PENDING,0.0
+MODEL|2e239394231e332cde58e71075761dab|h2h,2026-12-18 08:46,STAT_MODEL,German Bundesliga,Union Berlin vs TSG Hoffenheim,"Dec 20, 2026 — 16:30 UTC",Match Winner,TSG Hoffenheim@1.84,1.84,9.42,1.0,-0.92,WIN,0.84
 EV|89ba6600a4435ce9f3105249d817181f|totals@3.5,2026-12-18 08:46,VALUE_EV,German Bundesliga,Augsburg vs SC Paderborn,"Dec 19, 2026 — 14:30 UTC",Over/Under,Under@1.95,1.95,0.9,0.25,-4.32,LOSS,-0.25
 EV|97932228df42d4a81f22f3863058756c|totals@3.5,2026-12-18 08:46,VALUE_EV,German Bundesliga,RB Leipzig vs Borussia Dortmund,"Dec 19, 2026 — 17:30 UTC",Over/Under,Over@1.91,1.91,2.15,0.3,2.14,LOSS,-0.3
-MODEL|2e239394231e332cde58e71075761dab|totals@3.5,2026-12-18 08:46,STAT_MODEL,German Bundesliga,Union Berlin vs TSG Hoffenheim,"Dec 20, 2026 — 16:30 UTC",Over/Under,Under@1.77,1.77,16.53,1.0,,PENDING,0.0
+MODEL|2e239394231e332cde58e71075761dab|totals@3.5,2026-12-18 08:46,STAT_MODEL,German Bundesliga,Union Berlin vs TSG Hoffenheim,"Dec 20, 2026 — 16:30 UTC",Over/Under,Under@1.77,1.77,16.53,1.0,-1.28,LOSS,-1.0
 MODEL|a62f407f6e1208dcff81d624346911e9|h2h,2026-12-18 08:46,STAT_MODEL,NBA Basketball,Charlotte Hornets vs Oklahoma City Thunder,"Dec 19, 2026 — 00:10 UTC",Match Winner,Oklahoma City Thunder@1.61,1.61,13.21,1.0,-1.04,LOSS,-1.0
 MODEL|d635602acc416b9ef25bd0c0fa032440|h2h,2026-12-18 08:46,STAT_MODEL,NBA Basketball,Milwaukee Bucks vs Phoenix Suns,"Dec 19, 2026 — 01:10 UTC",Match Winner,Phoenix Suns@1.45,1.45,5.31,1.0,2.62,WIN,0.45
 EV|28bfbdee12aebdbb2d7447d3b355f1ef|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Rayo Vallecano vs Málaga,"Dec 20, 2026 — 13:00 UTC",Match Winner,Rayo Vallecano@1.65,1.65,1.43,0.27,7.42,WIN,0.18
-EV|26db0f34cd9185b4ee432fa46b96cbcb|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Celta Vigo vs Atlético Madrid,"Dec 20, 2026 — 15:15 UTC",Match Winner,Atlético Madrid@1.98,1.98,1.64,0.25,,PENDING,0.0
+EV|26db0f34cd9185b4ee432fa46b96cbcb|h2h,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Celta Vigo vs Atlético Madrid,"Dec 20, 2026 — 15:15 UTC",Match Winner,Atlético Madrid@1.98,1.98,1.64,0.25,-6.95,WIN,0.24
 MODEL|b6df888a4e89e3e431437e7d5bc8c56b|h2h,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Match Winner,Alavés@1.84,1.84,8.61,0.96,,PENDING,0.0
 MODEL|e37452b3e3fadd50727efd890672c99b|totals@2.5,2026-12-18 08:46,STAT_MODEL,Spanish La Liga,Getafe vs Levante,"Dec 20, 2026 — 17:30 UTC",Over/Under,Under@1.73,1.73,16.9,1.0,,PENDING,0.0
 EV|f39ad3b2d7ee539f8c661ce41b931a29|totals@3.5,2026-12-18 08:46,VALUE_EV,Spanish La Liga,Deportivo La Coruña vs Real Madrid,"Dec 20, 2026 — 20:00 UTC",Over/Under,Over@1.97,1.97,1.69,0.25,,PENDING,0.0
