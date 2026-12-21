@@ -32,24 +32,6 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "2876473402d898662157c4c2fbf7a033": {
-      "away_team": "Udinese",
-      "cached_at": "2026-12-20T16:51:12.941729+00:00",
-      "commence_time": "2026-12-20T17:00:00Z",
-      "h2h_best_odds": {
-        "Draw": 3.03,
-        "Genoa": 2.3,
-        "Udinese": 3.98
-      },
-      "h2h_true_probs": {
-        "Draw": 0.3212625418403176,
-        "Genoa": 0.43577342865429886,
-        "Udinese": 0.24296402950538362
-      },
-      "home_team": "Genoa",
-      "sport_key": "soccer_italy_serie_a",
-      "tournament": "Italian Serie A"
-    },
     "31348cffd76312794d62f735906f8617": {
       "away_team": "FC Porto",
       "cached_at": "2026-12-21T16:43:07.788436+00:00",
@@ -102,24 +84,6 @@
       "sport_key": "soccer_portugal_primeira_liga",
       "tournament": "Portuguese Primeira Liga"
     },
-    "552b63b2a82982737926242c050629ef": {
-      "away_team": "Napoli",
-      "cached_at": "2026-12-20T16:51:12.987317+00:00",
-      "commence_time": "2026-12-20T19:45:00Z",
-      "h2h_best_odds": {
-        "Atalanta BC": 2.52,
-        "Draw": 4.01,
-        "Napoli": 2.74
-      },
-      "h2h_true_probs": {
-        "Atalanta BC": 0.3916350573395554,
-        "Draw": 0.2517883900524271,
-        "Napoli": 0.35657655260801757
-      },
-      "home_team": "Atalanta BC",
-      "sport_key": "soccer_italy_serie_a",
-      "tournament": "Italian Serie A"
-    },
     "5a32e711737a0a8e2e2e1882a3d375b9": {
       "away_team": "Memphis Grizzlies",
       "cached_at": "2026-12-21T16:43:07.485734+00:00",
@@ -151,24 +115,6 @@
       "home_team": "Brooklyn Nets",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
-    },
-    "64ebd69afb820c20cacf734c23e4325e": {
-      "away_team": "FC Zwolle",
-      "cached_at": "2026-12-20T16:51:10.946744+00:00",
-      "commence_time": "2026-12-20T19:00:00Z",
-      "h2h_best_odds": {
-        "Draw": 12.89,
-        "FC Zwolle": 24.0,
-        "PSV Eindhoven": 1.11
-      },
-      "h2h_true_probs": {
-        "Draw": 0.05843895160296224,
-        "FC Zwolle": 0.032850267512305326,
-        "PSV Eindhoven": 0.9087107808847323
-      },
-      "home_team": "PSV Eindhoven",
-      "sport_key": "soccer_netherlands_eredivisie",
-      "tournament": "Dutch Eredivisie"
     },
     "70331a1e2004af674f62c3517c3839c5": {
       "away_team": "Benfica",
@@ -276,24 +222,6 @@
       "sport_key": "soccer_portugal_primeira_liga",
       "tournament": "Portuguese Primeira Liga"
     },
-    "c19707b1c9aa31f54b1c19e3f646a8fe": {
-      "away_team": "CS Maritimo",
-      "cached_at": "2026-12-20T16:51:10.791882+00:00",
-      "commence_time": "2026-12-20T18:00:00Z",
-      "h2h_best_odds": {
-        "CF Estrela": 2.27,
-        "CS Maritimo": 3.54,
-        "Draw": 3.25
-      },
-      "h2h_true_probs": {
-        "CF Estrela": 0.430229846116305,
-        "CS Maritimo": 0.27236701195180785,
-        "Draw": 0.29740314193188716
-      },
-      "home_team": "CF Estrela",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
-    },
     "cb8922b3ac0e004b0dbf29e5bf98509e": {
       "away_team": "Sacramento Kings",
       "cached_at": "2026-12-21T16:43:07.482448+00:00",
@@ -309,24 +237,6 @@
       "home_team": "Orlando Magic",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
-    },
-    "dd2aa42799b26ee608f10caf910b2c74": {
-      "away_team": "Vit\u00f3ria SC",
-      "cached_at": "2026-12-20T16:51:10.875605+00:00",
-      "commence_time": "2026-12-20T20:30:00Z",
-      "h2h_best_odds": {
-        "Draw": 3.16,
-        "Santa Clara": 2.72,
-        "Vit\u00f3ria SC": 2.89
-      },
-      "h2h_true_probs": {
-        "Draw": 0.3064884737051824,
-        "Santa Clara": 0.3575555996041116,
-        "Vit\u00f3ria SC": 0.335955926690706
-      },
-      "home_team": "Santa Clara",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
     },
     "dd9fa39a6ba8816678764ec93ef67b8b": {
       "away_team": "Philadelphia 76ers",
@@ -416,9 +326,10 @@
     "brooklyn nets_Day'Ron Sharpe": "Day-To-Day",
     "brooklyn nets_Egor Demin": "Day-To-Day",
     "brooklyn nets_Grant Nelson": "Day-To-Day",
+    "brooklyn nets_Mikel Brown Jr.": "Out",
     "brooklyn nets_Moritz Wagner": "Out",
     "brooklyn nets_Nolan Traore": "Out",
-    "brooklyn nets_Trey Murphy III": "Day-To-Day",
+    "brooklyn nets_Trey Murphy III": "Out",
     "charlotte hornets_Brandon Miller": "Day-To-Day",
     "charlotte hornets_Coby White": "Out",
     "charlotte hornets_Kon Knueppel": "Out",
@@ -434,9 +345,10 @@
     "cleveland cavaliers_Evan Mobley": "Day-To-Day",
     "cleveland cavaliers_Nae'Qwan Tomlin": "Out",
     "cleveland cavaliers_Norchad Omier": "Out",
+    "cleveland cavaliers_Peyton Watson": "Day-To-Day",
     "dallas mavericks_Dereck Lively II": "Out",
     "dallas mavericks_Jett Howard": "Out",
-    "dallas mavericks_Kyrie Irving": "Day-To-Day",
+    "dallas mavericks_Kyrie Irving": "Out",
     "dallas mavericks_Moussa Cisse": "Day-To-Day",
     "dallas mavericks_P.J. Washington": "Out",
     "dallas mavericks_Sergio de Larrea": "Out",
@@ -502,7 +414,7 @@
     "milwaukee bucks_Nate Ament": "Out",
     "milwaukee bucks_Tyler Herro": "Day-To-Day",
     "minnesota timberwolves_Anthony Edwards": "Out",
-    "minnesota timberwolves_Bones Hyland": "Day-To-Day",
+    "minnesota timberwolves_Bones Hyland": "Out",
     "minnesota timberwolves_Donte DiVincenzo": "Out",
     "minnesota timberwolves_Jaylen Clark": "Out",
     "minnesota timberwolves_Joan Beringer": "Out",
@@ -513,6 +425,7 @@
     "new orleans pelicans_Bennedict Mathurin": "Out",
     "new orleans pelicans_Bryce McGowens": "Day-To-Day",
     "new orleans pelicans_Karlo Matkovic": "Out",
+    "new orleans pelicans_Michael Porter Jr.": "Day-To-Day",
     "new orleans pelicans_Trendon Watford": "Day-To-Day",
     "new york knicks_Andre Drummond": "Day-To-Day",
     "new york knicks_Jalen Brunson": "Out",
@@ -542,7 +455,7 @@
     "philadelphia 76ers_Jaylen Brown": "Out",
     "philadelphia 76ers_Joel Embiid": "Out",
     "philadelphia 76ers_Labaron Philon Jr.": "Day-To-Day",
-    "philadelphia 76ers_Rayan Rupert": "Day-To-Day",
+    "philadelphia 76ers_Rayan Rupert": "Out",
     "phoenix suns_Collin Gillespie": "Out",
     "phoenix suns_Dillon Brooks": "Day-To-Day",
     "phoenix suns_Khaman Maluach": "Day-To-Day",
@@ -556,14 +469,15 @@
     "portland trail blazers_Vit Krejci": "Out",
     "portland trail blazers_Yang Hansen": "Out",
     "sacramento kings_Ben Simmons": "Out",
-    "sacramento kings_Keegan Murray": "Day-To-Day",
+    "sacramento kings_Keegan Murray": "Out",
     "san antonio spurs_De'Aaron Fox": "Out",
+    "san antonio spurs_Devin Vassell": "Out",
     "san antonio spurs_Dylan Harper": "Day-To-Day",
     "san antonio spurs_Jayden Quaintance": "Out",
     "san antonio spurs_Keldon Johnson": "Out",
     "san antonio spurs_Luke Kornet": "Day-To-Day",
     "san antonio spurs_Tobias Harris": "Out",
-    "san antonio spurs_Victor Wembanyama": "Day-To-Day",
+    "san antonio spurs_Victor Wembanyama": "Out",
     "toronto raptors_Allen Graves": "Day-To-Day",
     "toronto raptors_Collin Murray-Boyles": "Out",
     "toronto raptors_Jakob Poeltl": "Day-To-Day",
@@ -739,7 +653,9 @@
     "INJ|boston celtics_Paul George|Out|2026-12-17": "2026-12-17T00:50:58.196848+00:00",
     "INJ|boston celtics_Payton Pritchard|Out|2026-12-17": "2026-12-17T00:50:56.553839+00:00",
     "INJ|brooklyn nets_Egor Demin|Out|2026-12-19": "2026-12-19T00:48:12.195100+00:00",
+    "INJ|brooklyn nets_Mikel Brown Jr.|Out|2026-12-21": "2026-12-21T18:41:33.140246+00:00",
     "INJ|brooklyn nets_Trey Murphy III|Out|2026-12-14": "2026-12-14T19:21:14.044672+00:00",
+    "INJ|brooklyn nets_Trey Murphy III|Out|2026-12-21": "2026-12-21T18:41:34.945120+00:00",
     "INJ|charlotte hornets_Coby White|Out|2026-12-17": "2026-12-17T22:30:36.195178+00:00",
     "INJ|chicago bulls_Jalen Smith|Out|2026-12-20": "2026-12-20T00:42:31.739460+00:00",
     "INJ|chicago bulls_Leonard Miller|Out|2026-12-14": "2026-12-14T23:16:37.465001+00:00",
@@ -750,6 +666,7 @@
     "INJ|dallas mavericks_Jett Howard|Out|2026-12-19": "2026-12-19T00:48:15.612881+00:00",
     "INJ|dallas mavericks_Kyrie Irving|Out|2026-12-14": "2026-12-14T23:16:39.103992+00:00",
     "INJ|dallas mavericks_Kyrie Irving|Out|2026-12-17": "2026-12-17T18:38:32.958304+00:00",
+    "INJ|dallas mavericks_Kyrie Irving|Out|2026-12-21": "2026-12-21T18:41:36.678803+00:00",
     "INJ|dallas mavericks_P.J. Washington|Out|2026-12-16": "2026-12-16T18:38:44.124634+00:00",
     "INJ|dallas mavericks_Tobi Lawal|Out|2026-12-16": "2026-12-16T22:30:32.487727+00:00",
     "INJ|dallas mavericks_Tobi Lawal|Out|2026-12-18": "2026-12-18T00:48:55.982925+00:00",
@@ -799,6 +716,7 @@
     "INJ|milwaukee bucks_Nate Ament|Out|2026-12-20": "2026-12-20T18:43:17.172339+00:00",
     "INJ|milwaukee bucks_Tyler Herro|Out|2026-12-21": "2026-12-21T01:12:32.546685+00:00",
     "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-17": "2026-12-17T02:42:04.068773+00:00",
+    "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-21": "2026-12-21T18:41:38.385664+00:00",
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-16": "2026-12-16T20:36:12.749734+00:00",
     "INJ|new orleans pelicans_Bryce McGowens|Out|2026-12-18": "2026-12-18T18:40:36.006707+00:00",
     "INJ|new orleans pelicans_Trendon Watford|Out|2026-12-21": "2026-12-21T01:12:34.172473+00:00",
@@ -834,11 +752,9 @@
     "MODEL|4f187b95a94aa710c1110225c05a7313|totals@2.5": "2026-12-17T16:37:41.317116+00:00",
     "MODEL|609b2e14389497dc5d19d823b8afba64|totals@2.5": "2026-12-17T00:51:11.481833+00:00",
     "MODEL|66284619d2539becc21eabc92bcfdc67|h2h": "2026-12-16T16:34:07.243498+00:00",
-    "MODEL|69e8360e54f526b39c6a48eb5082592d|totals@2.5": "2026-12-14T17:50:42.917024+00:00",
     "MODEL|6fd275fee7cbf5509870e05b57267375|h2h": "2026-12-19T16:31:09.025477+00:00",
     "MODEL|89ba6600a4435ce9f3105249d817181f|totals@3.5": "2026-12-17T08:47:30.043692+00:00",
     "MODEL|8ac5b003b54f97671b2b630b57721a36|h2h": "2026-12-17T08:47:20.258084+00:00",
-    "MODEL|8c46b2e825f00219fbdec92b9216d252|h2h": "2026-12-14T17:50:41.013538+00:00",
     "MODEL|93366399c3dcfe51628430ae56bb543d|h2h": "2026-12-17T08:47:24.203961+00:00",
     "MODEL|93366399c3dcfe51628430ae56bb543d|totals@4.0": "2026-12-17T08:47:31.873315+00:00",
     "MODEL|986482be02b11ae3818dd624e2463771|h2h": "2026-12-16T01:03:59.701415+00:00",
