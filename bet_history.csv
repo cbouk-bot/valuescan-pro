@@ -75,7 +75,7 @@ MODEL|ee0009f28c6f14f1b2a19ced97417757|totals@3.0,2026-12-19 08:35,STAT_MODEL,Ge
 STEAM|4e063d889e9d5d8bc623315204500961|h2h|Sevilla,2026-12-19 08:35,SHARP_STEAM,Spanish La Liga,Sevilla vs Real Racing Club de Santander,"Dec 19, 2026 — 13:00 UTC",Match Winner,Sevilla@1.52,1.52,3.22,1.0,3.4,WIN,0.52
 EV|4e063d889e9d5d8bc623315204500961|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Sevilla vs Real Racing Club de Santander,"Dec 19, 2026 — 13:00 UTC",Match Winner,Sevilla@1.52,1.52,3.22,0.78,3.4,WIN,0.41
 EV|b6df888a4e89e3e431437e7d5bc8c56b|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Match Winner,Alavés@1.84,1.84,1.39,0.25,-1.5,WIN,0.21
-EV|757d17128db67ba3b3eb351149229ff8|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Athletic Bilbao vs Real Betis,"Dec 21, 2026 — 20:00 UTC",Match Winner,Athletic Bilbao@2.09,2.09,4.47,0.51,,PENDING,0.0
+EV|757d17128db67ba3b3eb351149229ff8|h2h,2026-12-19 08:35,VALUE_EV,Spanish La Liga,Athletic Bilbao vs Real Betis,"Dec 21, 2026 — 20:00 UTC",Match Winner,Athletic Bilbao@2.09,2.09,4.47,0.51,6.69,WIN,0.56
 MODEL|031ed5df797e224f00ff459e454c7013|totals@3.0,2026-12-19 08:36,STAT_MODEL,Spanish La Liga,CA Osasuna vs Villarreal,"Dec 19, 2026 — 17:30 UTC",Over/Under,Under@1.83,1.83,18.51,1.0,-2.61,LOSS,-1.0
 STEAM|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5|Under,2026-12-19 08:36,SHARP_STEAM,Spanish La Liga,Barcelona vs Real Sociedad,"Dec 19, 2026 — 20:00 UTC",Over/Under,Under@1.9,1.9,2.44,1.0,2.7,WIN,0.9
 EV|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5,2026-12-19 08:36,VALUE_EV,Spanish La Liga,Barcelona vs Real Sociedad,"Dec 19, 2026 — 20:00 UTC",Over/Under,Under@1.9,1.9,2.44,0.34,2.7,WIN,0.31
