@@ -95,3 +95,5 @@ MODEL|b1721a91fff98ad0e9ea93c9efdff72e|h2h,2026-12-20 08:38,STAT_MODEL,NBA Baske
 EV|0f149fbe9cee55717a879f879613bbc2|h2h,2026-12-20 08:38,VALUE_EV,NBA Basketball,Los Angeles Clippers vs Indiana Pacers,"Dec 21, 2026 — 03:10 UTC",Match Winner,Indiana Pacers@1.65,1.65,1.41,0.27,,PENDING,0.0
 EV|4d243c3c96b31d13fc381239e6cec042|totals@233.5,2026-12-20 16:51,VALUE_EV,NBA Basketball,Miami Heat vs Sacramento Kings,"Dec 20, 2026 — 23:10 UTC",Over/Under,Under@1.94,1.94,0.91,0.25,,PENDING,0.0
 EV|2876473402d898662157c4c2fbf7a033|totals@2.0,2026-12-20 16:51,VALUE_EV,Italian Serie A,Genoa vs Udinese,"Dec 20, 2026 — 17:00 UTC",Over/Under,Under@2.0,2.0,1.32,0.25,1.52,PUSH,0.0
+STEAM|0f149fbe9cee55717a879f879613bbc2|h2h|Indiana Pacers,2026-12-21 01:12,SHARP_STEAM,NBA Basketball,Los Angeles Clippers vs Indiana Pacers,"Dec 21, 2026 — 03:10 UTC",Match Winner,Indiana Pacers@1.56,1.56,0.62,1.0,,PENDING,0.0
+MODEL|dd9fa39a6ba8816678764ec93ef67b8b|h2h,2026-12-21 01:12,STAT_MODEL,NBA Basketball,Charlotte Hornets vs Philadelphia 76ers,"Dec 22, 2026 — 00:10 UTC",Match Winner,Philadelphia 76ers@1.98,1.98,9.76,0.93,,PENDING,0.0
