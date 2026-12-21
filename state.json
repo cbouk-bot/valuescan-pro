@@ -628,7 +628,7 @@
     "houston rockets_Jabari Smith Jr.": "Day-To-Day",
     "houston rockets_Steven Adams": "Out",
     "indiana pacers_Ben Sheppard": "Out",
-    "indiana pacers_Braden Smith": "Day-To-Day",
+    "indiana pacers_Braden Smith": "Out",
     "indiana pacers_Johnny Furphy": "Out",
     "indiana pacers_Quenton Jackson": "Out",
     "indiana pacers_T.J. McConnell": "Day-To-Day",
@@ -823,25 +823,6 @@
       "stake_units": 1.0,
       "tournament": "Portuguese Primeira Liga"
     },
-    "MODEL|b1721a91fff98ad0e9ea93c9efdff72e|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Golden State Warriors",
-      "closing_fair_odd": 1.541,
-      "home_team": "Milwaukee Bucks",
-      "kickoff_iso": "2026-12-21T01:10:00Z",
-      "kickoff_str": "Dec 21, 2026 \u2014 01:10 UTC",
-      "logged_at": "2026-12-20T08:38:53.711839+00:00",
-      "market": "h2h",
-      "match": "Milwaukee Bucks vs Golden State Warriors",
-      "odd": 1.51,
-      "open_fair_odd": 1.541,
-      "pick_id": "MODEL|b1721a91fff98ad0e9ea93c9efdff72e|h2h",
-      "point": null,
-      "selection": "Golden State Warriors",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
     "MODEL|dd9fa39a6ba8816678764ec93ef67b8b|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "Philadelphia 76ers",
@@ -970,6 +951,7 @@
     "INJ|houston rockets_Alperen Sengun|Out|2026-12-15": "2026-12-15T01:28:02.258917+00:00",
     "INJ|houston rockets_Fred VanVleet|Out|2026-12-14": "2026-12-14T19:21:19.073980+00:00",
     "INJ|houston rockets_Steven Adams|Out|2026-12-20": "2026-12-20T00:42:33.526596+00:00",
+    "INJ|indiana pacers_Braden Smith|Out|2026-12-21": "2026-12-21T04:55:36.888710+00:00",
     "INJ|indiana pacers_Johnny Furphy|Out|2026-12-15": "2026-12-15T23:12:15.651038+00:00",
     "INJ|indiana pacers_Tyrese Haliburton|Out|2026-12-17": "2026-12-17T18:38:34.729913+00:00",
     "INJ|la clippers_Aaron Gordon|Out|2026-12-17": "2026-12-17T22:30:37.842637+00:00",
@@ -3052,11 +3034,11 @@
     }
   },
   "stats": {
-    "clv_count": 92,
-    "clv_sum": 0.2666938212297132,
+    "clv_count": 93,
+    "clv_sum": 0.2465770139617055,
     "losses": 34,
     "pushes": 2,
-    "units": 9.41,
-    "wins": 56
+    "units": 9.92,
+    "wins": 57
   }
 }
