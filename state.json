@@ -766,25 +766,6 @@
     "soccer_turkey_super_league|h2h": "2026-12-21T01:12:35.432164+00:00"
   },
   "open_picks": {
-    "EV|0f149fbe9cee55717a879f879613bbc2|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Indiana Pacers",
-      "closing_fair_odd": 1.55,
-      "home_team": "Los Angeles Clippers",
-      "kickoff_iso": "2026-12-21T03:10:00Z",
-      "kickoff_str": "Dec 21, 2026 \u2014 03:10 UTC",
-      "logged_at": "2026-12-20T08:38:55.406179+00:00",
-      "market": "h2h",
-      "match": "Los Angeles Clippers vs Indiana Pacers",
-      "odd": 1.65,
-      "open_fair_odd": 1.63,
-      "pick_id": "EV|0f149fbe9cee55717a879f879613bbc2|h2h",
-      "point": null,
-      "selection": "Indiana Pacers",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.27,
-      "tournament": "NBA Basketball"
-    },
     "EV|757d17128db67ba3b3eb351149229ff8|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Real Betis",
@@ -840,25 +821,6 @@
       "selection": "Philadelphia 76ers",
       "sport_key": "basketball_nba",
       "stake_units": 0.93,
-      "tournament": "NBA Basketball"
-    },
-    "STEAM|0f149fbe9cee55717a879f879613bbc2|h2h|Indiana Pacers": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Indiana Pacers",
-      "closing_fair_odd": 1.55,
-      "home_team": "Los Angeles Clippers",
-      "kickoff_iso": "2026-12-21T03:10:00Z",
-      "kickoff_str": "Dec 21, 2026 \u2014 03:10 UTC",
-      "logged_at": "2026-12-21T01:12:37.442067+00:00",
-      "market": "h2h",
-      "match": "Los Angeles Clippers vs Indiana Pacers",
-      "odd": 1.56,
-      "open_fair_odd": 1.55,
-      "pick_id": "STEAM|0f149fbe9cee55717a879f879613bbc2|h2h|Indiana Pacers",
-      "point": null,
-      "selection": "Indiana Pacers",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
       "tournament": "NBA Basketball"
     }
   },
@@ -3034,11 +2996,11 @@
     }
   },
   "stats": {
-    "clv_count": 93,
-    "clv_sum": 0.2465770139617055,
+    "clv_count": 95,
+    "clv_sum": 0.3175447558971892,
     "losses": 34,
     "pushes": 2,
-    "units": 9.92,
-    "wins": 57
+    "units": 10.66,
+    "wins": 59
   }
 }
