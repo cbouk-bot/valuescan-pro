@@ -712,7 +712,7 @@
     "phoenix suns_Luke Kennard": "Out",
     "phoenix suns_Mark Williams": "Out",
     "portland trail blazers_Damian Lillard": "Out",
-    "portland trail blazers_Jrue Holiday": "Out",
+    "portland trail blazers_Jrue Holiday": "Day-To-Day",
     "portland trail blazers_Shaedon Sharpe": "Out",
     "portland trail blazers_Toumani Camara": "Day-To-Day",
     "portland trail blazers_Vit Krejci": "Out",
@@ -785,25 +785,6 @@
       "stake_units": 0.27,
       "tournament": "NBA Basketball"
     },
-    "EV|4d243c3c96b31d13fc381239e6cec042|totals@233.5": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Sacramento Kings",
-      "closing_fair_odd": 1.92,
-      "home_team": "Miami Heat",
-      "kickoff_iso": "2026-12-20T23:10:00Z",
-      "kickoff_str": "Dec 20, 2026 \u2014 23:10 UTC",
-      "logged_at": "2026-12-20T16:51:12.853455+00:00",
-      "market": "totals",
-      "match": "Miami Heat vs Sacramento Kings",
-      "odd": 1.94,
-      "open_fair_odd": 1.92,
-      "pick_id": "EV|4d243c3c96b31d13fc381239e6cec042|totals@233.5",
-      "point": 233.5,
-      "selection": "Under",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
-    },
     "EV|757d17128db67ba3b3eb351149229ff8|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Real Betis",
@@ -822,25 +803,6 @@
       "sport_key": "soccer_spain_la_liga",
       "stake_units": 0.51,
       "tournament": "Spanish La Liga"
-    },
-    "EV|f619028bc3348673fa24593a827e1b4f|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Oklahoma City Thunder",
-      "closing_fair_odd": 1.99,
-      "home_team": "Atlanta Hawks",
-      "kickoff_iso": "2026-12-21T00:10:00Z",
-      "kickoff_str": "Dec 21, 2026 \u2014 00:10 UTC",
-      "logged_at": "2026-12-20T08:38:52.009265+00:00",
-      "market": "h2h",
-      "match": "Atlanta Hawks vs Oklahoma City Thunder",
-      "odd": 2.05,
-      "open_fair_odd": 1.99,
-      "pick_id": "EV|f619028bc3348673fa24593a827e1b4f|h2h",
-      "point": null,
-      "selection": "Atlanta Hawks",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.36,
-      "tournament": "NBA Basketball"
     },
     "MODEL|31348cffd76312794d62f735906f8617|h2h": {
       "alert_type": "STAT_MODEL",
@@ -3090,11 +3052,11 @@
     }
   },
   "stats": {
-    "clv_count": 90,
-    "clv_sum": 0.22612640079420232,
-    "losses": 33,
+    "clv_count": 92,
+    "clv_sum": 0.2666938212297132,
+    "losses": 34,
     "pushes": 2,
-    "units": 9.54,
-    "wins": 55
+    "units": 9.41,
+    "wins": 56
   }
 }
