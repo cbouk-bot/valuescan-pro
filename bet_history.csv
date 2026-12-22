@@ -98,3 +98,4 @@ EV|2876473402d898662157c4c2fbf7a033|totals@2.0,2026-12-20 16:51,VALUE_EV,Italian
 STEAM|0f149fbe9cee55717a879f879613bbc2|h2h|Indiana Pacers,2026-12-21 01:12,SHARP_STEAM,NBA Basketball,Los Angeles Clippers vs Indiana Pacers,"Dec 21, 2026 — 03:10 UTC",Match Winner,Indiana Pacers@1.56,1.56,0.62,1.0,0.65,WIN,0.56
 MODEL|dd9fa39a6ba8816678764ec93ef67b8b|h2h,2026-12-21 01:12,STAT_MODEL,NBA Basketball,Charlotte Hornets vs Philadelphia 76ers,"Dec 22, 2026 — 00:10 UTC",Match Winner,Philadelphia 76ers@1.98,1.98,9.76,0.93,5.83,LOSS,-0.93
 MODEL|f8ea204f50d5bb3fef7bea4eed6acd37|h2h,2026-12-21 16:43,STAT_MODEL,NBA Basketball,Cleveland Cavaliers vs New York Knicks,"Dec 22, 2026 — 00:10 UTC",Match Winner,New York Knicks@2.05,2.05,20.42,1.0,-2.1,LOSS,-1.0
+MODEL|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h,2026-12-22 16:44,STAT_MODEL,NBA Basketball,Oklahoma City Thunder vs Detroit Pistons,"Dec 23, 2026 — 01:10 UTC",Match Winner,Oklahoma City Thunder@1.85,1.85,3.98,0.44,,PENDING,0.0
