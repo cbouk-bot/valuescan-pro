@@ -82,7 +82,7 @@ EV|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5,2026-12-19 08:36,VALUE_EV,Spanish
 EV|b6df888a4e89e3e431437e7d5bc8c56b|totals@2.5,2026-12-19 08:36,VALUE_EV,Spanish La Liga,Alavés vs Elche CF,"Dec 20, 2026 — 17:30 UTC",Over/Under,Over@1.93,1.93,0.91,0.25,-1.18,LOSS,-0.25
 MODEL|d77966ec6ba0c8de6c15541c939b1485|h2h,2026-12-19 08:36,STAT_MODEL,English Premier League,Sunderland vs Crystal Palace,"Dec 20, 2026 — 14:00 UTC",Match Winner,Sunderland@2.42,2.42,3.03,0.25,-6.71,LOSS,-0.25
 MODEL|fe59758373b7846d56700630748200ca|h2h,2026-12-19 16:30,STAT_MODEL,Portuguese Primeira Liga,Alverca vs Gil Vicente,"Dec 19, 2026 — 18:00 UTC",Match Winner,Alverca@2.41,2.41,3.0,0.25,-2.43,LOSS,-0.25
-MODEL|31348cffd76312794d62f735906f8617|h2h,2026-12-19 16:31,STAT_MODEL,Portuguese Primeira Liga,Famalicão vs FC Porto,"Dec 21, 2026 — 20:45 UTC",Match Winner,FC Porto@1.45,1.45,6.98,1.0,,PENDING,0.0
+MODEL|31348cffd76312794d62f735906f8617|h2h,2026-12-19 16:31,STAT_MODEL,Portuguese Primeira Liga,Famalicão vs FC Porto,"Dec 21, 2026 — 20:45 UTC",Match Winner,FC Porto@1.45,1.45,6.98,1.0,4.39,WIN,0.45
 MODEL|6fd275fee7cbf5509870e05b57267375|h2h,2026-12-19 16:31,STAT_MODEL,NBA Basketball,Charlotte Hornets vs Portland Trail Blazers,"Dec 19, 2026 — 23:10 UTC",Match Winner,Portland Trail Blazers@1.57,1.57,8.3,1.0,-0.19,WIN,0.57
 EV|eb144fd68b70fe42e639abfb73c195cd|h2h,2026-12-19 16:31,VALUE_EV,NBA Basketball,Atlanta Hawks vs Orlando Magic,"Dec 20, 2026 — 00:10 UTC",Match Winner,Atlanta Hawks@1.6,1.6,0.66,0.25,0.63,WIN,0.15
 MODEL|eda6e3b9d9b1bbf5672382761b9196bf|h2h,2026-12-19 16:31,STAT_MODEL,NBA Basketball,Dallas Mavericks vs Chicago Bulls,"Dec 20, 2026 — 01:10 UTC",Match Winner,Dallas Mavericks@1.46,1.46,11.81,1.0,-1.68,WIN,0.46
