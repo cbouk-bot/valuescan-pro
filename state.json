@@ -1,21 +1,5 @@
 {
   "cached_events": {
-    "0f149fbe9cee55717a879f879613bbc2": {
-      "away_team": "Indiana Pacers",
-      "cached_at": "2026-12-21T01:12:35.821509+00:00",
-      "commence_time": "2026-12-21T03:10:00Z",
-      "h2h_best_odds": {
-        "Indiana Pacers": 1.56,
-        "Los Angeles Clippers": 2.73
-      },
-      "h2h_true_probs": {
-        "Indiana Pacers": 0.6449883953424329,
-        "Los Angeles Clippers": 0.35501160465756715
-      },
-      "home_team": "Los Angeles Clippers",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "1e66036661055475504803371bc82ec3": {
       "away_team": "Chicago Bulls",
       "cached_at": "2026-12-21T16:43:07.484914+00:00",
@@ -366,6 +350,7 @@
     "detroit pistons_Javonte Green": "Out",
     "detroit pistons_Paul Reed": "Out",
     "detroit pistons_Taurean Prince": "Out",
+    "golden state warriors_Al Horford": "Day-To-Day",
     "golden state warriors_De'Anthony Melton": "Out",
     "golden state warriors_Draymond Green": "Day-To-Day",
     "golden state warriors_Gary Payton II": "Day-To-Day",
@@ -382,7 +367,7 @@
     "indiana pacers_Braden Smith": "Out",
     "indiana pacers_Johnny Furphy": "Day-To-Day",
     "indiana pacers_Quenton Jackson": "Out",
-    "indiana pacers_T.J. McConnell": "Day-To-Day",
+    "indiana pacers_T.J. McConnell": "Out",
     "indiana pacers_Tyrese Haliburton": "Out",
     "la clippers_Aaron Gordon": "Out",
     "la clippers_Bradley Beal": "Out",
@@ -400,6 +385,7 @@
     "memphis grizzlies_Cameron Boozer": "Out",
     "memphis grizzlies_GG Jackson": "Out",
     "memphis grizzlies_Isaiah Stewart": "Day-To-Day",
+    "memphis grizzlies_Jaylen Wells": "Day-To-Day",
     "memphis grizzlies_Karim Lopez": "Out",
     "memphis grizzlies_Lawson Lovering": "Day-To-Day",
     "memphis grizzlies_Quinten Post": "Out",
@@ -466,7 +452,9 @@
     "phoenix suns_Luke Kennard": "Out",
     "phoenix suns_Mark Williams": "Out",
     "portland trail blazers_Damian Lillard": "Out",
+    "portland trail blazers_Ja Morant": "Out",
     "portland trail blazers_Jrue Holiday": "Day-To-Day",
+    "portland trail blazers_Robert Williams III": "Day-To-Day",
     "portland trail blazers_Shaedon Sharpe": "Out",
     "portland trail blazers_Toumani Camara": "Day-To-Day",
     "portland trail blazers_Vit Krejci": "Out",
@@ -521,46 +509,7 @@
     "soccer_spain_la_liga|totals": "2026-12-21T16:43:05.310892+00:00",
     "soccer_turkey_super_league|h2h": "2026-12-21T08:55:06.343821+00:00"
   },
-  "open_picks": {
-    "MODEL|dd9fa39a6ba8816678764ec93ef67b8b|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Philadelphia 76ers",
-      "closing_fair_odd": 1.871,
-      "home_team": "Charlotte Hornets",
-      "kickoff_iso": "2026-12-22T00:10:00Z",
-      "kickoff_str": "Dec 22, 2026 \u2014 00:10 UTC",
-      "logged_at": "2026-12-21T01:12:39.140616+00:00",
-      "market": "h2h",
-      "match": "Charlotte Hornets vs Philadelphia 76ers",
-      "odd": 1.98,
-      "open_fair_odd": 2.006,
-      "pick_id": "MODEL|dd9fa39a6ba8816678764ec93ef67b8b|h2h",
-      "point": null,
-      "selection": "Philadelphia 76ers",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.93,
-      "tournament": "NBA Basketball"
-    },
-    "MODEL|f8ea204f50d5bb3fef7bea4eed6acd37|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "New York Knicks",
-      "closing_fair_odd": 2.094,
-      "home_team": "Cleveland Cavaliers",
-      "kickoff_iso": "2026-12-22T00:10:00Z",
-      "kickoff_str": "Dec 22, 2026 \u2014 00:10 UTC",
-      "logged_at": "2026-12-21T16:43:07.482156+00:00",
-      "market": "h2h",
-      "match": "Cleveland Cavaliers vs New York Knicks",
-      "odd": 2.05,
-      "open_fair_odd": 2.094,
-      "pick_id": "MODEL|f8ea204f50d5bb3fef7bea4eed6acd37|h2h",
-      "point": null,
-      "selection": "New York Knicks",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    }
-  },
+  "open_picks": {},
   "sent_alerts": {
     "ARB|3e1b08cd98612c721defb58a375b1920|totals@2.5": "2026-12-19T08:35:59.100680+00:00",
     "ARB|757d17128db67ba3b3eb351149229ff8|h2h": "2026-12-19T08:35:55.084782+00:00",
@@ -648,10 +597,10 @@
     "INJ|golden state warriors_Draymond Green|Out|2026-12-18": "2026-12-18T18:40:32.423734+00:00",
     "INJ|golden state warriors_Draymond Green|Out|2026-12-20": "2026-12-20T20:47:33.441278+00:00",
     "INJ|golden state warriors_Stephen Curry|Out|2026-12-16": "2026-12-16T22:30:34.177259+00:00",
-    "INJ|houston rockets_Alperen Sengun|Out|2026-12-15": "2026-12-15T01:28:02.258917+00:00",
     "INJ|houston rockets_Steven Adams|Out|2026-12-20": "2026-12-20T00:42:33.526596+00:00",
     "INJ|indiana pacers_Braden Smith|Out|2026-12-21": "2026-12-21T04:55:36.888710+00:00",
     "INJ|indiana pacers_Johnny Furphy|Out|2026-12-15": "2026-12-15T23:12:15.651038+00:00",
+    "INJ|indiana pacers_T.J. McConnell|Out|2026-12-22": "2026-12-22T02:47:45.931229+00:00",
     "INJ|indiana pacers_Tyrese Haliburton|Out|2026-12-17": "2026-12-17T18:38:34.729913+00:00",
     "INJ|la clippers_Aaron Gordon|Out|2026-12-17": "2026-12-17T22:30:37.842637+00:00",
     "INJ|la clippers_Aaron Gordon|Out|2026-12-20": "2026-12-20T02:36:11.515876+00:00",
@@ -692,7 +641,7 @@
     "INJ|philadelphia 76ers_Joel Embiid|Out|2026-12-20": "2026-12-20T22:41:30.558240+00:00",
     "INJ|phoenix suns_Dillon Brooks|Out|2026-12-20": "2026-12-20T20:47:35.085624+00:00",
     "INJ|phoenix suns_Dillon Brooks|Out|2026-12-21": "2026-12-21T20:36:06.678619+00:00",
-    "INJ|phoenix suns_Koa Peat|Out|2026-12-15": "2026-12-15T01:28:03.865835+00:00",
+    "INJ|portland trail blazers_Ja Morant|Out|2026-12-22": "2026-12-22T02:47:47.545294+00:00",
     "INJ|portland trail blazers_Yang Hansen|Out|2026-12-15": "2026-12-15T15:34:50.832774+00:00",
     "INJ|san antonio spurs_Dylan Harper|Out|2026-12-16": "2026-12-16T01:03:50.913556+00:00",
     "INJ|san antonio spurs_Luke Kornet|Out|2026-12-16": "2026-12-16T20:36:14.547778+00:00",
@@ -2455,11 +2404,11 @@
     }
   },
   "stats": {
-    "clv_count": 97,
-    "clv_sum": 0.4283320950540076,
-    "losses": 34,
+    "clv_count": 99,
+    "clv_sum": 0.46557729487411414,
+    "losses": 36,
     "pushes": 2,
-    "units": 11.67,
+    "units": 9.74,
     "wins": 61
   }
 }
