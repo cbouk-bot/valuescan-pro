@@ -134,24 +134,6 @@
       "sport_key": "soccer_portugal_primeira_liga",
       "tournament": "Portuguese Primeira Liga"
     },
-    "757d17128db67ba3b3eb351149229ff8": {
-      "away_team": "Real Betis",
-      "cached_at": "2026-12-21T08:55:06.515363+00:00",
-      "commence_time": "2026-12-21T20:00:00Z",
-      "h2h_best_odds": {
-        "Athletic Bilbao": 1.98,
-        "Draw": 3.95,
-        "Real Betis": 3.9
-      },
-      "h2h_true_probs": {
-        "Athletic Bilbao": 0.5103712279391358,
-        "Draw": 0.24384722244996768,
-        "Real Betis": 0.24578154961089652
-      },
-      "home_team": "Athletic Bilbao",
-      "sport_key": "soccer_spain_la_liga",
-      "tournament": "Spanish La Liga"
-    },
     "9536629c7d2edf902f2dd7eac0729c35": {
       "away_team": "Denver Nuggets",
       "cached_at": "2026-12-22T00:50:40.137656+00:00",
@@ -185,24 +167,6 @@
       "home_team": "Chelsea",
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
-    },
-    "a05e3e42e31ae8552773d5590ecb1064": {
-      "away_team": "Kocaelispor",
-      "cached_at": "2026-12-21T08:55:06.344053+00:00",
-      "commence_time": "2026-12-21T17:00:00Z",
-      "h2h_best_odds": {
-        "Draw": 4.58,
-        "Kocaelispor": 6.41,
-        "Trabzonspor": 1.54
-      },
-      "h2h_true_probs": {
-        "Draw": 0.20854836959491574,
-        "Kocaelispor": 0.15298809573493694,
-        "Trabzonspor": 0.6384635346701474
-      },
-      "home_team": "Trabzonspor",
-      "sport_key": "soccer_turkey_super_league",
-      "tournament": "Turkish S\u00fcper Lig"
     },
     "a93e4f2c350026246c0a25c01fc0ee76": {
       "away_team": "Acad\u00e9mico de Viseu",
