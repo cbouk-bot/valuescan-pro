@@ -450,25 +450,6 @@
     "soccer_turkey_super_league|h2h": "2026-12-21T08:55:06.343821+00:00"
   },
   "open_picks": {
-    "EV|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Detroit Pistons",
-      "closing_fair_odd": 1.96,
-      "home_team": "Oklahoma City Thunder",
-      "kickoff_iso": "2026-12-23T01:10:00Z",
-      "kickoff_str": "Dec 23, 2026 \u2014 01:10 UTC",
-      "logged_at": "2026-12-23T00:50:55.226248+00:00",
-      "market": "h2h",
-      "match": "Oklahoma City Thunder vs Detroit Pistons",
-      "odd": 2.0,
-      "open_fair_odd": 1.96,
-      "pick_id": "EV|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h",
-      "point": null,
-      "selection": "Detroit Pistons",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
-    },
     "MODEL|579feb8412bfc62b1689f8f81b86796d|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "Dallas Mavericks",
@@ -486,25 +467,6 @@
       "selection": "Golden State Warriors",
       "sport_key": "basketball_nba",
       "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
-    "MODEL|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Detroit Pistons",
-      "closing_fair_odd": 2.037,
-      "home_team": "Oklahoma City Thunder",
-      "kickoff_iso": "2026-12-23T01:10:00Z",
-      "kickoff_str": "Dec 23, 2026 \u2014 01:10 UTC",
-      "logged_at": "2026-12-22T16:44:44.247789+00:00",
-      "market": "h2h",
-      "match": "Oklahoma City Thunder vs Detroit Pistons",
-      "odd": 1.85,
-      "open_fair_odd": 1.89,
-      "pick_id": "MODEL|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h",
-      "point": null,
-      "selection": "Oklahoma City Thunder",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.44,
       "tournament": "NBA Basketball"
     },
     "MODEL|f280078e36ae003a2ac61fc8b38f3855|h2h": {
@@ -541,25 +503,6 @@
       "pick_id": "STEAM|579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks",
       "point": null,
       "selection": "Dallas Mavericks",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
-    "STEAM|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Detroit Pistons": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Detroit Pistons",
-      "closing_fair_odd": 1.96,
-      "home_team": "Oklahoma City Thunder",
-      "kickoff_iso": "2026-12-23T01:10:00Z",
-      "kickoff_str": "Dec 23, 2026 \u2014 01:10 UTC",
-      "logged_at": "2026-12-23T00:50:53.603129+00:00",
-      "market": "h2h",
-      "match": "Oklahoma City Thunder vs Detroit Pistons",
-      "odd": 2.0,
-      "open_fair_odd": 1.96,
-      "pick_id": "STEAM|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Detroit Pistons",
-      "point": null,
-      "selection": "Detroit Pistons",
       "sport_key": "basketball_nba",
       "stake_units": 1.0,
       "tournament": "NBA Basketball"
@@ -2041,11 +1984,11 @@
     }
   },
   "stats": {
-    "clv_count": 99,
-    "clv_sum": 0.46557729487411414,
-    "losses": 36,
+    "clv_count": 102,
+    "clv_sum": 0.4145919522834698,
+    "losses": 37,
     "pushes": 2,
-    "units": 9.74,
-    "wins": 61
+    "units": 10.55,
+    "wins": 63
   }
 }
