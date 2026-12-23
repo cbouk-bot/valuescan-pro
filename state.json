@@ -450,25 +450,6 @@
     "soccer_turkey_super_league|h2h": "2026-12-21T08:55:06.343821+00:00"
   },
   "open_picks": {
-    "MODEL|579feb8412bfc62b1689f8f81b86796d|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Dallas Mavericks",
-      "closing_fair_odd": 2.435,
-      "home_team": "Golden State Warriors",
-      "kickoff_iso": "2026-12-23T03:40:00Z",
-      "kickoff_str": "Dec 23, 2026 \u2014 03:40 UTC",
-      "logged_at": "2026-12-23T00:50:58.567485+00:00",
-      "market": "h2h",
-      "match": "Golden State Warriors vs Dallas Mavericks",
-      "odd": 2.37,
-      "open_fair_odd": 2.435,
-      "pick_id": "MODEL|579feb8412bfc62b1689f8f81b86796d|h2h",
-      "point": null,
-      "selection": "Golden State Warriors",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
     "MODEL|f280078e36ae003a2ac61fc8b38f3855|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "Houston Rockets",
@@ -484,25 +465,6 @@
       "pick_id": "MODEL|f280078e36ae003a2ac61fc8b38f3855|h2h",
       "point": null,
       "selection": "Houston Rockets",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
-    "STEAM|579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Dallas Mavericks",
-      "closing_fair_odd": 1.7,
-      "home_team": "Golden State Warriors",
-      "kickoff_iso": "2026-12-23T03:40:00Z",
-      "kickoff_str": "Dec 23, 2026 \u2014 03:40 UTC",
-      "logged_at": "2026-12-23T00:50:56.933802+00:00",
-      "market": "h2h",
-      "match": "Golden State Warriors vs Dallas Mavericks",
-      "odd": 1.7,
-      "open_fair_odd": 1.7,
-      "pick_id": "STEAM|579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks",
-      "point": null,
-      "selection": "Dallas Mavericks",
       "sport_key": "basketball_nba",
       "stake_units": 1.0,
       "tournament": "NBA Basketball"
@@ -1984,11 +1946,11 @@
     }
   },
   "stats": {
-    "clv_count": 102,
-    "clv_sum": 0.4145919522834698,
-    "losses": 37,
+    "clv_count": 104,
+    "clv_sum": 0.3878979071089318,
+    "losses": 38,
     "pushes": 2,
-    "units": 10.55,
-    "wins": 63
+    "units": 10.25,
+    "wins": 64
   }
 }
