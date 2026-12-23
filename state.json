@@ -1,18 +1,34 @@
 {
   "cached_events": {
-    "483be8704eeb3002663fd426b539bc84": {
-      "away_team": "Indiana Pacers",
-      "cached_at": "2026-12-22T00:50:40.136723+00:00",
-      "commence_time": "2026-12-22T03:10:00Z",
+    "1331ce0cfba4f97459eee111124cdf66": {
+      "away_team": "Denver Nuggets",
+      "cached_at": "2026-12-23T00:51:00.200527+00:00",
+      "commence_time": "2026-12-24T03:10:00Z",
       "h2h_best_odds": {
-        "Indiana Pacers": 4.24,
-        "Los Angeles Lakers": 1.27
+        "Denver Nuggets": 2.51,
+        "Los Angeles Lakers": 1.58
       },
       "h2h_true_probs": {
-        "Indiana Pacers": 0.22162205288241862,
-        "Los Angeles Lakers": 0.7783779471175813
+        "Denver Nuggets": 0.37660678562750816,
+        "Los Angeles Lakers": 0.6233932143724918
       },
       "home_team": "Los Angeles Lakers",
+      "sport_key": "basketball_nba",
+      "tournament": "NBA Basketball"
+    },
+    "338167cb668384462a7a143b13009b8f": {
+      "away_team": "Charlotte Hornets",
+      "cached_at": "2026-12-23T00:50:58.567761+00:00",
+      "commence_time": "2026-12-24T00:10:00Z",
+      "h2h_best_odds": {
+        "Charlotte Hornets": 2.38,
+        "Orlando Magic": 1.68
+      },
+      "h2h_true_probs": {
+        "Charlotte Hornets": 0.4100099540025947,
+        "Orlando Magic": 0.5899900459974052
+      },
+      "home_team": "Orlando Magic",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
@@ -36,49 +52,49 @@
     },
     "579feb8412bfc62b1689f8f81b86796d": {
       "away_team": "Dallas Mavericks",
-      "cached_at": "2026-12-22T16:44:44.248089+00:00",
+      "cached_at": "2026-12-23T00:50:55.307531+00:00",
       "commence_time": "2026-12-23T03:40:00Z",
       "h2h_best_odds": {
-        "Dallas Mavericks": 2.3,
-        "Golden State Warriors": 1.71
+        "Dallas Mavericks": 1.7,
+        "Golden State Warriors": 2.37
       },
       "h2h_true_probs": {
-        "Dallas Mavericks": 0.428856103271897,
-        "Golden State Warriors": 0.5711438967281031
+        "Dallas Mavericks": 0.5892836315601652,
+        "Golden State Warriors": 0.4107163684398349
       },
       "home_team": "Golden State Warriors",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "5a32e711737a0a8e2e2e1882a3d375b9": {
-      "away_team": "Memphis Grizzlies",
-      "cached_at": "2026-12-22T00:50:40.005547+00:00",
-      "commence_time": "2026-12-22T01:10:00Z",
+    "69f628aec5d6e8c8d01f3ed078188c6e": {
+      "away_team": "Portland Trail Blazers",
+      "cached_at": "2026-12-23T00:50:58.568355+00:00",
+      "commence_time": "2026-12-24T00:40:00Z",
       "h2h_best_odds": {
-        "Memphis Grizzlies": 1.63,
-        "New Orleans Pelicans": 2.5
+        "Boston Celtics": 1.24,
+        "Portland Trail Blazers": 4.4
       },
       "h2h_true_probs": {
-        "Memphis Grizzlies": 0.6037051818318164,
-        "New Orleans Pelicans": 0.3962948181681835
+        "Boston Celtics": 0.8005421669872397,
+        "Portland Trail Blazers": 0.1994578330127603
       },
-      "home_team": "New Orleans Pelicans",
+      "home_team": "Boston Celtics",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "9536629c7d2edf902f2dd7eac0729c35": {
-      "away_team": "Denver Nuggets",
-      "cached_at": "2026-12-22T00:50:40.137656+00:00",
-      "commence_time": "2026-12-22T03:40:00Z",
+    "a215e7359254ae74596ad8c6867202ab": {
+      "away_team": "Minnesota Timberwolves",
+      "cached_at": "2026-12-23T00:51:00.198330+00:00",
+      "commence_time": "2026-12-24T01:10:00Z",
       "h2h_best_odds": {
-        "Denver Nuggets": 1.24,
-        "Los Angeles Clippers": 4.8
+        "Milwaukee Bucks": 4.5,
+        "Minnesota Timberwolves": 1.24
       },
       "h2h_true_probs": {
-        "Denver Nuggets": 0.7960678902207654,
-        "Los Angeles Clippers": 0.2039321097792346
+        "Milwaukee Bucks": 0.19834388258003496,
+        "Minnesota Timberwolves": 0.8016561174199649
       },
-      "home_team": "Los Angeles Clippers",
+      "home_team": "Milwaukee Bucks",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
@@ -100,6 +116,38 @@
       "sport_key": "soccer_portugal_primeira_liga",
       "tournament": "Portuguese Primeira Liga"
     },
+    "affeb76a197c29ca2f630ff87615cc1b": {
+      "away_team": "Chicago Bulls",
+      "cached_at": "2026-12-23T00:50:58.571357+00:00",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "h2h_best_odds": {
+        "Chicago Bulls": 4.0,
+        "Miami Heat": 1.29
+      },
+      "h2h_true_probs": {
+        "Chicago Bulls": 0.2381194853728147,
+        "Miami Heat": 0.7618805146271853
+      },
+      "home_team": "Miami Heat",
+      "sport_key": "basketball_nba",
+      "tournament": "NBA Basketball"
+    },
+    "b1e9a52f3e419403923222a22a6927ad": {
+      "away_team": "San Antonio Spurs",
+      "cached_at": "2026-12-23T00:50:58.569942+00:00",
+      "commence_time": "2026-12-24T00:40:00Z",
+      "h2h_best_odds": {
+        "Brooklyn Nets": 5.62,
+        "San Antonio Spurs": 1.18
+      },
+      "h2h_true_probs": {
+        "Brooklyn Nets": 0.16390262503521794,
+        "San Antonio Spurs": 0.836097374964782
+      },
+      "home_team": "Brooklyn Nets",
+      "sport_key": "basketball_nba",
+      "tournament": "NBA Basketball"
+    },
     "d21907eacb8c50d2d52ce084bc76c9e6": {
       "away_team": "Toronto Raptors",
       "cached_at": "2026-12-22T16:44:42.157077+00:00",
@@ -118,56 +166,56 @@
     },
     "e7cb4b3b5396a6dc9d3a7a3507fde0c9": {
       "away_team": "Detroit Pistons",
-      "cached_at": "2026-12-22T16:44:42.209896+00:00",
+      "cached_at": "2026-12-23T00:50:51.983254+00:00",
       "commence_time": "2026-12-23T01:10:00Z",
       "h2h_best_odds": {
-        "Detroit Pistons": 2.07,
-        "Oklahoma City Thunder": 1.85
+        "Detroit Pistons": 2.0,
+        "Oklahoma City Thunder": 2.0
       },
       "h2h_true_probs": {
-        "Detroit Pistons": 0.4709599856227638,
-        "Oklahoma City Thunder": 0.5290400143772362
+        "Detroit Pistons": 0.5091429191670286,
+        "Oklahoma City Thunder": 0.4908570808329715
       },
       "home_team": "Oklahoma City Thunder",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "ed4c5282f50add2243a234ceedcd6f90": {
-      "away_team": "Milwaukee Bucks",
-      "cached_at": "2026-12-22T00:50:40.134780+00:00",
-      "commence_time": "2026-12-22T01:10:00Z",
+    "e98182283bdfd957bebeb75f998a8bd0": {
+      "away_team": "Indiana Pacers",
+      "cached_at": "2026-12-23T00:51:00.199586+00:00",
+      "commence_time": "2026-12-24T02:10:00Z",
       "h2h_best_odds": {
-        "Milwaukee Bucks": 5.67,
-        "San Antonio Spurs": 1.18
+        "Indiana Pacers": 2.24,
+        "Phoenix Suns": 1.72
       },
       "h2h_true_probs": {
-        "Milwaukee Bucks": 0.16025247655554678,
-        "San Antonio Spurs": 0.8397475234444531
+        "Indiana Pacers": 0.4289016551003195,
+        "Phoenix Suns": 0.5710983448996805
       },
-      "home_team": "San Antonio Spurs",
+      "home_team": "Phoenix Suns",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "f5a5219eab1cc44727004fe2bbc4ea22": {
-      "away_team": "Phoenix Suns",
-      "cached_at": "2026-12-22T00:50:40.135611+00:00",
-      "commence_time": "2026-12-22T01:10:00Z",
+    "f280078e36ae003a2ac61fc8b38f3855": {
+      "away_team": "Houston Rockets",
+      "cached_at": "2026-12-23T00:50:58.572017+00:00",
+      "commence_time": "2026-12-24T00:40:00Z",
       "h2h_best_odds": {
-        "Minnesota Timberwolves": 1.33,
-        "Phoenix Suns": 3.71
+        "Houston Rockets": 1.5,
+        "Philadelphia 76ers": 2.75
       },
       "h2h_true_probs": {
-        "Minnesota Timberwolves": 0.7436913204513304,
-        "Phoenix Suns": 0.25630867954866976
+        "Houston Rockets": 0.6478008163415974,
+        "Philadelphia 76ers": 0.35219918365840275
       },
-      "home_team": "Minnesota Timberwolves",
+      "home_team": "Philadelphia 76ers",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     }
   },
   "daily_credits": {
-    "date": "2026-12-22",
-    "used": 9
+    "date": "2026-12-23",
+    "used": 2
   },
   "injuries_initialized": true,
   "known_injuries": {
@@ -249,6 +297,7 @@
     "houston rockets_Tari Eason": "Day-To-Day",
     "indiana pacers_Ben Sheppard": "Out",
     "indiana pacers_Braden Smith": "Day-To-Day",
+    "indiana pacers_Ivica Zubac": "Day-To-Day",
     "indiana pacers_Johnny Furphy": "Day-To-Day",
     "indiana pacers_Quenton Jackson": "Out",
     "indiana pacers_T.J. McConnell": "Day-To-Day",
@@ -267,6 +316,7 @@
     "los angeles lakers_Luka Doncic": "Day-To-Day",
     "los angeles lakers_Matisse Thybulle": "Day-To-Day",
     "memphis grizzlies_Cameron Boozer": "Out",
+    "memphis grizzlies_Cedric Coward": "Day-To-Day",
     "memphis grizzlies_GG Jackson": "Out",
     "memphis grizzlies_Isaiah Stewart": "Day-To-Day",
     "memphis grizzlies_Jaylen Wells": "Day-To-Day",
@@ -284,7 +334,7 @@
     "milwaukee bucks_Kasparas Jakucionis": "Day-To-Day",
     "milwaukee bucks_Kyle Kuzma": "Out",
     "milwaukee bucks_Myles Turner": "Out",
-    "milwaukee bucks_Nate Ament": "Out",
+    "milwaukee bucks_Nate Ament": "Day-To-Day",
     "milwaukee bucks_Tyler Herro": "Out",
     "minnesota timberwolves_Anthony Edwards": "Out",
     "minnesota timberwolves_Bones Hyland": "Day-To-Day",
@@ -293,7 +343,7 @@
     "minnesota timberwolves_Joan Beringer": "Out",
     "minnesota timberwolves_Jonathan Kuminga": "Day-To-Day",
     "minnesota timberwolves_LaMelo Ball": "Out",
-    "minnesota timberwolves_Terrence Shannon Jr.": "Out",
+    "minnesota timberwolves_Terrence Shannon Jr.": "Day-To-Day",
     "new orleans pelicans_AJ Johnson": "Day-To-Day",
     "new orleans pelicans_Bennedict Mathurin": "Out",
     "new orleans pelicans_Bryce McGowens": "Day-To-Day",
@@ -312,7 +362,7 @@
     "oklahoma city thunder_Chet Holmgren": "Out",
     "oklahoma city thunder_Isaiah Hartenstein": "Day-To-Day",
     "oklahoma city thunder_Jalen Williams": "Out",
-    "oklahoma city thunder_Jaylin Williams": "Day-To-Day",
+    "oklahoma city thunder_Jaylin Williams": "Out",
     "oklahoma city thunder_Thomas Sorber": "Out",
     "orlando magic_Franz Wagner": "Out",
     "orlando magic_Goga Bitadze": "Out",
@@ -331,7 +381,7 @@
     "philadelphia 76ers_LeBron James": "Out",
     "philadelphia 76ers_Rayan Rupert": "Day-To-Day",
     "phoenix suns_Collin Gillespie": "Out",
-    "phoenix suns_Dillon Brooks": "Day-To-Day",
+    "phoenix suns_Dillon Brooks": "Out",
     "phoenix suns_Khaman Maluach": "Day-To-Day",
     "phoenix suns_Koa Peat": "Out",
     "phoenix suns_Luke Kennard": "Out",
@@ -357,7 +407,7 @@
     "san antonio spurs_Victor Wembanyama": "Day-To-Day",
     "toronto raptors_Allen Graves": "Day-To-Day",
     "toronto raptors_Collin Murray-Boyles": "Out",
-    "toronto raptors_Jakob Poeltl": "Day-To-Day",
+    "toronto raptors_Jakob Poeltl": "Out",
     "toronto raptors_Jamal Shead": "Day-To-Day",
     "toronto raptors_Jamison Battle": "Day-To-Day",
     "toronto raptors_Kawhi Leonard": "Out",
@@ -379,10 +429,10 @@
   },
   "last_briefing_date": "2026-12-22",
   "last_motivation_date": "2026-12-22",
-  "last_odds_scan_ts": "2026-12-22T16:44:42.156954+00:00",
+  "last_odds_scan_ts": "2026-12-23T00:50:51.983094+00:00",
   "last_scanned": {
-    "basketball_nba|h2h": "2026-12-22T16:44:42.156938+00:00",
-    "basketball_nba|totals": "2026-12-22T16:44:42.014238+00:00",
+    "basketball_nba|h2h": "2026-12-23T00:50:51.983079+00:00",
+    "basketball_nba|totals": "2026-12-23T00:50:51.876632+00:00",
     "soccer_epl|h2h": "2026-12-21T16:43:05.470048+00:00",
     "soccer_epl|totals": "2026-12-21T16:43:07.603955+00:00",
     "soccer_germany_bundesliga|h2h": "2026-12-20T00:42:37.444483+00:00",
@@ -396,10 +446,48 @@
     "soccer_turkey_super_league|h2h": "2026-12-21T08:55:06.343821+00:00"
   },
   "open_picks": {
+    "EV|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h": {
+      "alert_type": "VALUE_EV",
+      "away_team": "Detroit Pistons",
+      "closing_fair_odd": 1.96,
+      "home_team": "Oklahoma City Thunder",
+      "kickoff_iso": "2026-12-23T01:10:00Z",
+      "kickoff_str": "Dec 23, 2026 \u2014 01:10 UTC",
+      "logged_at": "2026-12-23T00:50:55.226248+00:00",
+      "market": "h2h",
+      "match": "Oklahoma City Thunder vs Detroit Pistons",
+      "odd": 2.0,
+      "open_fair_odd": 1.96,
+      "pick_id": "EV|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h",
+      "point": null,
+      "selection": "Detroit Pistons",
+      "sport_key": "basketball_nba",
+      "stake_units": 0.25,
+      "tournament": "NBA Basketball"
+    },
+    "MODEL|579feb8412bfc62b1689f8f81b86796d|h2h": {
+      "alert_type": "STAT_MODEL",
+      "away_team": "Dallas Mavericks",
+      "closing_fair_odd": 2.435,
+      "home_team": "Golden State Warriors",
+      "kickoff_iso": "2026-12-23T03:40:00Z",
+      "kickoff_str": "Dec 23, 2026 \u2014 03:40 UTC",
+      "logged_at": "2026-12-23T00:50:58.567485+00:00",
+      "market": "h2h",
+      "match": "Golden State Warriors vs Dallas Mavericks",
+      "odd": 2.37,
+      "open_fair_odd": 2.435,
+      "pick_id": "MODEL|579feb8412bfc62b1689f8f81b86796d|h2h",
+      "point": null,
+      "selection": "Golden State Warriors",
+      "sport_key": "basketball_nba",
+      "stake_units": 1.0,
+      "tournament": "NBA Basketball"
+    },
     "MODEL|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "Detroit Pistons",
-      "closing_fair_odd": 1.89,
+      "closing_fair_odd": 2.037,
       "home_team": "Oklahoma City Thunder",
       "kickoff_iso": "2026-12-23T01:10:00Z",
       "kickoff_str": "Dec 23, 2026 \u2014 01:10 UTC",
@@ -413,6 +501,63 @@
       "selection": "Oklahoma City Thunder",
       "sport_key": "basketball_nba",
       "stake_units": 0.44,
+      "tournament": "NBA Basketball"
+    },
+    "MODEL|f280078e36ae003a2ac61fc8b38f3855|h2h": {
+      "alert_type": "STAT_MODEL",
+      "away_team": "Houston Rockets",
+      "closing_fair_odd": 1.544,
+      "home_team": "Philadelphia 76ers",
+      "kickoff_iso": "2026-12-24T00:40:00Z",
+      "kickoff_str": "Dec 24, 2026 \u2014 00:40 UTC",
+      "logged_at": "2026-12-23T00:51:00.198003+00:00",
+      "market": "h2h",
+      "match": "Philadelphia 76ers vs Houston Rockets",
+      "odd": 1.5,
+      "open_fair_odd": 1.544,
+      "pick_id": "MODEL|f280078e36ae003a2ac61fc8b38f3855|h2h",
+      "point": null,
+      "selection": "Houston Rockets",
+      "sport_key": "basketball_nba",
+      "stake_units": 1.0,
+      "tournament": "NBA Basketball"
+    },
+    "STEAM|579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks": {
+      "alert_type": "SHARP_STEAM",
+      "away_team": "Dallas Mavericks",
+      "closing_fair_odd": 1.7,
+      "home_team": "Golden State Warriors",
+      "kickoff_iso": "2026-12-23T03:40:00Z",
+      "kickoff_str": "Dec 23, 2026 \u2014 03:40 UTC",
+      "logged_at": "2026-12-23T00:50:56.933802+00:00",
+      "market": "h2h",
+      "match": "Golden State Warriors vs Dallas Mavericks",
+      "odd": 1.7,
+      "open_fair_odd": 1.7,
+      "pick_id": "STEAM|579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks",
+      "point": null,
+      "selection": "Dallas Mavericks",
+      "sport_key": "basketball_nba",
+      "stake_units": 1.0,
+      "tournament": "NBA Basketball"
+    },
+    "STEAM|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Detroit Pistons": {
+      "alert_type": "SHARP_STEAM",
+      "away_team": "Detroit Pistons",
+      "closing_fair_odd": 1.96,
+      "home_team": "Oklahoma City Thunder",
+      "kickoff_iso": "2026-12-23T01:10:00Z",
+      "kickoff_str": "Dec 23, 2026 \u2014 01:10 UTC",
+      "logged_at": "2026-12-23T00:50:53.603129+00:00",
+      "market": "h2h",
+      "match": "Oklahoma City Thunder vs Detroit Pistons",
+      "odd": 2.0,
+      "open_fair_odd": 1.96,
+      "pick_id": "STEAM|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Detroit Pistons",
+      "point": null,
+      "selection": "Detroit Pistons",
+      "sport_key": "basketball_nba",
+      "stake_units": 1.0,
       "tournament": "NBA Basketball"
     }
   },
@@ -463,6 +608,7 @@
     "EV|e00b62b544ba4129ded230c9b0070d16|h2h": "2026-12-19T00:48:20.973789+00:00",
     "EV|e659a79df5633ddadf312a6330fbc67b|h2h": "2026-12-17T16:37:28.620199+00:00",
     "EV|e746cc4d682ab4de0e5f5f8d43e995c2|h2h": "2026-12-16T08:52:25.463652+00:00",
+    "EV|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h": "2026-12-23T00:50:55.226212+00:00",
     "EV|eb144fd68b70fe42e639abfb73c195cd|h2h": "2026-12-19T16:31:10.897287+00:00",
     "EV|ee0009f28c6f14f1b2a19ced97417757|h2h": "2026-12-18T08:46:16.896885+00:00",
     "EV|f39ad3b2d7ee539f8c661ce41b931a29|totals@3.5": "2026-12-18T08:46:37.664282+00:00",
@@ -511,14 +657,12 @@
     "INJ|houston rockets_Jabari Smith Jr.|Out|2026-12-22": "2026-12-22T18:43:20.764517+00:00",
     "INJ|houston rockets_Steven Adams|Out|2026-12-20": "2026-12-20T00:42:33.526596+00:00",
     "INJ|indiana pacers_Braden Smith|Out|2026-12-21": "2026-12-21T04:55:36.888710+00:00",
-    "INJ|indiana pacers_Johnny Furphy|Out|2026-12-15": "2026-12-15T23:12:15.651038+00:00",
     "INJ|indiana pacers_T.J. McConnell|Out|2026-12-22": "2026-12-22T02:47:45.931229+00:00",
     "INJ|indiana pacers_Tyrese Haliburton|Out|2026-12-17": "2026-12-17T18:38:34.729913+00:00",
     "INJ|la clippers_Aaron Gordon|Out|2026-12-17": "2026-12-17T22:30:37.842637+00:00",
     "INJ|la clippers_Aaron Gordon|Out|2026-12-20": "2026-12-20T02:36:11.515876+00:00",
     "INJ|la clippers_Darius Garland|Out|2026-12-21": "2026-12-21T22:36:54.056941+00:00",
     "INJ|la clippers_Isaiah Jackson|Out|2026-12-21": "2026-12-21T22:36:52.359690+00:00",
-    "INJ|la clippers_Yanic Konan Niederhauser|Out|2026-12-15": "2026-12-15T23:12:17.339364+00:00",
     "INJ|la clippers_Zeke Nnaji|Out|2026-12-18": "2026-12-18T00:48:57.650689+00:00",
     "INJ|los angeles lakers_Adou Thiero|Out|2026-12-20": "2026-12-20T02:36:14.783399+00:00",
     "INJ|los angeles lakers_Adou Thiero|Out|2026-12-21": "2026-12-21T22:36:55.764705+00:00",
@@ -534,7 +678,6 @@
     "INJ|miami heat_Andrew Wiggins|Out|2026-12-20": "2026-12-20T22:41:28.707796+00:00",
     "INJ|milwaukee bucks_Caris LeVert|Out|2026-12-20": "2026-12-20T18:43:15.321004+00:00",
     "INJ|milwaukee bucks_Caris LeVert|Out|2026-12-21": "2026-12-21T20:36:04.926680+00:00",
-    "INJ|milwaukee bucks_Jaime Jaquez Jr.|Out|2026-12-15": "2026-12-15T23:12:18.960690+00:00",
     "INJ|milwaukee bucks_Jaime Jaquez Jr.|Out|2026-12-18": "2026-12-18T00:49:01.086158+00:00",
     "INJ|milwaukee bucks_Kasparas Jakucionis|Out|2026-12-16": "2026-12-16T16:33:59.269677+00:00",
     "INJ|milwaukee bucks_Nate Ament|Out|2026-12-16": "2026-12-16T18:38:45.875862+00:00",
@@ -547,20 +690,22 @@
     "INJ|new orleans pelicans_Bryce McGowens|Out|2026-12-18": "2026-12-18T18:40:36.006707+00:00",
     "INJ|new orleans pelicans_Trendon Watford|Out|2026-12-21": "2026-12-21T01:12:34.172473+00:00",
     "INJ|new york knicks_Landry Shamet|Out|2026-12-22": "2026-12-22T22:36:46.916640+00:00",
-    "INJ|new york knicks_Mohamed Diawara|Out|2026-12-15": "2026-12-15T23:12:20.586047+00:00",
     "INJ|new york knicks_Mohamed Diawara|Out|2026-12-18": "2026-12-18T16:32:42.872920+00:00",
     "INJ|oklahoma city thunder_Ajay Mitchell|Out|2026-12-19": "2026-12-19T20:28:52.452862+00:00",
     "INJ|oklahoma city thunder_Alex Caruso|Out|2026-12-22": "2026-12-22T00:50:37.834905+00:00",
+    "INJ|oklahoma city thunder_Jaylin Williams|Out|2026-12-23": "2026-12-23T00:50:47.435047+00:00",
     "INJ|orlando magic_Goga Bitadze|Out|2026-12-20": "2026-12-20T04:36:30.536940+00:00",
     "INJ|philadelphia 76ers_Joel Embiid|Out|2026-12-20": "2026-12-20T22:41:30.558240+00:00",
     "INJ|philadelphia 76ers_LeBron James|Out|2026-12-22": "2026-12-22T22:36:48.671474+00:00",
     "INJ|phoenix suns_Dillon Brooks|Out|2026-12-20": "2026-12-20T20:47:35.085624+00:00",
     "INJ|phoenix suns_Dillon Brooks|Out|2026-12-21": "2026-12-21T20:36:06.678619+00:00",
+    "INJ|phoenix suns_Dillon Brooks|Out|2026-12-23": "2026-12-23T00:50:49.066003+00:00",
     "INJ|portland trail blazers_Ja Morant|Out|2026-12-22": "2026-12-22T02:47:47.545294+00:00",
     "INJ|san antonio spurs_Dylan Harper|Out|2026-12-16": "2026-12-16T01:03:50.913556+00:00",
     "INJ|san antonio spurs_Luke Kornet|Out|2026-12-16": "2026-12-16T20:36:14.547778+00:00",
     "INJ|san antonio spurs_Tobias Harris|Out|2026-12-16": "2026-12-16T20:36:16.363370+00:00",
     "INJ|toronto raptors_Jakob Poeltl|Out|2026-12-20": "2026-12-20T20:47:36.849814+00:00",
+    "INJ|toronto raptors_Jakob Poeltl|Out|2026-12-23": "2026-12-23T00:50:50.693559+00:00",
     "INJ|toronto raptors_Scottie Barnes|Out|2026-12-17": "2026-12-17T22:30:39.478442+00:00",
     "INJ|toronto raptors_Scottie Barnes|Out|2026-12-19": "2026-12-19T22:26:09.783982+00:00",
     "INJ|washington wizards_Tre Johnson|Out|2026-12-20": "2026-12-20T20:47:38.505706+00:00",
@@ -576,6 +721,7 @@
     "MODEL|3696f180e157affafd42bcf81e2e1f5f|totals@2.5": "2026-12-18T00:49:16.531801+00:00",
     "MODEL|4e063d889e9d5d8bc623315204500961|h2h": "2026-12-16T16:34:01.865150+00:00",
     "MODEL|4f187b95a94aa710c1110225c05a7313|totals@2.5": "2026-12-17T16:37:41.317116+00:00",
+    "MODEL|579feb8412bfc62b1689f8f81b86796d|h2h": "2026-12-23T00:50:58.567455+00:00",
     "MODEL|609b2e14389497dc5d19d823b8afba64|totals@2.5": "2026-12-17T00:51:11.481833+00:00",
     "MODEL|66284619d2539becc21eabc92bcfdc67|h2h": "2026-12-16T16:34:07.243498+00:00",
     "MODEL|6fd275fee7cbf5509870e05b57267375|h2h": "2026-12-19T16:31:09.025477+00:00",
@@ -602,6 +748,7 @@
     "MODEL|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h": "2026-12-22T16:44:44.247755+00:00",
     "MODEL|eda6e3b9d9b1bbf5672382761b9196bf|h2h": "2026-12-19T16:31:12.786628+00:00",
     "MODEL|ee0009f28c6f14f1b2a19ced97417757|totals@3.0": "2026-12-19T08:35:47.662067+00:00",
+    "MODEL|f280078e36ae003a2ac61fc8b38f3855|h2h": "2026-12-23T00:51:00.197975+00:00",
     "MODEL|f5e520d67f4c776f3b24ba967e835d4c|totals@3.0": "2026-12-16T16:34:10.718445+00:00",
     "MODEL|f8ea204f50d5bb3fef7bea4eed6acd37|h2h": "2026-12-21T16:43:07.482079+00:00",
     "MODEL|fc1961ecd80ca6764043b43bd20d2888|h2h": "2026-12-20T08:38:50.289117+00:00",
@@ -610,46 +757,13 @@
     "STEAM|0f149fbe9cee55717a879f879613bbc2|h2h|Indiana Pacers": "2026-12-21T01:12:37.442039+00:00",
     "STEAM|28bfbdee12aebdbb2d7447d3b355f1ef|h2h|Rayo Vallecano": "2026-12-20T08:38:48.110756+00:00",
     "STEAM|4e063d889e9d5d8bc623315204500961|h2h|Sevilla": "2026-12-19T08:35:49.597684+00:00",
+    "STEAM|579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks": "2026-12-23T00:50:56.933770+00:00",
     "STEAM|97932228df42d4a81f22f3863058756c|h2h|RB Leipzig": "2026-12-19T00:48:26.924144+00:00",
     "STEAM|a59c135ff20f24b122d68dc19653f8b5|h2h|Lazio": "2026-12-18T00:49:06.020755+00:00",
-    "STEAM|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5|Under": "2026-12-19T08:36:02.721281+00:00"
+    "STEAM|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5|Under": "2026-12-19T08:36:02.721281+00:00",
+    "STEAM|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Detroit Pistons": "2026-12-23T00:50:53.603098+00:00"
   },
   "sharp_history": {
-    "005d267794d4bac59dfb8b4e7231c828|h2h|Borussia Monchengladbach": {
-      "last_prob": 0.3130584787051055,
-      "open_prob": 0.3044897394734106,
-      "ts": "2026-12-20T00:42:37.483692+00:00"
-    },
-    "005d267794d4bac59dfb8b4e7231c828|h2h|Draw": {
-      "last_prob": 0.25098153228276904,
-      "open_prob": 0.24335440432881575,
-      "ts": "2026-12-20T00:42:37.483697+00:00"
-    },
-    "005d267794d4bac59dfb8b4e7231c828|h2h|FC Schalke 04": {
-      "last_prob": 0.43595998901212557,
-      "open_prob": 0.45215585619777365,
-      "ts": "2026-12-20T00:42:37.483695+00:00"
-    },
-    "005d267794d4bac59dfb8b4e7231c828|totals@2.5|Over": {
-      "last_prob": 0.6008609609640518,
-      "open_prob": 0.6008609609640518,
-      "ts": "2026-12-20T00:42:37.584838+00:00"
-    },
-    "005d267794d4bac59dfb8b4e7231c828|totals@2.5|Under": {
-      "last_prob": 0.3991390390359482,
-      "open_prob": 0.3991390390359482,
-      "ts": "2026-12-20T00:42:37.584842+00:00"
-    },
-    "005d267794d4bac59dfb8b4e7231c828|totals@3.0|Over": {
-      "last_prob": 0.4825607364992273,
-      "open_prob": 0.49062085815062206,
-      "ts": "2026-12-20T00:42:37.584190+00:00"
-    },
-    "005d267794d4bac59dfb8b4e7231c828|totals@3.0|Under": {
-      "last_prob": 0.5174392635007726,
-      "open_prob": 0.5093791418493779,
-      "ts": "2026-12-20T00:42:37.584196+00:00"
-    },
     "0f149fbe9cee55717a879f879613bbc2|h2h|Indiana Pacers": {
       "last_prob": 0.6449883953424329,
       "open_prob": 0.6145878003417744,
@@ -680,30 +794,25 @@
       "open_prob": 0.5,
       "ts": "2026-12-20T16:51:12.854295+00:00"
     },
-    "132facbf6ef2a7f8791d6a0b23353b2e|h2h|Besiktas JK": {
-      "last_prob": 0.7181147667844077,
-      "open_prob": 0.7083927633421053,
-      "ts": "2026-12-20T00:42:37.217382+00:00"
+    "1331ce0cfba4f97459eee111124cdf66|h2h|Denver Nuggets": {
+      "last_prob": 0.37660678562750816,
+      "open_prob": 0.37660678562750816,
+      "ts": "2026-12-23T00:51:00.200534+00:00"
     },
-    "132facbf6ef2a7f8791d6a0b23353b2e|h2h|Draw": {
-      "last_prob": 0.1588408457463424,
-      "open_prob": 0.16188735773045188,
-      "ts": "2026-12-20T00:42:37.217387+00:00"
+    "1331ce0cfba4f97459eee111124cdf66|h2h|Los Angeles Lakers": {
+      "last_prob": 0.6233932143724918,
+      "open_prob": 0.6233932143724918,
+      "ts": "2026-12-23T00:51:00.200537+00:00"
     },
-    "132facbf6ef2a7f8791d6a0b23353b2e|h2h|\u00c7aykur Rizespor": {
-      "last_prob": 0.12304438746924998,
-      "open_prob": 0.1297198789274429,
-      "ts": "2026-12-20T00:42:37.217385+00:00"
+    "1331ce0cfba4f97459eee111124cdf66|totals@235.5|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-23T00:50:51.877706+00:00"
     },
-    "14c4687a6704cdfd2e1fbec6e1830d9d|totals@2.5|Over": {
-      "last_prob": 0.5066977858346436,
-      "open_prob": 0.49062085815062206,
-      "ts": "2026-12-20T00:42:36.970541+00:00"
-    },
-    "14c4687a6704cdfd2e1fbec6e1830d9d|totals@2.5|Under": {
-      "last_prob": 0.49330221416535636,
-      "open_prob": 0.5093791418493779,
-      "ts": "2026-12-20T00:42:36.970546+00:00"
+    "1331ce0cfba4f97459eee111124cdf66|totals@235.5|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-23T00:50:51.877709+00:00"
     },
     "1e66036661055475504803371bc82ec3|h2h|Chicago Bulls": {
       "last_prob": 0.2859834611150346,
@@ -810,31 +919,6 @@
       "open_prob": 0.4269690430373632,
       "ts": "2026-12-20T08:38:48.297137+00:00"
     },
-    "2e239394231e332cde58e71075761dab|h2h|Draw": {
-      "last_prob": 0.2143402785561627,
-      "open_prob": 0.2117767729485753,
-      "ts": "2026-12-20T00:42:37.482816+00:00"
-    },
-    "2e239394231e332cde58e71075761dab|h2h|TSG Hoffenheim": {
-      "last_prob": 0.538624566267114,
-      "open_prob": 0.5420922544686243,
-      "ts": "2026-12-20T00:42:37.482804+00:00"
-    },
-    "2e239394231e332cde58e71075761dab|h2h|Union Berlin": {
-      "last_prob": 0.24703515517672334,
-      "open_prob": 0.2461309725828004,
-      "ts": "2026-12-20T00:42:37.482809+00:00"
-    },
-    "2e239394231e332cde58e71075761dab|totals@3.5|Over": {
-      "last_prob": 0.44235993097672066,
-      "open_prob": 0.440664895564496,
-      "ts": "2026-12-20T00:42:37.583109+00:00"
-    },
-    "2e239394231e332cde58e71075761dab|totals@3.5|Under": {
-      "last_prob": 0.5576400690232793,
-      "open_prob": 0.559335104435504,
-      "ts": "2026-12-20T00:42:37.583113+00:00"
-    },
     "31348cffd76312794d62f735906f8617|h2h|Draw": {
       "last_prob": 0.17543897661440144,
       "open_prob": 0.20070177387852386,
@@ -850,15 +934,25 @@
       "open_prob": 0.12560562151387497,
       "ts": "2026-12-21T16:43:07.788453+00:00"
     },
-    "3696f180e157affafd42bcf81e2e1f5f|totals@2.5|Over": {
-      "last_prob": 0.5,
-      "open_prob": 0.5237490427138205,
-      "ts": "2026-12-20T00:42:37.020721+00:00"
+    "338167cb668384462a7a143b13009b8f|h2h|Charlotte Hornets": {
+      "last_prob": 0.4100099540025947,
+      "open_prob": 0.4100099540025947,
+      "ts": "2026-12-23T00:50:58.567771+00:00"
     },
-    "3696f180e157affafd42bcf81e2e1f5f|totals@2.5|Under": {
-      "last_prob": 0.5,
-      "open_prob": 0.4762509572861796,
-      "ts": "2026-12-20T00:42:37.020725+00:00"
+    "338167cb668384462a7a143b13009b8f|h2h|Orlando Magic": {
+      "last_prob": 0.5899900459974052,
+      "open_prob": 0.5899900459974052,
+      "ts": "2026-12-23T00:50:58.567776+00:00"
+    },
+    "338167cb668384462a7a143b13009b8f|totals@206.5|Over": {
+      "last_prob": 0.5006986901376165,
+      "open_prob": 0.5006986901376165,
+      "ts": "2026-12-23T00:50:51.877147+00:00"
+    },
+    "338167cb668384462a7a143b13009b8f|totals@206.5|Under": {
+      "last_prob": 0.4993013098623836,
+      "open_prob": 0.4993013098623836,
+      "ts": "2026-12-23T00:50:51.877150+00:00"
     },
     "483be8704eeb3002663fd426b539bc84|h2h|Indiana Pacers": {
       "last_prob": 0.22162205288241862,
@@ -986,14 +1080,24 @@
       "ts": "2026-12-20T16:51:14.744252+00:00"
     },
     "579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks": {
-      "last_prob": 0.428856103271897,
+      "last_prob": 0.5892836315601652,
       "open_prob": 0.4038604233480389,
-      "ts": "2026-12-22T16:44:44.248101+00:00"
+      "ts": "2026-12-23T00:50:55.307548+00:00"
     },
     "579feb8412bfc62b1689f8f81b86796d|h2h|Golden State Warriors": {
-      "last_prob": 0.5711438967281031,
+      "last_prob": 0.4107163684398349,
       "open_prob": 0.596139576651961,
-      "ts": "2026-12-22T16:44:44.248104+00:00"
+      "ts": "2026-12-23T00:50:56.933944+00:00"
+    },
+    "579feb8412bfc62b1689f8f81b86796d|totals@221.5|Over": {
+      "last_prob": 0.5040180313751812,
+      "open_prob": 0.5040180313751812,
+      "ts": "2026-12-23T00:50:51.877061+00:00"
+    },
+    "579feb8412bfc62b1689f8f81b86796d|totals@221.5|Under": {
+      "last_prob": 0.4959819686248189,
+      "open_prob": 0.4959819686248189,
+      "ts": "2026-12-23T00:50:51.877064+00:00"
     },
     "579feb8412bfc62b1689f8f81b86796d|totals@226.5|Over": {
       "last_prob": 0.5221100549556397,
@@ -1125,20 +1229,25 @@
       "open_prob": 0.8811460732429994,
       "ts": "2026-12-20T16:51:10.946765+00:00"
     },
-    "6fdd4538821eefca9fd66cd4626e5a69|h2h|Draw": {
-      "last_prob": 0.2866659622082821,
-      "open_prob": 0.28765262052280544,
-      "ts": "2026-12-20T00:42:37.151350+00:00"
+    "69f628aec5d6e8c8d01f3ed078188c6e|h2h|Boston Celtics": {
+      "last_prob": 0.8005421669872397,
+      "open_prob": 0.8005421669872397,
+      "ts": "2026-12-23T00:50:58.568362+00:00"
     },
-    "6fdd4538821eefca9fd66cd4626e5a69|h2h|Genclerbirligi SK": {
-      "last_prob": 0.3559939865801853,
-      "open_prob": 0.3492646512436736,
-      "ts": "2026-12-20T00:42:37.151342+00:00"
+    "69f628aec5d6e8c8d01f3ed078188c6e|h2h|Portland Trail Blazers": {
+      "last_prob": 0.1994578330127603,
+      "open_prob": 0.1994578330127603,
+      "ts": "2026-12-23T00:50:58.568366+00:00"
     },
-    "6fdd4538821eefca9fd66cd4626e5a69|h2h|\u00c7orum FK": {
-      "last_prob": 0.3573400512115328,
-      "open_prob": 0.36308272823352084,
-      "ts": "2026-12-20T00:42:37.151347+00:00"
+    "69f628aec5d6e8c8d01f3ed078188c6e|totals@217.5|Over": {
+      "last_prob": 0.5221100549556397,
+      "open_prob": 0.5221100549556397,
+      "ts": "2026-12-23T00:50:51.877257+00:00"
+    },
+    "69f628aec5d6e8c8d01f3ed078188c6e|totals@217.5|Under": {
+      "last_prob": 0.4778899450443604,
+      "open_prob": 0.4778899450443604,
+      "ts": "2026-12-23T00:50:51.877260+00:00"
     },
     "70331a1e2004af674f62c3517c3839c5|h2h|Benfica": {
       "last_prob": 0.9075867921340215,
@@ -1209,16 +1318,6 @@
       "last_prob": 0.4709599856227638,
       "open_prob": 0.4709599856227638,
       "ts": "2026-12-21T16:43:05.311145+00:00"
-    },
-    "8da3d43eeaf0f9bfd42607bad6dd5899|totals@232.5|Over": {
-      "last_prob": 0.5026958895711158,
-      "open_prob": 0.5026958895711158,
-      "ts": "2026-12-20T00:42:37.335477+00:00"
-    },
-    "8da3d43eeaf0f9bfd42607bad6dd5899|totals@232.5|Under": {
-      "last_prob": 0.4973041104288842,
-      "open_prob": 0.4973041104288842,
-      "ts": "2026-12-20T00:42:37.335483+00:00"
     },
     "9536629c7d2edf902f2dd7eac0729c35|h2h|Denver Nuggets": {
       "last_prob": 0.7960678902207654,
@@ -1300,6 +1399,26 @@
       "open_prob": 0.6592564062622727,
       "ts": "2026-12-21T08:55:06.344070+00:00"
     },
+    "a215e7359254ae74596ad8c6867202ab|h2h|Milwaukee Bucks": {
+      "last_prob": 0.19834388258003496,
+      "open_prob": 0.19834388258003496,
+      "ts": "2026-12-23T00:51:00.198342+00:00"
+    },
+    "a215e7359254ae74596ad8c6867202ab|h2h|Minnesota Timberwolves": {
+      "last_prob": 0.8016561174199649,
+      "open_prob": 0.8016561174199649,
+      "ts": "2026-12-23T00:51:00.198346+00:00"
+    },
+    "a215e7359254ae74596ad8c6867202ab|totals@229.5|Over": {
+      "last_prob": 0.5221100549556397,
+      "open_prob": 0.5221100549556397,
+      "ts": "2026-12-23T00:50:51.877555+00:00"
+    },
+    "a215e7359254ae74596ad8c6867202ab|totals@229.5|Under": {
+      "last_prob": 0.4778899450443604,
+      "open_prob": 0.4778899450443604,
+      "ts": "2026-12-23T00:50:51.877557+00:00"
+    },
     "a93e4f2c350026246c0a25c01fc0ee76|h2h|Acad\u00e9mico de Viseu": {
       "last_prob": 0.12663492273285665,
       "open_prob": 0.11222819264659588,
@@ -1314,6 +1433,26 @@
       "last_prob": 0.19012038727312758,
       "open_prob": 0.1904712981001176,
       "ts": "2026-12-22T16:44:41.682332+00:00"
+    },
+    "affeb76a197c29ca2f630ff87615cc1b|h2h|Chicago Bulls": {
+      "last_prob": 0.2381194853728147,
+      "open_prob": 0.2381194853728147,
+      "ts": "2026-12-23T00:50:58.571365+00:00"
+    },
+    "affeb76a197c29ca2f630ff87615cc1b|h2h|Miami Heat": {
+      "last_prob": 0.7618805146271853,
+      "open_prob": 0.7618805146271853,
+      "ts": "2026-12-23T00:50:58.571367+00:00"
+    },
+    "affeb76a197c29ca2f630ff87615cc1b|totals@236.5|Over": {
+      "last_prob": 0.4986072389342092,
+      "open_prob": 0.4986072389342092,
+      "ts": "2026-12-23T00:50:51.877405+00:00"
+    },
+    "affeb76a197c29ca2f630ff87615cc1b|totals@236.5|Under": {
+      "last_prob": 0.5013927610657908,
+      "open_prob": 0.5013927610657908,
+      "ts": "2026-12-23T00:50:51.877408+00:00"
     },
     "b1721a91fff98ad0e9ea93c9efdff72e|h2h|Golden State Warriors": {
       "last_prob": 0.6488292847866596,
@@ -1334,6 +1473,26 @@
       "last_prob": 0.5,
       "open_prob": 0.5,
       "ts": "2026-12-20T16:51:12.854215+00:00"
+    },
+    "b1e9a52f3e419403923222a22a6927ad|h2h|Brooklyn Nets": {
+      "last_prob": 0.16390262503521794,
+      "open_prob": 0.16390262503521794,
+      "ts": "2026-12-23T00:50:58.569949+00:00"
+    },
+    "b1e9a52f3e419403923222a22a6927ad|h2h|San Antonio Spurs": {
+      "last_prob": 0.836097374964782,
+      "open_prob": 0.836097374964782,
+      "ts": "2026-12-23T00:50:58.569952+00:00"
+    },
+    "b1e9a52f3e419403923222a22a6927ad|totals@217.5|Over": {
+      "last_prob": 0.4778899450443604,
+      "open_prob": 0.4778899450443604,
+      "ts": "2026-12-23T00:50:51.877334+00:00"
+    },
+    "b1e9a52f3e419403923222a22a6927ad|totals@217.5|Under": {
+      "last_prob": 0.5221100549556397,
+      "open_prob": 0.5221100549556397,
+      "ts": "2026-12-23T00:50:51.877337+00:00"
     },
     "b6dbc24afd9de9febdc6ca54794f18b1|h2h|Houston Rockets": {
       "last_prob": 0.7161991344525939,
@@ -1414,21 +1573,6 @@
       "last_prob": 0.48728606314934425,
       "open_prob": 0.48728606314934425,
       "ts": "2026-12-21T08:55:06.274759+00:00"
-    },
-    "cfdbc40962627b9044756e16a0cc7bb0|h2h|Draw": {
-      "last_prob": 0.2590036731067734,
-      "open_prob": 0.2521772604849484,
-      "ts": "2026-12-20T00:42:37.216400+00:00"
-    },
-    "cfdbc40962627b9044756e16a0cc7bb0|h2h|Gazi\u015fehir Gaziantep": {
-      "last_prob": 0.2561166603356187,
-      "open_prob": 0.2711668383691812,
-      "ts": "2026-12-20T00:42:37.216395+00:00"
-    },
-    "cfdbc40962627b9044756e16a0cc7bb0|h2h|Samsunspor": {
-      "last_prob": 0.4848796665576079,
-      "open_prob": 0.4766559011458705,
-      "ts": "2026-12-20T00:42:37.216398+00:00"
     },
     "d21907eacb8c50d2d52ce084bc76c9e6|h2h|Toronto Raptors": {
       "last_prob": 0.4854387786878815,
@@ -1540,16 +1684,6 @@
       "open_prob": 0.5146177711287624,
       "ts": "2026-12-21T08:55:06.274539+00:00"
     },
-    "e00b62b544ba4129ded230c9b0070d16|totals@2.5|Over": {
-      "last_prob": 0.4495053802699167,
-      "open_prob": 0.4495053802699167,
-      "ts": "2026-12-20T00:42:37.020146+00:00"
-    },
-    "e00b62b544ba4129ded230c9b0070d16|totals@2.5|Under": {
-      "last_prob": 0.5504946197300833,
-      "open_prob": 0.5504946197300833,
-      "ts": "2026-12-20T00:42:37.020153+00:00"
-    },
     "e37452b3e3fadd50727efd890672c99b|h2h|Draw": {
       "last_prob": 0.3027555214065999,
       "open_prob": 0.3078190001270332,
@@ -1631,24 +1765,44 @@
       "ts": "2026-12-20T08:38:55.777571+00:00"
     },
     "e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Detroit Pistons": {
-      "last_prob": 0.4709599856227638,
+      "last_prob": 0.5091429191670286,
       "open_prob": 0.4455905224724198,
-      "ts": "2026-12-22T16:44:42.209913+00:00"
+      "ts": "2026-12-23T00:50:51.983265+00:00"
     },
     "e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Oklahoma City Thunder": {
-      "last_prob": 0.5290400143772362,
+      "last_prob": 0.4908570808329715,
       "open_prob": 0.5544094775275803,
-      "ts": "2026-12-22T16:44:42.209917+00:00"
+      "ts": "2026-12-23T00:50:53.603313+00:00"
+    },
+    "e7cb4b3b5396a6dc9d3a7a3507fde0c9|totals@217.5|Over": {
+      "last_prob": 0.5085289669695292,
+      "open_prob": 0.5085289669695292,
+      "ts": "2026-12-23T00:50:51.876961+00:00"
+    },
+    "e7cb4b3b5396a6dc9d3a7a3507fde0c9|totals@217.5|Under": {
+      "last_prob": 0.49147103303047085,
+      "open_prob": 0.49147103303047085,
+      "ts": "2026-12-23T00:50:51.876964+00:00"
+    },
+    "e7cb4b3b5396a6dc9d3a7a3507fde0c9|totals@218.0|Over": {
+      "last_prob": 0.4879372574725241,
+      "open_prob": 0.4879372574725241,
+      "ts": "2026-12-23T00:50:51.876902+00:00"
+    },
+    "e7cb4b3b5396a6dc9d3a7a3507fde0c9|totals@218.0|Under": {
+      "last_prob": 0.512062742527476,
+      "open_prob": 0.512062742527476,
+      "ts": "2026-12-23T00:50:51.876905+00:00"
     },
     "e7cb4b3b5396a6dc9d3a7a3507fde0c9|totals@218.5|Over": {
-      "last_prob": 0.5228325566005187,
+      "last_prob": 0.5,
       "open_prob": 0.514941563825777,
-      "ts": "2026-12-22T16:44:42.014578+00:00"
+      "ts": "2026-12-23T00:50:51.876833+00:00"
     },
     "e7cb4b3b5396a6dc9d3a7a3507fde0c9|totals@218.5|Under": {
-      "last_prob": 0.4771674433994812,
+      "last_prob": 0.5,
       "open_prob": 0.485058436174223,
-      "ts": "2026-12-22T16:44:42.014581+00:00"
+      "ts": "2026-12-23T00:50:51.876838+00:00"
     },
     "e7cb4b3b5396a6dc9d3a7a3507fde0c9|totals@219.5|Over": {
       "last_prob": 0.48606671634933774,
@@ -1659,6 +1813,26 @@
       "last_prob": 0.5139332836506623,
       "open_prob": 0.5139332836506623,
       "ts": "2026-12-22T16:44:42.014540+00:00"
+    },
+    "e98182283bdfd957bebeb75f998a8bd0|h2h|Indiana Pacers": {
+      "last_prob": 0.4289016551003195,
+      "open_prob": 0.4289016551003195,
+      "ts": "2026-12-23T00:51:00.199594+00:00"
+    },
+    "e98182283bdfd957bebeb75f998a8bd0|h2h|Phoenix Suns": {
+      "last_prob": 0.5710983448996805,
+      "open_prob": 0.5710983448996805,
+      "ts": "2026-12-23T00:51:00.199597+00:00"
+    },
+    "e98182283bdfd957bebeb75f998a8bd0|totals@224.5|Over": {
+      "last_prob": 0.508415424602046,
+      "open_prob": 0.508415424602046,
+      "ts": "2026-12-23T00:50:51.877630+00:00"
+    },
+    "e98182283bdfd957bebeb75f998a8bd0|totals@224.5|Under": {
+      "last_prob": 0.491584575397954,
+      "open_prob": 0.491584575397954,
+      "ts": "2026-12-23T00:50:51.877633+00:00"
     },
     "ed4c5282f50add2243a234ceedcd6f90|h2h|Milwaukee Bucks": {
       "last_prob": 0.16025247655554678,
@@ -1690,40 +1864,25 @@
       "open_prob": 0.5,
       "ts": "2026-12-21T08:55:06.275103+00:00"
     },
-    "eda6e3b9d9b1bbf5672382761b9196bf|totals@227.5|Over": {
-      "last_prob": 0.5,
-      "open_prob": 0.5,
-      "ts": "2026-12-20T00:42:37.335307+00:00"
+    "f280078e36ae003a2ac61fc8b38f3855|h2h|Houston Rockets": {
+      "last_prob": 0.6478008163415974,
+      "open_prob": 0.6478008163415974,
+      "ts": "2026-12-23T00:50:58.572024+00:00"
     },
-    "eda6e3b9d9b1bbf5672382761b9196bf|totals@227.5|Under": {
-      "last_prob": 0.5,
-      "open_prob": 0.5,
-      "ts": "2026-12-20T00:42:37.335314+00:00"
+    "f280078e36ae003a2ac61fc8b38f3855|h2h|Philadelphia 76ers": {
+      "last_prob": 0.35219918365840275,
+      "open_prob": 0.35219918365840275,
+      "ts": "2026-12-23T00:50:58.572027+00:00"
     },
-    "ee0009f28c6f14f1b2a19ced97417757|h2h|Draw": {
-      "last_prob": 0.25920195960240505,
-      "open_prob": 0.2484789132834192,
-      "ts": "2026-12-20T00:42:37.444719+00:00"
+    "f280078e36ae003a2ac61fc8b38f3855|totals@224.5|Over": {
+      "last_prob": 0.5100193074118986,
+      "open_prob": 0.5100193074118986,
+      "ts": "2026-12-23T00:50:51.877483+00:00"
     },
-    "ee0009f28c6f14f1b2a19ced97417757|h2h|SC Freiburg": {
-      "last_prob": 0.48231362053059573,
-      "open_prob": 0.5050174328548476,
-      "ts": "2026-12-20T00:42:37.444711+00:00"
-    },
-    "ee0009f28c6f14f1b2a19ced97417757|h2h|VfB Stuttgart": {
-      "last_prob": 0.2584844198669991,
-      "open_prob": 0.24650365386173334,
-      "ts": "2026-12-20T00:42:37.444715+00:00"
-    },
-    "ee0009f28c6f14f1b2a19ced97417757|totals@3.0|Over": {
-      "last_prob": 0.4879372574725241,
-      "open_prob": 0.4852507665288856,
-      "ts": "2026-12-20T00:42:37.582443+00:00"
-    },
-    "ee0009f28c6f14f1b2a19ced97417757|totals@3.0|Under": {
-      "last_prob": 0.512062742527476,
-      "open_prob": 0.5147492334711145,
-      "ts": "2026-12-20T00:42:37.582448+00:00"
+    "f280078e36ae003a2ac61fc8b38f3855|totals@224.5|Under": {
+      "last_prob": 0.48998069258810145,
+      "open_prob": 0.48998069258810145,
+      "ts": "2026-12-23T00:50:51.877486+00:00"
     },
     "f39ad3b2d7ee539f8c661ce41b931a29|h2h|Deportivo La Coru\u00f1a": {
       "last_prob": 0.06341230714402103,
