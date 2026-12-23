@@ -105,3 +105,8 @@ STEAM|579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks,2026-12-23 00:50,SHA
 MODEL|579feb8412bfc62b1689f8f81b86796d|h2h,2026-12-23 00:50,STAT_MODEL,NBA Basketball,Golden State Warriors vs Dallas Mavericks,"Dec 23, 2026 — 03:40 UTC",Match Winner,Golden State Warriors@2.37,2.37,25.11,1.0,-2.67,LOSS,-1.0
 MODEL|f280078e36ae003a2ac61fc8b38f3855|h2h,2026-12-23 00:51,STAT_MODEL,NBA Basketball,Philadelphia 76ers vs Houston Rockets,"Dec 24, 2026 — 00:40 UTC",Match Winner,Houston Rockets@1.5,1.5,12.01,1.0,,PENDING,0.0
 MODEL|869555c0d043b4f1e82dd6bba2a02ee4|h2h,2026-12-23 08:50,STAT_MODEL,NBA Basketball,Los Angeles Clippers vs Golden State Warriors,"Dec 24, 2026 — 03:40 UTC",Match Winner,Golden State Warriors@1.59,1.59,7.5,1.0,,PENDING,0.0
+EV|9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h,2026-12-23 16:44,VALUE_EV,English Premier League,Aston Villa vs Leeds United,"Dec 26, 2026 — 12:30 UTC",Match Winner,Aston Villa@2.31,2.31,2.13,0.25,,PENDING,0.0
+EV|a9308d139486c3c9767c76add61aada4|h2h,2026-12-23 16:44,VALUE_EV,English Premier League,Ipswich Town vs Brentford,"Dec 26, 2026 — 15:00 UTC",Match Winner,Brentford@1.77,1.77,2.21,0.36,,PENDING,0.0
+MODEL|9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5,2026-12-23 16:44,STAT_MODEL,English Premier League,Aston Villa vs Leeds United,"Dec 26, 2026 — 12:30 UTC",Over/Under,Under@1.99,1.99,16.92,1.0,,PENDING,0.0
+MODEL|a9308d139486c3c9767c76add61aada4|totals@2.5,2026-12-23 16:44,STAT_MODEL,English Premier League,Ipswich Town vs Brentford,"Dec 26, 2026 — 15:00 UTC",Over/Under,Over@1.68,1.68,12.98,1.0,,PENDING,0.0
+MODEL|7064340b123ba9c9621fc6e531258efa|totals@2.5,2026-12-23 16:44,STAT_MODEL,English Premier League,Everton vs Sunderland,"Dec 26, 2026 — 15:00 UTC",Over/Under,Under@1.81,1.81,13.18,1.0,,PENDING,0.0
