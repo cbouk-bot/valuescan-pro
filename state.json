@@ -52,22 +52,6 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "27f9cdb61e3a6efa81053e42f017fbf4": {
-      "away_team": "Detroit Pistons",
-      "cached_at": "2026-12-23T16:44:11.959939+00:00",
-      "commence_time": "2026-12-24T00:10:00Z",
-      "h2h_best_odds": {
-        "Atlanta Hawks": 1.75,
-        "Detroit Pistons": 2.19
-      },
-      "h2h_true_probs": {
-        "Atlanta Hawks": 0.5581608177512293,
-        "Detroit Pistons": 0.4418391822487707
-      },
-      "home_team": "Atlanta Hawks",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "2b7218aa25cf98318a40e6f2469a5c5d": {
       "away_team": "Oklahoma City Thunder",
       "cached_at": "2026-12-24T16:43:06.080336+00:00",
@@ -97,22 +81,6 @@
         "Oklahoma City Thunder": 0.5628621958002417
       },
       "home_team": "New Orleans Pelicans",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "338167cb668384462a7a143b13009b8f": {
-      "away_team": "Charlotte Hornets",
-      "cached_at": "2026-12-23T16:44:12.035719+00:00",
-      "commence_time": "2026-12-24T00:10:00Z",
-      "h2h_best_odds": {
-        "Charlotte Hornets": 2.42,
-        "Orlando Magic": 1.64
-      },
-      "h2h_true_probs": {
-        "Charlotte Hornets": 0.4014615959459308,
-        "Orlando Magic": 0.5985384040540693
-      },
-      "home_team": "Orlando Magic",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
@@ -169,22 +137,6 @@
       "home_team": "Hull City",
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
-    },
-    "69f628aec5d6e8c8d01f3ed078188c6e": {
-      "away_team": "Portland Trail Blazers",
-      "cached_at": "2026-12-23T16:44:12.036358+00:00",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "h2h_best_odds": {
-        "Boston Celtics": 1.24,
-        "Portland Trail Blazers": 4.72
-      },
-      "h2h_true_probs": {
-        "Boston Celtics": 0.8089059726600015,
-        "Portland Trail Blazers": 0.19109402733999845
-      },
-      "home_team": "Boston Celtics",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
     },
     "7064340b123ba9c9621fc6e531258efa": {
       "away_team": "Sunderland",
@@ -320,38 +272,6 @@
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
     },
-    "affeb76a197c29ca2f630ff87615cc1b": {
-      "away_team": "Chicago Bulls",
-      "cached_at": "2026-12-23T16:44:12.038274+00:00",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "h2h_best_odds": {
-        "Chicago Bulls": 3.99,
-        "Miami Heat": 1.3
-      },
-      "h2h_true_probs": {
-        "Chicago Bulls": 0.24231602973087468,
-        "Miami Heat": 0.7576839702691253
-      },
-      "home_team": "Miami Heat",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "b1e9a52f3e419403923222a22a6927ad": {
-      "away_team": "San Antonio Spurs",
-      "cached_at": "2026-12-23T16:44:12.037378+00:00",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "h2h_best_odds": {
-        "Brooklyn Nets": 5.69,
-        "San Antonio Spurs": 1.2
-      },
-      "h2h_true_probs": {
-        "Brooklyn Nets": 0.1772136275087809,
-        "San Antonio Spurs": 0.8227863724912191
-      },
-      "home_team": "Brooklyn Nets",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "d60e7fc0690e4dff121a086395e24de4": {
       "away_team": "Miami Heat",
       "cached_at": "2026-12-24T16:43:04.279908+00:00",
@@ -435,54 +355,6 @@
       "home_team": "Newcastle United",
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
-    },
-    "eb98535bebbe883e46240dc1f45a5edb": {
-      "away_team": "Cleveland Cavaliers",
-      "cached_at": "2026-12-23T16:44:12.036073+00:00",
-      "commence_time": "2026-12-24T00:10:00Z",
-      "h2h_best_odds": {
-        "Cleveland Cavaliers": 1.37,
-        "Washington Wizards": 3.5
-      },
-      "h2h_true_probs": {
-        "Cleveland Cavaliers": 0.7183641578771954,
-        "Washington Wizards": 0.2816358421228046
-      },
-      "home_team": "Washington Wizards",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "f1da6293477b9faa2c3a31ffa5fbf3f4": {
-      "away_team": "Utah Jazz",
-      "cached_at": "2026-12-23T16:44:12.039773+00:00",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "h2h_best_odds": {
-        "New York Knicks": 1.42,
-        "Utah Jazz": 3.15
-      },
-      "h2h_true_probs": {
-        "New York Knicks": 0.6998497916023823,
-        "Utah Jazz": 0.30015020839761786
-      },
-      "home_team": "New York Knicks",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "f280078e36ae003a2ac61fc8b38f3855": {
-      "away_team": "Houston Rockets",
-      "cached_at": "2026-12-23T16:44:12.038746+00:00",
-      "commence_time": "2026-12-24T00:40:00Z",
-      "h2h_best_odds": {
-        "Houston Rockets": 1.49,
-        "Philadelphia 76ers": 2.85
-      },
-      "h2h_true_probs": {
-        "Houston Rockets": 0.663938407855531,
-        "Philadelphia 76ers": 0.33606159214446907
-      },
-      "home_team": "Philadelphia 76ers",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
     },
     "f566c9b3cf70295263ff224411c34bfb": {
       "away_team": "Toronto Raptors",
@@ -1070,9 +942,7 @@
     "INJ|chicago bulls_Noa Essengue|Out|2026-12-20": "2026-12-20T00:42:29.923123+00:00",
     "INJ|cleveland cavaliers_Jaylon Tyson|Out|2026-12-23": "2026-12-23T18:44:29.180878+00:00",
     "INJ|cleveland cavaliers_Peyton Watson|Out|2026-12-22": "2026-12-22T00:50:34.428357+00:00",
-    "INJ|dallas mavericks_Jett Howard|Out|2026-12-17": "2026-12-17T18:38:31.207603+00:00",
     "INJ|dallas mavericks_Jett Howard|Out|2026-12-19": "2026-12-19T00:48:15.612881+00:00",
-    "INJ|dallas mavericks_Kyrie Irving|Out|2026-12-17": "2026-12-17T18:38:32.958304+00:00",
     "INJ|dallas mavericks_Kyrie Irving|Out|2026-12-21": "2026-12-21T18:41:36.678803+00:00",
     "INJ|dallas mavericks_Tobi Lawal|Out|2026-12-18": "2026-12-18T00:48:55.982925+00:00",
     "INJ|denver nuggets_Derrick Jones Jr.|Out|2026-12-17": "2026-12-17T20:33:16.877979+00:00",
@@ -1093,7 +963,6 @@
     "INJ|houston rockets_Steven Adams|Out|2026-12-20": "2026-12-20T00:42:33.526596+00:00",
     "INJ|indiana pacers_Braden Smith|Out|2026-12-21": "2026-12-21T04:55:36.888710+00:00",
     "INJ|indiana pacers_T.J. McConnell|Out|2026-12-22": "2026-12-22T02:47:45.931229+00:00",
-    "INJ|indiana pacers_Tyrese Haliburton|Out|2026-12-17": "2026-12-17T18:38:34.729913+00:00",
     "INJ|la clippers_Aaron Gordon|Out|2026-12-17": "2026-12-17T22:30:37.842637+00:00",
     "INJ|la clippers_Aaron Gordon|Out|2026-12-20": "2026-12-20T02:36:11.515876+00:00",
     "INJ|la clippers_Darius Garland|Out|2026-12-21": "2026-12-21T22:36:54.056941+00:00",
