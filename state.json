@@ -686,25 +686,6 @@
       "stake_units": 1.0,
       "tournament": "English Premier League"
     },
-    "MODEL|869555c0d043b4f1e82dd6bba2a02ee4|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Golden State Warriors",
-      "closing_fair_odd": 1.591,
-      "home_team": "Los Angeles Clippers",
-      "kickoff_iso": "2026-12-24T03:40:00Z",
-      "kickoff_str": "Dec 24, 2026 \u2014 03:40 UTC",
-      "logged_at": "2026-12-23T08:50:31.091013+00:00",
-      "market": "h2h",
-      "match": "Los Angeles Clippers vs Golden State Warriors",
-      "odd": 1.59,
-      "open_fair_odd": 1.609,
-      "pick_id": "MODEL|869555c0d043b4f1e82dd6bba2a02ee4|h2h",
-      "point": null,
-      "selection": "Golden State Warriors",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
     "MODEL|9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5": {
       "alert_type": "STAT_MODEL",
       "away_team": "Leeds United",
@@ -761,25 +742,6 @@
       "sport_key": "soccer_epl",
       "stake_units": 1.0,
       "tournament": "English Premier League"
-    },
-    "STEAM|7ad4333a30fe80a84de777d5dd36bf15|h2h|Dallas Mavericks": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Dallas Mavericks",
-      "closing_fair_odd": 1.39,
-      "home_team": "Sacramento Kings",
-      "kickoff_iso": "2026-12-24T03:10:00Z",
-      "kickoff_str": "Dec 24, 2026 \u2014 03:10 UTC",
-      "logged_at": "2026-12-24T00:50:07.696223+00:00",
-      "market": "h2h",
-      "match": "Sacramento Kings vs Dallas Mavericks",
-      "odd": 1.39,
-      "open_fair_odd": 1.39,
-      "pick_id": "STEAM|7ad4333a30fe80a84de777d5dd36bf15|h2h|Dallas Mavericks",
-      "point": null,
-      "selection": "Dallas Mavericks",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
     }
   },
   "sent_alerts": {
@@ -2208,11 +2170,11 @@
     }
   },
   "stats": {
-    "clv_count": 107,
-    "clv_sum": 0.35744402963389155,
-    "losses": 39,
+    "clv_count": 109,
+    "clv_sum": 0.35681549412163516,
+    "losses": 40,
     "pushes": 2,
-    "units": 11.15,
-    "wins": 66
+    "units": 10.54,
+    "wins": 67
   }
 }
