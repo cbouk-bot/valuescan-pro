@@ -418,7 +418,7 @@
     "dallas mavericks_Jett Howard": "Out",
     "dallas mavericks_Kyrie Irving": "Out",
     "dallas mavericks_Moussa Cisse": "Day-To-Day",
-    "dallas mavericks_Naji Marshall": "Day-To-Day",
+    "dallas mavericks_Naji Marshall": "Out",
     "dallas mavericks_P.J. Washington": "Out",
     "dallas mavericks_Sergio de Larrea": "Out",
     "dallas mavericks_Tarik Biberovic": "Out",
@@ -762,44 +762,6 @@
       "stake_units": 1.0,
       "tournament": "English Premier League"
     },
-    "MODEL|e98182283bdfd957bebeb75f998a8bd0|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Indiana Pacers",
-      "closing_fair_odd": 1.881,
-      "home_team": "Phoenix Suns",
-      "kickoff_iso": "2026-12-24T02:10:00Z",
-      "kickoff_str": "Dec 24, 2026 \u2014 02:10 UTC",
-      "logged_at": "2026-12-24T00:50:05.870676+00:00",
-      "market": "h2h",
-      "match": "Phoenix Suns vs Indiana Pacers",
-      "odd": 1.84,
-      "open_fair_odd": 1.881,
-      "pick_id": "MODEL|e98182283bdfd957bebeb75f998a8bd0|h2h",
-      "point": null,
-      "selection": "Phoenix Suns",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.73,
-      "tournament": "NBA Basketball"
-    },
-    "MODEL|f280078e36ae003a2ac61fc8b38f3855|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Houston Rockets",
-      "closing_fair_odd": 1.506,
-      "home_team": "Philadelphia 76ers",
-      "kickoff_iso": "2026-12-24T00:40:00Z",
-      "kickoff_str": "Dec 24, 2026 \u2014 00:40 UTC",
-      "logged_at": "2026-12-23T00:51:00.198003+00:00",
-      "market": "h2h",
-      "match": "Philadelphia 76ers vs Houston Rockets",
-      "odd": 1.5,
-      "open_fair_odd": 1.544,
-      "pick_id": "MODEL|f280078e36ae003a2ac61fc8b38f3855|h2h",
-      "point": null,
-      "selection": "Houston Rockets",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
     "STEAM|7ad4333a30fe80a84de777d5dd36bf15|h2h|Dallas Mavericks": {
       "alert_type": "SHARP_STEAM",
       "away_team": "Dallas Mavericks",
@@ -815,25 +777,6 @@
       "pick_id": "STEAM|7ad4333a30fe80a84de777d5dd36bf15|h2h|Dallas Mavericks",
       "point": null,
       "selection": "Dallas Mavericks",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
-    "STEAM|e98182283bdfd957bebeb75f998a8bd0|h2h|Indiana Pacers": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Indiana Pacers",
-      "closing_fair_odd": 2.14,
-      "home_team": "Phoenix Suns",
-      "kickoff_iso": "2026-12-24T02:10:00Z",
-      "kickoff_str": "Dec 24, 2026 \u2014 02:10 UTC",
-      "logged_at": "2026-12-24T00:50:04.034135+00:00",
-      "market": "h2h",
-      "match": "Phoenix Suns vs Indiana Pacers",
-      "odd": 2.13,
-      "open_fair_odd": 2.14,
-      "pick_id": "STEAM|e98182283bdfd957bebeb75f998a8bd0|h2h|Indiana Pacers",
-      "point": null,
-      "selection": "Indiana Pacers",
       "sport_key": "basketball_nba",
       "stake_units": 1.0,
       "tournament": "NBA Basketball"
@@ -2265,11 +2208,11 @@
     }
   },
   "stats": {
-    "clv_count": 104,
-    "clv_sum": 0.3878979071089318,
-    "losses": 38,
+    "clv_count": 107,
+    "clv_sum": 0.35744402963389155,
+    "losses": 39,
     "pushes": 2,
-    "units": 10.25,
-    "wins": 64
+    "units": 11.15,
+    "wins": 66
   }
 }
