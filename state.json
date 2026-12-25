@@ -412,7 +412,7 @@
     "minnesota timberwolves_Donte DiVincenzo": "Out",
     "minnesota timberwolves_Jaylen Clark": "Out",
     "minnesota timberwolves_Joan Beringer": "Out",
-    "minnesota timberwolves_Jonathan Kuminga": "Day-To-Day",
+    "minnesota timberwolves_Jonathan Kuminga": "Out",
     "minnesota timberwolves_LaMelo Ball": "Out",
     "minnesota timberwolves_Terrence Shannon Jr.": "Out",
     "new orleans pelicans_AJ Johnson": "Day-To-Day",
@@ -506,7 +506,7 @@
     "washington wizards_Will Riley": "Day-To-Day"
   },
   "last_briefing_date": "2026-12-25",
-  "last_motivation_date": "2026-12-24",
+  "last_motivation_date": "2026-12-25",
   "last_odds_scan_ts": "2026-12-25T16:39:17.939353+00:00",
   "last_scanned": {
     "basketball_nba|h2h": "2026-12-25T16:39:17.939337+00:00",
@@ -695,25 +695,6 @@
       "stake_units": 0.25,
       "tournament": "English Premier League"
     },
-    "EV|a6555e8b7252dfb32f1817fc8c59ad83|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "San Antonio Spurs",
-      "closing_fair_odd": 1.585,
-      "home_team": "New York Knicks",
-      "kickoff_iso": "2026-12-25T17:00:00Z",
-      "kickoff_str": "Dec 25, 2026 \u2014 17:00 UTC",
-      "logged_at": "2026-12-25T08:50:00.530984+00:00",
-      "market": "h2h",
-      "match": "New York Knicks vs San Antonio Spurs",
-      "odd": 1.53,
-      "open_fair_odd": 1.52,
-      "pick_id": "EV|a6555e8b7252dfb32f1817fc8c59ad83|h2h",
-      "point": null,
-      "selection": "San Antonio Spurs",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
-    },
     "EV|a9308d139486c3c9767c76add61aada4|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Brentford",
@@ -827,25 +808,6 @@
       "sport_key": "soccer_epl",
       "stake_units": 1.0,
       "tournament": "English Premier League"
-    },
-    "MODEL|a6555e8b7252dfb32f1817fc8c59ad83|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "San Antonio Spurs",
-      "closing_fair_odd": 1.585,
-      "home_team": "New York Knicks",
-      "kickoff_iso": "2026-12-25T17:00:00Z",
-      "kickoff_str": "Dec 25, 2026 \u2014 17:00 UTC",
-      "logged_at": "2026-12-24T08:52:03.624784+00:00",
-      "market": "h2h",
-      "match": "New York Knicks vs San Antonio Spurs",
-      "odd": 1.56,
-      "open_fair_odd": 1.576,
-      "pick_id": "MODEL|a6555e8b7252dfb32f1817fc8c59ad83|h2h",
-      "point": null,
-      "selection": "San Antonio Spurs",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
     },
     "MODEL|a9308d139486c3c9767c76add61aada4|totals@2.5": {
       "alert_type": "STAT_MODEL",
@@ -1005,11 +967,11 @@
     "INJ|miami heat_Andrew Wiggins|Out|2026-12-20": "2026-12-20T22:41:28.707796+00:00",
     "INJ|milwaukee bucks_Caris LeVert|Out|2026-12-20": "2026-12-20T18:43:15.321004+00:00",
     "INJ|milwaukee bucks_Caris LeVert|Out|2026-12-21": "2026-12-21T20:36:04.926680+00:00",
-    "INJ|milwaukee bucks_Nate Ament|Out|2026-12-18": "2026-12-18T20:30:18.190273+00:00",
     "INJ|milwaukee bucks_Nate Ament|Out|2026-12-20": "2026-12-20T18:43:17.172339+00:00",
     "INJ|milwaukee bucks_Tyler Herro|Out|2026-12-21": "2026-12-21T01:12:32.546685+00:00",
     "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-21": "2026-12-21T18:41:38.385664+00:00",
     "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-25": "2026-12-25T00:50:33.146093+00:00",
+    "INJ|minnesota timberwolves_Jonathan Kuminga|Out|2026-12-25": "2026-12-25T20:33:40.678563+00:00",
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-23": "2026-12-23T18:44:34.193914+00:00",
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-25": "2026-12-25T00:50:31.409735+00:00",
     "INJ|new orleans pelicans_Trendon Watford|Out|2026-12-21": "2026-12-21T01:12:34.172473+00:00",
@@ -2181,11 +2143,11 @@
     }
   },
   "stats": {
-    "clv_count": 109,
-    "clv_sum": 0.35681549412163516,
+    "clv_count": 111,
+    "clv_sum": 0.30634230800176143,
     "losses": 40,
     "pushes": 2,
-    "units": 10.54,
-    "wins": 67
+    "units": 11.23,
+    "wins": 69
   }
 }
