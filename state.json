@@ -311,7 +311,7 @@
     "charlotte hornets_Coby White": "Day-To-Day",
     "charlotte hornets_Grayson Allen": "Day-To-Day",
     "charlotte hornets_Kon Knueppel": "Out",
-    "charlotte hornets_Moussa Diabate": "Day-To-Day",
+    "charlotte hornets_Moussa Diabate": "Out",
     "chicago bulls_Caleb Wilson": "Out",
     "chicago bulls_Jalen Smith": "Out",
     "chicago bulls_Josh Giddey": "Day-To-Day",
@@ -338,7 +338,7 @@
     "denver nuggets_DeMar DeRozan": "Out",
     "denver nuggets_Derrick Jones Jr.": "Day-To-Day",
     "denver nuggets_Kris Dunn": "Day-To-Day",
-    "denver nuggets_Rui Hachimura": "Day-To-Day",
+    "denver nuggets_Rui Hachimura": "Out",
     "denver nuggets_Spencer Jones": "Out",
     "denver nuggets_Trevon Brazile": "Out",
     "detroit pistons_Cade Cunningham": "Out",
@@ -714,25 +714,6 @@
       "stake_units": 0.36,
       "tournament": "English Premier League"
     },
-    "EV|d60e7fc0690e4dff121a086395e24de4|totals@227.5": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Miami Heat",
-      "closing_fair_odd": 1.94,
-      "home_team": "Boston Celtics",
-      "kickoff_iso": "2026-12-25T19:30:00Z",
-      "kickoff_str": "Dec 25, 2026 \u2014 19:30 UTC",
-      "logged_at": "2026-12-24T08:52:01.772742+00:00",
-      "market": "totals",
-      "match": "Boston Celtics vs Miami Heat",
-      "odd": 1.95,
-      "open_fair_odd": 1.94,
-      "pick_id": "EV|d60e7fc0690e4dff121a086395e24de4|totals@227.5",
-      "point": 227.5,
-      "selection": "Under",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
-    },
     "EV|dfd908bad3a3bfcae9e08bf128273b18|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Philadelphia 76ers",
@@ -929,6 +910,7 @@
     "INJ|brooklyn nets_Mikel Brown Jr.|Out|2026-12-21": "2026-12-21T18:41:33.140246+00:00",
     "INJ|brooklyn nets_Trey Murphy III|Out|2026-12-21": "2026-12-21T18:41:34.945120+00:00",
     "INJ|charlotte hornets_Moussa Diabate|Out|2026-12-22": "2026-12-22T22:36:45.153204+00:00",
+    "INJ|charlotte hornets_Moussa Diabate|Out|2026-12-25": "2026-12-25T22:36:59.803489+00:00",
     "INJ|chicago bulls_Jalen Smith|Out|2026-12-20": "2026-12-20T00:42:31.739460+00:00",
     "INJ|chicago bulls_Jalen Smith|Out|2026-12-22": "2026-12-22T20:39:22.563978+00:00",
     "INJ|chicago bulls_Noa Essengue|Out|2026-12-19": "2026-12-19T00:48:13.913229+00:00",
@@ -938,12 +920,12 @@
     "INJ|dallas mavericks_Jett Howard|Out|2026-12-19": "2026-12-19T00:48:15.612881+00:00",
     "INJ|dallas mavericks_Kyrie Irving|Out|2026-12-21": "2026-12-21T18:41:36.678803+00:00",
     "INJ|denver nuggets_DeMar DeRozan|Out|2026-12-25": "2026-12-25T00:50:29.696810+00:00",
+    "INJ|denver nuggets_Rui Hachimura|Out|2026-12-25": "2026-12-25T22:37:01.479419+00:00",
     "INJ|denver nuggets_Trevon Brazile|Out|2026-12-21": "2026-12-21T01:12:29.298474+00:00",
     "INJ|denver nuggets_Trevon Brazile|Out|2026-12-23": "2026-12-23T02:46:10.680693+00:00",
     "INJ|detroit pistons_Jalen Duren|Out|2026-12-20": "2026-12-20T18:43:13.538949+00:00",
     "INJ|detroit pistons_Jalen Duren|Out|2026-12-22": "2026-12-22T00:50:36.129093+00:00",
     "INJ|golden state warriors_Al Horford|Out|2026-12-22": "2026-12-22T20:39:24.424946+00:00",
-    "INJ|golden state warriors_De'Anthony Melton|Out|2026-12-18": "2026-12-18T22:29:28.253306+00:00",
     "INJ|golden state warriors_De'Anthony Melton|Out|2026-12-21": "2026-12-21T01:12:30.914502+00:00",
     "INJ|golden state warriors_Draymond Green|Out|2026-12-20": "2026-12-20T20:47:33.441278+00:00",
     "INJ|golden state warriors_Draymond Green|Out|2026-12-22": "2026-12-22T20:39:26.149674+00:00",
@@ -2143,11 +2125,11 @@
     }
   },
   "stats": {
-    "clv_count": 111,
-    "clv_sum": 0.30634230800176143,
+    "clv_count": 112,
+    "clv_sum": 0.31149694717701915,
     "losses": 40,
     "pushes": 2,
-    "units": 11.23,
-    "wins": 69
+    "units": 11.47,
+    "wins": 70
   }
 }
