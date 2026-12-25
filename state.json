@@ -983,7 +983,6 @@
     "INJ|golden state warriors_Al Horford|Out|2026-12-22": "2026-12-22T20:39:24.424946+00:00",
     "INJ|golden state warriors_De'Anthony Melton|Out|2026-12-18": "2026-12-18T22:29:28.253306+00:00",
     "INJ|golden state warriors_De'Anthony Melton|Out|2026-12-21": "2026-12-21T01:12:30.914502+00:00",
-    "INJ|golden state warriors_Draymond Green|Out|2026-12-18": "2026-12-18T18:40:32.423734+00:00",
     "INJ|golden state warriors_Draymond Green|Out|2026-12-20": "2026-12-20T20:47:33.441278+00:00",
     "INJ|golden state warriors_Draymond Green|Out|2026-12-22": "2026-12-22T20:39:26.149674+00:00",
     "INJ|golden state warriors_Stephen Curry|Out|2026-12-22": "2026-12-22T20:39:27.946687+00:00",
@@ -1003,7 +1002,6 @@
     "INJ|los angeles lakers_Matisse Thybulle|Out|2026-12-20": "2026-12-20T02:36:13.155882+00:00",
     "INJ|memphis grizzlies_Jaylen Wells|Out|2026-12-22": "2026-12-22T04:46:56.568813+00:00",
     "INJ|memphis grizzlies_Quinten Post|Out|2026-12-20": "2026-12-20T00:42:35.322941+00:00",
-    "INJ|miami heat_Andrew Wiggins|Out|2026-12-18": "2026-12-18T18:40:34.210972+00:00",
     "INJ|miami heat_Andrew Wiggins|Out|2026-12-20": "2026-12-20T22:41:28.707796+00:00",
     "INJ|milwaukee bucks_Caris LeVert|Out|2026-12-20": "2026-12-20T18:43:15.321004+00:00",
     "INJ|milwaukee bucks_Caris LeVert|Out|2026-12-21": "2026-12-21T20:36:04.926680+00:00",
@@ -1014,7 +1012,6 @@
     "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-25": "2026-12-25T00:50:33.146093+00:00",
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-23": "2026-12-23T18:44:34.193914+00:00",
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-25": "2026-12-25T00:50:31.409735+00:00",
-    "INJ|new orleans pelicans_Bryce McGowens|Out|2026-12-18": "2026-12-18T18:40:36.006707+00:00",
     "INJ|new orleans pelicans_Trendon Watford|Out|2026-12-21": "2026-12-21T01:12:34.172473+00:00",
     "INJ|new orleans pelicans_Zion Williamson|Out|2026-12-23": "2026-12-23T18:44:36.372390+00:00",
     "INJ|new york knicks_Landry Shamet|Out|2026-12-22": "2026-12-22T22:36:46.916640+00:00",
@@ -1312,21 +1309,6 @@
       "open_prob": 0.48920993600957,
       "ts": "2026-12-25T16:39:17.868465+00:00"
     },
-    "4f1841a9aef77583f8479fb1c91b014b|h2h|Draw": {
-      "last_prob": 0.10643167688157437,
-      "open_prob": 0.10326825225244401,
-      "ts": "2026-12-22T16:44:41.738868+00:00"
-    },
-    "4f1841a9aef77583f8479fb1c91b014b|h2h|Estoril": {
-      "last_prob": 0.0634466579745826,
-      "open_prob": 0.062699260117926,
-      "ts": "2026-12-22T16:44:41.738862+00:00"
-    },
-    "4f1841a9aef77583f8479fb1c91b014b|h2h|Sporting Lisbon": {
-      "last_prob": 0.830121665143843,
-      "open_prob": 0.83403248762963,
-      "ts": "2026-12-22T16:44:41.738865+00:00"
-    },
     "579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks": {
       "last_prob": 0.5892836315601652,
       "open_prob": 0.4038604233480389,
@@ -1346,16 +1328,6 @@
       "last_prob": 0.4959819686248189,
       "open_prob": 0.4959819686248189,
       "ts": "2026-12-23T00:50:51.877064+00:00"
-    },
-    "579feb8412bfc62b1689f8f81b86796d|totals@227.5|Over": {
-      "last_prob": 0.5095013181456121,
-      "open_prob": 0.504070341406467,
-      "ts": "2026-12-22T16:44:42.014643+00:00"
-    },
-    "579feb8412bfc62b1689f8f81b86796d|totals@227.5|Under": {
-      "last_prob": 0.490498681854388,
-      "open_prob": 0.495929658593533,
-      "ts": "2026-12-22T16:44:42.014645+00:00"
     },
     "5b74cd66d034e40568553b0e702b69f1|h2h|Draw": {
       "last_prob": 0.25287329483811716,
@@ -1797,21 +1769,6 @@
       "open_prob": 0.512062742527476,
       "ts": "2026-12-25T16:39:17.867064+00:00"
     },
-    "a93e4f2c350026246c0a25c01fc0ee76|h2h|Acad\u00e9mico de Viseu": {
-      "last_prob": 0.12663492273285665,
-      "open_prob": 0.11222819264659588,
-      "ts": "2026-12-22T16:44:41.682326+00:00"
-    },
-    "a93e4f2c350026246c0a25c01fc0ee76|h2h|Braga": {
-      "last_prob": 0.6832446899940158,
-      "open_prob": 0.6973005092532866,
-      "ts": "2026-12-22T16:44:41.682329+00:00"
-    },
-    "a93e4f2c350026246c0a25c01fc0ee76|h2h|Draw": {
-      "last_prob": 0.19012038727312758,
-      "open_prob": 0.1904712981001176,
-      "ts": "2026-12-22T16:44:41.682332+00:00"
-    },
     "affeb76a197c29ca2f630ff87615cc1b|h2h|Chicago Bulls": {
       "last_prob": 0.24231602973087468,
       "open_prob": 0.2381194853728147,
@@ -1881,36 +1838,6 @@
       "last_prob": 0.5221100549556397,
       "open_prob": 0.5221100549556397,
       "ts": "2026-12-23T00:50:51.877337+00:00"
-    },
-    "d21907eacb8c50d2d52ce084bc76c9e6|h2h|Toronto Raptors": {
-      "last_prob": 0.4854387786878815,
-      "open_prob": 0.48650753417561676,
-      "ts": "2026-12-22T16:44:42.157089+00:00"
-    },
-    "d21907eacb8c50d2d52ce084bc76c9e6|h2h|Washington Wizards": {
-      "last_prob": 0.5145612213121185,
-      "open_prob": 0.5134924658243832,
-      "ts": "2026-12-22T16:44:42.157093+00:00"
-    },
-    "d21907eacb8c50d2d52ce084bc76c9e6|totals@221.5|Over": {
-      "last_prob": 0.5040180313751812,
-      "open_prob": 0.5040180313751812,
-      "ts": "2026-12-22T16:44:42.014422+00:00"
-    },
-    "d21907eacb8c50d2d52ce084bc76c9e6|totals@221.5|Under": {
-      "last_prob": 0.4959819686248189,
-      "open_prob": 0.4959819686248189,
-      "ts": "2026-12-22T16:44:42.014426+00:00"
-    },
-    "d21907eacb8c50d2d52ce084bc76c9e6|totals@222.0|Over": {
-      "last_prob": 0.5,
-      "open_prob": 0.5,
-      "ts": "2026-12-22T16:44:42.014468+00:00"
-    },
-    "d21907eacb8c50d2d52ce084bc76c9e6|totals@222.0|Under": {
-      "last_prob": 0.5,
-      "open_prob": 0.5,
-      "ts": "2026-12-22T16:44:42.014470+00:00"
     },
     "d60e7fc0690e4dff121a086395e24de4|h2h|Boston Celtics": {
       "last_prob": 0.6754290554600251,
@@ -2056,16 +1983,6 @@
       "last_prob": 0.5,
       "open_prob": 0.485058436174223,
       "ts": "2026-12-23T00:50:51.876838+00:00"
-    },
-    "e7cb4b3b5396a6dc9d3a7a3507fde0c9|totals@219.5|Over": {
-      "last_prob": 0.48606671634933774,
-      "open_prob": 0.48606671634933774,
-      "ts": "2026-12-22T16:44:42.014537+00:00"
-    },
-    "e7cb4b3b5396a6dc9d3a7a3507fde0c9|totals@219.5|Under": {
-      "last_prob": 0.5139332836506623,
-      "open_prob": 0.5139332836506623,
-      "ts": "2026-12-22T16:44:42.014540+00:00"
     },
     "e98182283bdfd957bebeb75f998a8bd0|h2h|Indiana Pacers": {
       "last_prob": 0.468291488362694,
