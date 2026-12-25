@@ -2,7 +2,7 @@
   "cached_events": {
     "054964c59ca26de663dc123ca3d6f0c5": {
       "away_team": "CF Estrela",
-      "cached_at": "2026-12-25T08:49:53.245793+00:00",
+      "cached_at": "2026-12-25T16:39:17.404340+00:00",
       "commence_time": "2026-12-27T15:30:00Z",
       "h2h_best_odds": {
         "CF Estrela": 3.95,
@@ -20,17 +20,17 @@
     },
     "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
       "away_team": "Bournemouth",
-      "cached_at": "2026-12-25T08:49:53.785484+00:00",
+      "cached_at": "2026-12-25T16:39:17.678955+00:00",
       "commence_time": "2026-12-26T15:00:00Z",
       "h2h_best_odds": {
         "Bournemouth": 3.27,
         "Draw": 3.67,
-        "Tottenham Hotspur": 2.31
+        "Tottenham Hotspur": 2.29
       },
       "h2h_true_probs": {
-        "Bournemouth": 0.29562917936382177,
-        "Draw": 0.27010797851208335,
-        "Tottenham Hotspur": 0.43426284212409483
+        "Bournemouth": 0.29713350829219465,
+        "Draw": 0.26897238068465046,
+        "Tottenham Hotspur": 0.4338941110231548
       },
       "home_team": "Tottenham Hotspur",
       "sport_key": "soccer_epl",
@@ -38,15 +38,15 @@
     },
     "2b7218aa25cf98318a40e6f2469a5c5d": {
       "away_team": "Oklahoma City Thunder",
-      "cached_at": "2026-12-25T08:50:00.583754+00:00",
+      "cached_at": "2026-12-25T16:39:18.083800+00:00",
       "commence_time": "2026-12-26T01:00:00Z",
       "h2h_best_odds": {
-        "Minnesota Timberwolves": 1.5,
-        "Oklahoma City Thunder": 2.8
+        "Minnesota Timberwolves": 1.57,
+        "Oklahoma City Thunder": 2.6
       },
       "h2h_true_probs": {
-        "Minnesota Timberwolves": 0.6531522798053924,
-        "Oklahoma City Thunder": 0.34684772019460774
+        "Minnesota Timberwolves": 0.6247704512739187,
+        "Oklahoma City Thunder": 0.37522954872608133
       },
       "home_team": "Minnesota Timberwolves",
       "sport_key": "basketball_nba",
@@ -54,11 +54,11 @@
     },
     "35e5fdddd98872b3c4efe4a58ce46563": {
       "away_team": "Chelsea",
-      "cached_at": "2026-12-25T08:49:53.788118+00:00",
+      "cached_at": "2026-12-25T16:39:17.681089+00:00",
       "commence_time": "2026-12-27T14:00:00Z",
       "h2h_best_odds": {
         "Chelsea": 1.72,
-        "Coventry City": 4.9,
+        "Coventry City": 4.92,
         "Draw": 4.45
       },
       "h2h_true_probs": {
@@ -72,17 +72,17 @@
     },
     "5b74cd66d034e40568553b0e702b69f1": {
       "away_team": "Nottingham Forest",
-      "cached_at": "2026-12-25T08:49:53.788649+00:00",
+      "cached_at": "2026-12-25T16:39:17.681480+00:00",
       "commence_time": "2026-12-27T16:30:00Z",
       "h2h_best_odds": {
         "Draw": 3.88,
         "Manchester United": 2.1,
-        "Nottingham Forest": 3.56
+        "Nottingham Forest": 3.57
       },
       "h2h_true_probs": {
-        "Draw": 0.25195865218518637,
-        "Manchester United": 0.47316697738834285,
-        "Nottingham Forest": 0.27487437042647084
+        "Draw": 0.25287329483811716,
+        "Manchester United": 0.4774595433038734,
+        "Nottingham Forest": 0.26966716185800926
       },
       "home_team": "Manchester United",
       "sport_key": "soccer_epl",
@@ -90,17 +90,17 @@
     },
     "66cb0f1b125af7ca4659af3183762b24": {
       "away_team": "Arsenal",
-      "cached_at": "2026-12-25T08:49:53.789390+00:00",
+      "cached_at": "2026-12-25T16:39:17.682029+00:00",
       "commence_time": "2026-12-27T19:00:00Z",
       "h2h_best_odds": {
         "Arsenal": 1.48,
-        "Crystal Palace": 7.5,
-        "Draw": 5.0
+        "Crystal Palace": 8.0,
+        "Draw": 5.1
       },
       "h2h_true_probs": {
-        "Arsenal": 0.6890628479517696,
-        "Crystal Palace": 0.12338849039149678,
-        "Draw": 0.18754866165673353
+        "Arsenal": 0.6887126607722523,
+        "Crystal Palace": 0.12338146225128357,
+        "Draw": 0.18790587697646402
       },
       "home_team": "Crystal Palace",
       "sport_key": "soccer_epl",
@@ -108,17 +108,17 @@
     },
     "680ffa7384c1137e4ff2049506e55af2": {
       "away_team": "Liverpool",
-      "cached_at": "2026-12-25T08:49:53.787583+00:00",
+      "cached_at": "2026-12-25T16:39:17.680663+00:00",
       "commence_time": "2026-12-26T17:30:00Z",
       "h2h_best_odds": {
-        "Draw": 4.67,
-        "Hull City": 6.15,
+        "Draw": 4.7,
+        "Hull City": 6.13,
         "Liverpool": 1.57
       },
       "h2h_true_probs": {
-        "Draw": 0.20606742731702038,
-        "Hull City": 0.15515449077631727,
-        "Liverpool": 0.6387780819066624
+        "Draw": 0.2004715918218879,
+        "Hull City": 0.15214346539316362,
+        "Liverpool": 0.6473849427849485
       },
       "home_team": "Hull City",
       "sport_key": "soccer_epl",
@@ -126,17 +126,17 @@
     },
     "7064340b123ba9c9621fc6e531258efa": {
       "away_team": "Sunderland",
-      "cached_at": "2026-12-25T08:49:53.786987+00:00",
+      "cached_at": "2026-12-25T16:39:17.680199+00:00",
       "commence_time": "2026-12-26T15:00:00Z",
       "h2h_best_odds": {
         "Draw": 3.59,
-        "Everton": 1.93,
-        "Sunderland": 4.58
+        "Everton": 1.94,
+        "Sunderland": 4.57
       },
       "h2h_true_probs": {
-        "Draw": 0.2755652693742186,
-        "Everton": 0.5150871117101623,
-        "Sunderland": 0.2093476189156192
+        "Draw": 0.2748310923520495,
+        "Everton": 0.5159469464706989,
+        "Sunderland": 0.20922196117725164
       },
       "home_team": "Everton",
       "sport_key": "soccer_epl",
@@ -144,15 +144,15 @@
     },
     "85a2379bc49135f2759709e55af0c4c6": {
       "away_team": "Denver Nuggets",
-      "cached_at": "2026-12-25T08:50:00.585039+00:00",
+      "cached_at": "2026-12-25T16:39:18.084787+00:00",
       "commence_time": "2026-12-26T03:30:00Z",
       "h2h_best_odds": {
-        "Denver Nuggets": 1.53,
+        "Denver Nuggets": 1.54,
         "Golden State Warriors": 2.83
       },
       "h2h_true_probs": {
-        "Denver Nuggets": 0.6438947657144615,
-        "Golden State Warriors": 0.3561052342855386
+        "Denver Nuggets": 0.636463683689989,
+        "Golden State Warriors": 0.36353631631001104
       },
       "home_team": "Golden State Warriors",
       "sport_key": "basketball_nba",
@@ -160,17 +160,17 @@
     },
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
       "away_team": "Leeds United",
-      "cached_at": "2026-12-25T08:49:53.708713+00:00",
+      "cached_at": "2026-12-25T16:39:17.564636+00:00",
       "commence_time": "2026-12-26T12:30:00Z",
       "h2h_best_odds": {
         "Aston Villa": 2.22,
         "Draw": 3.62,
-        "Leeds United": 3.5
+        "Leeds United": 3.47
       },
       "h2h_true_probs": {
-        "Aston Villa": 0.43984931839438324,
-        "Draw": 0.2704469631235893,
-        "Leeds United": 0.2897037184820275
+        "Aston Villa": 0.4464563864098118,
+        "Draw": 0.26698222819003736,
+        "Leeds United": 0.28656138540015086
       },
       "home_team": "Aston Villa",
       "sport_key": "soccer_epl",
@@ -178,15 +178,15 @@
     },
     "a6555e8b7252dfb32f1817fc8c59ad83": {
       "away_team": "San Antonio Spurs",
-      "cached_at": "2026-12-25T08:49:58.695086+00:00",
+      "cached_at": "2026-12-25T16:39:17.939467+00:00",
       "commence_time": "2026-12-25T17:00:00Z",
       "h2h_best_odds": {
-        "New York Knicks": 2.8,
-        "San Antonio Spurs": 1.53
+        "New York Knicks": 2.65,
+        "San Antonio Spurs": 1.56
       },
       "h2h_true_probs": {
-        "New York Knicks": 0.3419696570638432,
-        "San Antonio Spurs": 0.6580303429361568
+        "New York Knicks": 0.36894154140104995,
+        "San Antonio Spurs": 0.63105845859895
       },
       "home_team": "New York Knicks",
       "sport_key": "basketball_nba",
@@ -194,17 +194,17 @@
     },
     "a9308d139486c3c9767c76add61aada4": {
       "away_team": "Brentford",
-      "cached_at": "2026-12-25T08:49:53.786035+00:00",
+      "cached_at": "2026-12-25T16:39:17.679443+00:00",
       "commence_time": "2026-12-26T15:00:00Z",
       "h2h_best_odds": {
         "Brentford": 1.74,
-        "Draw": 4.35,
+        "Draw": 4.34,
         "Ipswich Town": 4.92
       },
       "h2h_true_probs": {
-        "Brentford": 0.5808151634496697,
-        "Draw": 0.21821538203035215,
-        "Ipswich Town": 0.2009694545199782
+        "Brentford": 0.5805018810353975,
+        "Draw": 0.21840613622832347,
+        "Ipswich Town": 0.20109198273627912
       },
       "home_team": "Ipswich Town",
       "sport_key": "soccer_epl",
@@ -212,15 +212,15 @@
     },
     "d60e7fc0690e4dff121a086395e24de4": {
       "away_team": "Miami Heat",
-      "cached_at": "2026-12-25T08:50:00.581927+00:00",
+      "cached_at": "2026-12-25T16:39:18.082394+00:00",
       "commence_time": "2026-12-25T19:30:00Z",
       "h2h_best_odds": {
-        "Boston Celtics": 1.45,
-        "Miami Heat": 3.03
+        "Boston Celtics": 1.46,
+        "Miami Heat": 2.96
       },
       "h2h_true_probs": {
-        "Boston Celtics": 0.6753179934547031,
-        "Miami Heat": 0.32468200654529694
+        "Boston Celtics": 0.6754290554600251,
+        "Miami Heat": 0.32457094453997504
       },
       "home_team": "Boston Celtics",
       "sport_key": "basketball_nba",
@@ -228,15 +228,15 @@
     },
     "dfd908bad3a3bfcae9e08bf128273b18": {
       "away_team": "Philadelphia 76ers",
-      "cached_at": "2026-12-25T08:50:00.582623+00:00",
+      "cached_at": "2026-12-25T16:39:18.082942+00:00",
       "commence_time": "2026-12-25T22:00:00Z",
       "h2h_best_odds": {
-        "Los Angeles Lakers": 1.99,
-        "Philadelphia 76ers": 1.91
+        "Los Angeles Lakers": 1.91,
+        "Philadelphia 76ers": 2.04
       },
       "h2h_true_probs": {
-        "Los Angeles Lakers": 0.4879372574725241,
-        "Philadelphia 76ers": 0.512062742527476
+        "Los Angeles Lakers": 0.5210731340701441,
+        "Philadelphia 76ers": 0.47892686592985595
       },
       "home_team": "Los Angeles Lakers",
       "sport_key": "basketball_nba",
@@ -244,17 +244,17 @@
     },
     "e2a2fa09d2bd02cdc67c863c701b4d39": {
       "away_team": "Brighton and Hove Albion",
-      "cached_at": "2026-12-25T08:49:53.786581+00:00",
+      "cached_at": "2026-12-25T16:39:17.679885+00:00",
       "commence_time": "2026-12-26T15:00:00Z",
       "h2h_best_odds": {
         "Brighton and Hove Albion": 1.97,
-        "Draw": 3.84,
-        "Fulham": 4.28
+        "Draw": 3.8,
+        "Fulham": 4.23
       },
       "h2h_true_probs": {
-        "Brighton and Hove Albion": 0.5179457665946077,
-        "Draw": 0.255125804306304,
-        "Fulham": 0.22692842909908847
+        "Brighton and Hove Albion": 0.5158793378600761,
+        "Draw": 0.2558919256361436,
+        "Fulham": 0.22822873650378012
       },
       "home_team": "Fulham",
       "sport_key": "soccer_epl",
@@ -262,17 +262,17 @@
     },
     "ea74062cacb8d0c5b9267b578f2c63db": {
       "away_team": "Manchester City",
-      "cached_at": "2026-12-25T08:49:53.787850+00:00",
+      "cached_at": "2026-12-25T16:39:17.680875+00:00",
       "commence_time": "2026-12-26T20:00:00Z",
       "h2h_best_odds": {
-        "Draw": 4.26,
-        "Manchester City": 1.92,
-        "Newcastle United": 3.98
+        "Draw": 4.15,
+        "Manchester City": 1.93,
+        "Newcastle United": 3.94
       },
       "h2h_true_probs": {
-        "Draw": 0.2320195233030111,
-        "Manchester City": 0.5184843893221827,
-        "Newcastle United": 0.24949608737480622
+        "Draw": 0.2324094906444125,
+        "Manchester City": 0.5182910357713145,
+        "Newcastle United": 0.24929947358427296
       },
       "home_team": "Newcastle United",
       "sport_key": "soccer_epl",
@@ -281,7 +281,7 @@
   },
   "daily_credits": {
     "date": "2026-12-25",
-    "used": 10
+    "used": 15
   },
   "injuries_initialized": true,
   "known_injuries": {
@@ -311,15 +311,15 @@
     "charlotte hornets_Coby White": "Day-To-Day",
     "charlotte hornets_Grayson Allen": "Day-To-Day",
     "charlotte hornets_Kon Knueppel": "Out",
-    "charlotte hornets_Moussa Diabate": "Out",
+    "charlotte hornets_Moussa Diabate": "Day-To-Day",
     "chicago bulls_Caleb Wilson": "Out",
     "chicago bulls_Jalen Smith": "Out",
     "chicago bulls_Josh Giddey": "Day-To-Day",
     "chicago bulls_Leonard Miller": "Out",
     "chicago bulls_Nic Claxton": "Day-To-Day",
-    "chicago bulls_Noa Essengue": "Out",
+    "chicago bulls_Noa Essengue": "Day-To-Day",
     "chicago bulls_Norman Powell": "Day-To-Day",
-    "chicago bulls_Patrick Williams": "Out",
+    "chicago bulls_Patrick Williams": "Day-To-Day",
     "chicago bulls_Tre Jones": "Day-To-Day",
     "cleveland cavaliers_Evan Mobley": "Day-To-Day",
     "cleveland cavaliers_Jaylon Tyson": "Out",
@@ -330,11 +330,11 @@
     "dallas mavericks_Jett Howard": "Out",
     "dallas mavericks_Kyrie Irving": "Out",
     "dallas mavericks_Moussa Cisse": "Day-To-Day",
-    "dallas mavericks_Naji Marshall": "Out",
+    "dallas mavericks_Naji Marshall": "Day-To-Day",
     "dallas mavericks_P.J. Washington": "Out",
     "dallas mavericks_Sergio de Larrea": "Out",
     "dallas mavericks_Tarik Biberovic": "Out",
-    "dallas mavericks_Tobi Lawal": "Out",
+    "dallas mavericks_Tobi Lawal": "Day-To-Day",
     "denver nuggets_DeMar DeRozan": "Out",
     "denver nuggets_Derrick Jones Jr.": "Day-To-Day",
     "denver nuggets_Kris Dunn": "Day-To-Day",
@@ -365,7 +365,7 @@
     "houston rockets_Steven Adams": "Day-To-Day",
     "houston rockets_Tari Eason": "Day-To-Day",
     "indiana pacers_Ben Sheppard": "Out",
-    "indiana pacers_Braden Smith": "Out",
+    "indiana pacers_Braden Smith": "Day-To-Day",
     "indiana pacers_Ivica Zubac": "Day-To-Day",
     "indiana pacers_Johnny Furphy": "Day-To-Day",
     "indiana pacers_Kelly Oubre Jr.": "Day-To-Day",
@@ -376,9 +376,9 @@
     "la clippers_Bradley Beal": "Out",
     "la clippers_Brandon Ingram": "Day-To-Day",
     "la clippers_Darius Garland": "Day-To-Day",
-    "la clippers_Isaiah Jackson": "Out",
+    "la clippers_Isaiah Jackson": "Day-To-Day",
     "la clippers_Jordan Miller": "Out",
-    "la clippers_Keaton Wagler": "Out",
+    "la clippers_Keaton Wagler": "Day-To-Day",
     "la clippers_Yanic Konan Niederhauser": "Out",
     "la clippers_Zeke Nnaji": "Day-To-Day",
     "los angeles lakers_Adou Thiero": "Day-To-Day",
@@ -421,7 +421,7 @@
     "new orleans pelicans_Karlo Matkovic": "Out",
     "new orleans pelicans_Michael Porter Jr.": "Day-To-Day",
     "new orleans pelicans_Trendon Watford": "Day-To-Day",
-    "new orleans pelicans_Zion Williamson": "Out",
+    "new orleans pelicans_Zion Williamson": "Day-To-Day",
     "new york knicks_Andre Drummond": "Day-To-Day",
     "new york knicks_Jalen Brunson": "Day-To-Day",
     "new york knicks_Jordan Clarkson": "Out",
@@ -439,7 +439,7 @@
     "orlando magic_Franz Wagner": "Out",
     "orlando magic_Goga Bitadze": "Out",
     "orlando magic_Izaiyah Nelson": "Out",
-    "orlando magic_Jase Richardson": "Out",
+    "orlando magic_Jase Richardson": "Day-To-Day",
     "orlando magic_Jonathan Isaac": "Out",
     "orlando magic_Noah Penda": "Out",
     "orlando magic_Paolo Banchero": "Out",
@@ -462,7 +462,7 @@
     "phoenix suns_Mark Williams": "Out",
     "phoenix suns_Miles Bridges": "Day-To-Day",
     "portland trail blazers_Damian Lillard": "Out",
-    "portland trail blazers_Ja Morant": "Out",
+    "portland trail blazers_Ja Morant": "Day-To-Day",
     "portland trail blazers_Jrue Holiday": "Day-To-Day",
     "portland trail blazers_Robert Williams III": "Day-To-Day",
     "portland trail blazers_Shaedon Sharpe": "Out",
@@ -487,7 +487,7 @@
     "toronto raptors_Collin Murray-Boyles": "Out",
     "toronto raptors_Jakob Poeltl": "Out",
     "toronto raptors_Jamal Shead": "Day-To-Day",
-    "toronto raptors_Jamison Battle": "Out",
+    "toronto raptors_Jamison Battle": "Day-To-Day",
     "toronto raptors_Kawhi Leonard": "Out",
     "toronto raptors_Kevin McCullar Jr.": "Day-To-Day",
     "toronto raptors_RJ Barrett": "Day-To-Day",
@@ -497,7 +497,7 @@
     "utah jazz_Jaren Jackson Jr.": "Out",
     "utah jazz_Josh Green": "Out",
     "washington wizards_Alex Sarr": "Day-To-Day",
-    "washington wizards_Anthony Davis": "Out",
+    "washington wizards_Anthony Davis": "Day-To-Day",
     "washington wizards_Jamir Watkins": "Out",
     "washington wizards_Justin Champagnie": "Out",
     "washington wizards_Kyshawn George": "Day-To-Day",
@@ -507,18 +507,18 @@
   },
   "last_briefing_date": "2026-12-25",
   "last_motivation_date": "2026-12-24",
-  "last_odds_scan_ts": "2026-12-25T08:49:58.694965+00:00",
+  "last_odds_scan_ts": "2026-12-25T16:39:17.939353+00:00",
   "last_scanned": {
-    "basketball_nba|h2h": "2026-12-25T08:49:58.694948+00:00",
-    "basketball_nba|totals": "2026-12-25T08:49:54.047449+00:00",
-    "soccer_epl|h2h": "2026-12-25T08:49:53.708556+00:00",
-    "soccer_epl|totals": "2026-12-25T08:49:54.398058+00:00",
+    "basketball_nba|h2h": "2026-12-25T16:39:17.939337+00:00",
+    "basketball_nba|totals": "2026-12-25T16:39:17.787397+00:00",
+    "soccer_epl|h2h": "2026-12-25T16:39:17.564408+00:00",
+    "soccer_epl|totals": "2026-12-25T16:39:17.865823+00:00",
     "soccer_germany_bundesliga|h2h": "2026-12-20T00:42:37.444483+00:00",
     "soccer_germany_bundesliga|totals": "2026-12-20T00:42:37.582249+00:00",
     "soccer_italy_serie_a|h2h": "2026-12-20T16:51:12.941551+00:00",
     "soccer_italy_serie_a|totals": "2026-12-20T16:51:13.064012+00:00",
     "soccer_netherlands_eredivisie|h2h": "2026-12-20T16:51:10.946586+00:00",
-    "soccer_portugal_primeira_liga|h2h": "2026-12-25T08:49:53.245621+00:00",
+    "soccer_portugal_primeira_liga|h2h": "2026-12-25T16:39:17.403944+00:00",
     "soccer_spain_la_liga|h2h": "2026-12-21T08:55:06.515180+00:00",
     "soccer_spain_la_liga|totals": "2026-12-21T16:43:05.310892+00:00",
     "soccer_turkey_super_league|h2h": "2026-12-21T08:55:06.343821+00:00"
@@ -527,7 +527,7 @@
     "EV|0b8ecdf8f5e3a8d2aed9fb8c890c0f25|totals@2.5": {
       "alert_type": "VALUE_EV",
       "away_team": "Bournemouth",
-      "closing_fair_odd": 1.825,
+      "closing_fair_odd": 1.834,
       "home_team": "Tottenham Hotspur",
       "kickoff_iso": "2026-12-26T15:00:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 15:00 UTC",
@@ -546,7 +546,7 @@
     "EV|2b7218aa25cf98318a40e6f2469a5c5d|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Oklahoma City Thunder",
-      "closing_fair_odd": 1.531,
+      "closing_fair_odd": 1.601,
       "home_team": "Minnesota Timberwolves",
       "kickoff_iso": "2026-12-26T01:00:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 01:00 UTC",
@@ -603,7 +603,7 @@
     "EV|5b74cd66d034e40568553b0e702b69f1|totals@3.0": {
       "alert_type": "VALUE_EV",
       "away_team": "Nottingham Forest",
-      "closing_fair_odd": 2.04,
+      "closing_fair_odd": 2.096,
       "home_team": "Manchester United",
       "kickoff_iso": "2026-12-27T16:30:00Z",
       "kickoff_str": "Dec 27, 2026 \u2014 16:30 UTC",
@@ -622,7 +622,7 @@
     "EV|66cb0f1b125af7ca4659af3183762b24|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Arsenal",
-      "closing_fair_odd": 1.451,
+      "closing_fair_odd": 1.452,
       "home_team": "Crystal Palace",
       "kickoff_iso": "2026-12-27T19:00:00Z",
       "kickoff_str": "Dec 27, 2026 \u2014 19:00 UTC",
@@ -641,7 +641,7 @@
     "EV|680ffa7384c1137e4ff2049506e55af2|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Liverpool",
-      "closing_fair_odd": 1.565,
+      "closing_fair_odd": 1.545,
       "home_team": "Hull City",
       "kickoff_iso": "2026-12-26T17:30:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 17:30 UTC",
@@ -660,7 +660,7 @@
     "EV|9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Leeds United",
-      "closing_fair_odd": 2.274,
+      "closing_fair_odd": 2.24,
       "home_team": "Aston Villa",
       "kickoff_iso": "2026-12-26T12:30:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 12:30 UTC",
@@ -679,7 +679,7 @@
     "EV|9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5": {
       "alert_type": "VALUE_EV",
       "away_team": "Leeds United",
-      "closing_fair_odd": 1.943,
+      "closing_fair_odd": 1.903,
       "home_team": "Aston Villa",
       "kickoff_iso": "2026-12-26T12:30:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 12:30 UTC",
@@ -698,7 +698,7 @@
     "EV|a6555e8b7252dfb32f1817fc8c59ad83|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "San Antonio Spurs",
-      "closing_fair_odd": 1.52,
+      "closing_fair_odd": 1.585,
       "home_team": "New York Knicks",
       "kickoff_iso": "2026-12-25T17:00:00Z",
       "kickoff_str": "Dec 25, 2026 \u2014 17:00 UTC",
@@ -717,7 +717,7 @@
     "EV|a9308d139486c3c9767c76add61aada4|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Brentford",
-      "closing_fair_odd": 1.722,
+      "closing_fair_odd": 1.723,
       "home_team": "Ipswich Town",
       "kickoff_iso": "2026-12-26T15:00:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 15:00 UTC",
@@ -755,7 +755,7 @@
     "EV|dfd908bad3a3bfcae9e08bf128273b18|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Philadelphia 76ers",
-      "closing_fair_odd": 2.049,
+      "closing_fair_odd": 1.919,
       "home_team": "Los Angeles Lakers",
       "kickoff_iso": "2026-12-25T22:00:00Z",
       "kickoff_str": "Dec 25, 2026 \u2014 22:00 UTC",
@@ -774,7 +774,7 @@
     "EV|e2a2fa09d2bd02cdc67c863c701b4d39|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Brighton and Hove Albion",
-      "closing_fair_odd": 1.931,
+      "closing_fair_odd": 1.938,
       "home_team": "Fulham",
       "kickoff_iso": "2026-12-26T15:00:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 15:00 UTC",
@@ -812,7 +812,7 @@
     "MODEL|9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5": {
       "alert_type": "STAT_MODEL",
       "away_team": "Leeds United",
-      "closing_fair_odd": 2.061,
+      "closing_fair_odd": 2.108,
       "home_team": "Aston Villa",
       "kickoff_iso": "2026-12-26T12:30:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 12:30 UTC",
@@ -831,7 +831,7 @@
     "MODEL|a6555e8b7252dfb32f1817fc8c59ad83|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "San Antonio Spurs",
-      "closing_fair_odd": 1.52,
+      "closing_fair_odd": 1.585,
       "home_team": "New York Knicks",
       "kickoff_iso": "2026-12-25T17:00:00Z",
       "kickoff_str": "Dec 25, 2026 \u2014 17:00 UTC",
@@ -888,7 +888,7 @@
     "MODEL|e2a2fa09d2bd02cdc67c863c701b4d39|totals@2.5": {
       "alert_type": "STAT_MODEL",
       "away_team": "Brighton and Hove Albion",
-      "closing_fair_odd": 2.127,
+      "closing_fair_odd": 2.121,
       "home_team": "Fulham",
       "kickoff_iso": "2026-12-26T15:00:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 15:00 UTC",
@@ -907,7 +907,7 @@
     "STEAM|85a2379bc49135f2759709e55af0c4c6|h2h|Denver Nuggets": {
       "alert_type": "SHARP_STEAM",
       "away_team": "Denver Nuggets",
-      "closing_fair_odd": 1.553,
+      "closing_fair_odd": 1.571,
       "home_team": "Golden State Warriors",
       "kickoff_iso": "2026-12-26T03:30:00Z",
       "kickoff_str": "Dec 26, 2026 \u2014 03:30 UTC",
@@ -938,9 +938,7 @@
     "EV|35e5fdddd98872b3c4efe4a58ce46563|totals@3.0": "2026-12-25T08:49:56.203012+00:00",
     "EV|4d243c3c96b31d13fc381239e6cec042|totals@233.5": "2026-12-20T16:51:12.853419+00:00",
     "EV|4e063d889e9d5d8bc623315204500961|h2h": "2026-12-19T08:35:51.426203+00:00",
-    "EV|4f187b95a94aa710c1110225c05a7313|h2h": "2026-12-18T16:32:49.093147+00:00",
     "EV|5b74cd66d034e40568553b0e702b69f1|totals@3.0": "2026-12-25T08:49:58.414709+00:00",
-    "EV|66284619d2539becc21eabc92bcfdc67|h2h": "2026-12-18T16:32:47.453526+00:00",
     "EV|66cb0f1b125af7ca4659af3183762b24|h2h": "2026-12-25T00:50:38.668929+00:00",
     "EV|680ffa7384c1137e4ff2049506e55af2|h2h": "2026-12-24T16:43:00.077744+00:00",
     "EV|757d17128db67ba3b3eb351149229ff8|h2h": "2026-12-19T08:35:56.992058+00:00",
@@ -956,13 +954,11 @@
     "EV|c12d606772a0fb6a8391f1fb99b89f91|totals@4.5": "2026-12-19T08:36:04.617831+00:00",
     "EV|cfdbc40962627b9044756e16a0cc7bb0|h2h": "2026-12-19T00:48:23.264507+00:00",
     "EV|d60e7fc0690e4dff121a086395e24de4|totals@227.5": "2026-12-24T08:52:01.772709+00:00",
-    "EV|d77966ec6ba0c8de6c15541c939b1485|totals@2.5": "2026-12-18T16:32:50.858166+00:00",
     "EV|dfd908bad3a3bfcae9e08bf128273b18|h2h": "2026-12-24T16:43:06.078312+00:00",
     "EV|e00b62b544ba4129ded230c9b0070d16|h2h": "2026-12-19T00:48:20.973789+00:00",
     "EV|e2a2fa09d2bd02cdc67c863c701b4d39|h2h": "2026-12-24T00:49:59.855060+00:00",
     "EV|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h": "2026-12-23T00:50:55.226212+00:00",
     "EV|eb144fd68b70fe42e639abfb73c195cd|h2h": "2026-12-19T16:31:10.897287+00:00",
-    "EV|f5e520d67f4c776f3b24ba967e835d4c|h2h": "2026-12-18T16:32:45.817629+00:00",
     "EV|f619028bc3348673fa24593a827e1b4f|h2h": "2026-12-20T08:38:52.009227+00:00",
     "INJ|boston celtics_Amari Williams|Out|2026-12-23": "2026-12-23T18:44:18.289782+00:00",
     "INJ|boston celtics_Baylor Scheierman|Out|2026-12-19": "2026-12-19T00:48:10.481286+00:00",
@@ -1022,7 +1018,6 @@
     "INJ|new orleans pelicans_Trendon Watford|Out|2026-12-21": "2026-12-21T01:12:34.172473+00:00",
     "INJ|new orleans pelicans_Zion Williamson|Out|2026-12-23": "2026-12-23T18:44:36.372390+00:00",
     "INJ|new york knicks_Landry Shamet|Out|2026-12-22": "2026-12-22T22:36:46.916640+00:00",
-    "INJ|new york knicks_Mohamed Diawara|Out|2026-12-18": "2026-12-18T16:32:42.872920+00:00",
     "INJ|oklahoma city thunder_Ajay Mitchell|Out|2026-12-19": "2026-12-19T20:28:52.452862+00:00",
     "INJ|oklahoma city thunder_Alex Caruso|Out|2026-12-22": "2026-12-22T00:50:37.834905+00:00",
     "INJ|oklahoma city thunder_Jaylin Williams|Out|2026-12-23": "2026-12-23T00:50:47.435047+00:00",
@@ -1050,7 +1045,6 @@
     "MODEL|a9308d139486c3c9767c76add61aada4|totals@3.0": "2026-12-24T16:43:04.082120+00:00",
     "MODEL|b1721a91fff98ad0e9ea93c9efdff72e|h2h": "2026-12-20T08:38:53.711799+00:00",
     "MODEL|d77966ec6ba0c8de6c15541c939b1485|h2h": "2026-12-19T08:36:08.630792+00:00",
-    "MODEL|dd2aa42799b26ee608f10caf910b2c74|h2h": "2026-12-18T16:32:52.757546+00:00",
     "MODEL|dd9fa39a6ba8816678764ec93ef67b8b|h2h": "2026-12-21T01:12:39.140584+00:00",
     "MODEL|e2a2fa09d2bd02cdc67c863c701b4d39|totals@2.5": "2026-12-24T00:50:01.814034+00:00",
     "MODEL|e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h": "2026-12-22T16:44:44.247755+00:00",
@@ -1076,42 +1070,42 @@
     "054964c59ca26de663dc123ca3d6f0c5|h2h|CF Estrela": {
       "last_prob": 0.23913625222124274,
       "open_prob": 0.24873578443703395,
-      "ts": "2026-12-25T08:49:53.245803+00:00"
+      "ts": "2026-12-25T16:39:17.404350+00:00"
     },
     "054964c59ca26de663dc123ca3d6f0c5|h2h|Draw": {
       "last_prob": 0.2646431828762653,
       "open_prob": 0.26959473134087375,
-      "ts": "2026-12-25T08:49:53.245810+00:00"
+      "ts": "2026-12-25T16:39:17.404356+00:00"
     },
     "054964c59ca26de663dc123ca3d6f0c5|h2h|Santa Clara": {
       "last_prob": 0.49622056490249206,
       "open_prob": 0.4816694842220923,
-      "ts": "2026-12-25T08:49:53.245807+00:00"
+      "ts": "2026-12-25T16:39:17.404354+00:00"
     },
     "0b8ecdf8f5e3a8d2aed9fb8c890c0f25|h2h|Bournemouth": {
-      "last_prob": 0.29562917936382177,
+      "last_prob": 0.29713350829219465,
       "open_prob": 0.3021473747525845,
-      "ts": "2026-12-25T08:49:53.785499+00:00"
+      "ts": "2026-12-25T16:39:17.678972+00:00"
     },
     "0b8ecdf8f5e3a8d2aed9fb8c890c0f25|h2h|Draw": {
-      "last_prob": 0.27010797851208335,
+      "last_prob": 0.26897238068465046,
       "open_prob": 0.26766076678232553,
-      "ts": "2026-12-25T08:49:53.785505+00:00"
+      "ts": "2026-12-25T16:39:17.678978+00:00"
     },
     "0b8ecdf8f5e3a8d2aed9fb8c890c0f25|h2h|Tottenham Hotspur": {
-      "last_prob": 0.43426284212409483,
+      "last_prob": 0.4338941110231548,
       "open_prob": 0.4301918584650901,
-      "ts": "2026-12-25T08:49:53.785502+00:00"
+      "ts": "2026-12-25T16:39:17.678976+00:00"
     },
     "0b8ecdf8f5e3a8d2aed9fb8c890c0f25|totals@2.5|Over": {
-      "last_prob": 0.5480831800499496,
+      "last_prob": 0.5452717573441553,
       "open_prob": 0.5463692457185644,
-      "ts": "2026-12-25T08:49:54.398596+00:00"
+      "ts": "2026-12-25T16:39:17.866322+00:00"
     },
     "0b8ecdf8f5e3a8d2aed9fb8c890c0f25|totals@2.5|Under": {
-      "last_prob": 0.4519168199500504,
+      "last_prob": 0.4547282426558446,
       "open_prob": 0.45363075428143573,
-      "ts": "2026-12-25T08:49:54.398599+00:00"
+      "ts": "2026-12-25T16:39:17.866325+00:00"
     },
     "1331ce0cfba4f97459eee111124cdf66|h2h|Denver Nuggets": {
       "last_prob": 0.4022535886894385,
@@ -1184,24 +1178,24 @@
       "ts": "2026-12-23T16:44:11.863612+00:00"
     },
     "2b7218aa25cf98318a40e6f2469a5c5d|h2h|Minnesota Timberwolves": {
-      "last_prob": 0.6531522798053924,
+      "last_prob": 0.6247704512739187,
       "open_prob": 0.6709812747322318,
-      "ts": "2026-12-25T08:50:00.583759+00:00"
+      "ts": "2026-12-25T16:39:18.083805+00:00"
     },
     "2b7218aa25cf98318a40e6f2469a5c5d|h2h|Oklahoma City Thunder": {
-      "last_prob": 0.34684772019460774,
+      "last_prob": 0.37522954872608133,
       "open_prob": 0.3290187252677683,
-      "ts": "2026-12-25T08:50:00.583762+00:00"
+      "ts": "2026-12-25T16:39:18.083807+00:00"
     },
     "2b7218aa25cf98318a40e6f2469a5c5d|totals@223.5|Over": {
-      "last_prob": 0.495929658593533,
+      "last_prob": 0.5026958895711158,
       "open_prob": 0.495929658593533,
-      "ts": "2026-12-25T08:49:54.047835+00:00"
+      "ts": "2026-12-25T16:39:17.787741+00:00"
     },
     "2b7218aa25cf98318a40e6f2469a5c5d|totals@223.5|Under": {
-      "last_prob": 0.504070341406467,
+      "last_prob": 0.4973041104288842,
       "open_prob": 0.504070341406467,
-      "ts": "2026-12-25T08:49:54.047837+00:00"
+      "ts": "2026-12-25T16:39:17.787742+00:00"
     },
     "2b7218aa25cf98318a40e6f2469a5c5d|totals@224.0|Over": {
       "last_prob": 0.49723275119377053,
@@ -1296,27 +1290,27 @@
     "35e5fdddd98872b3c4efe4a58ce46563|h2h|Chelsea": {
       "last_prob": 0.5844939672919751,
       "open_prob": 0.5850054340551463,
-      "ts": "2026-12-25T08:49:53.788123+00:00"
+      "ts": "2026-12-25T16:39:17.681095+00:00"
     },
     "35e5fdddd98872b3c4efe4a58ce46563|h2h|Coventry City": {
       "last_prob": 0.19975370891615113,
       "open_prob": 0.20071603027909915,
-      "ts": "2026-12-25T08:49:53.788126+00:00"
+      "ts": "2026-12-25T16:39:17.681097+00:00"
     },
     "35e5fdddd98872b3c4efe4a58ce46563|h2h|Draw": {
       "last_prob": 0.2157523237918738,
       "open_prob": 0.2142785356657546,
-      "ts": "2026-12-25T08:49:53.788128+00:00"
+      "ts": "2026-12-25T16:39:17.681099+00:00"
     },
     "35e5fdddd98872b3c4efe4a58ce46563|totals@3.0|Over": {
       "last_prob": 0.5,
       "open_prob": 0.51079006399043,
-      "ts": "2026-12-25T08:49:54.401513+00:00"
+      "ts": "2026-12-25T16:39:17.868464+00:00"
     },
     "35e5fdddd98872b3c4efe4a58ce46563|totals@3.0|Under": {
       "last_prob": 0.5,
       "open_prob": 0.48920993600957,
-      "ts": "2026-12-25T08:49:54.401516+00:00"
+      "ts": "2026-12-25T16:39:17.868465+00:00"
     },
     "4f1841a9aef77583f8479fb1c91b014b|h2h|Draw": {
       "last_prob": 0.10643167688157437,
@@ -1364,89 +1358,89 @@
       "ts": "2026-12-22T16:44:42.014645+00:00"
     },
     "5b74cd66d034e40568553b0e702b69f1|h2h|Draw": {
-      "last_prob": 0.25195865218518637,
+      "last_prob": 0.25287329483811716,
       "open_prob": 0.25650132806656745,
-      "ts": "2026-12-25T08:49:53.788660+00:00"
+      "ts": "2026-12-25T16:39:17.681489+00:00"
     },
     "5b74cd66d034e40568553b0e702b69f1|h2h|Manchester United": {
-      "last_prob": 0.47316697738834285,
+      "last_prob": 0.4774595433038734,
       "open_prob": 0.47052658374915385,
-      "ts": "2026-12-25T08:49:53.788655+00:00"
+      "ts": "2026-12-25T16:39:17.681485+00:00"
     },
     "5b74cd66d034e40568553b0e702b69f1|h2h|Nottingham Forest": {
-      "last_prob": 0.27487437042647084,
+      "last_prob": 0.26966716185800926,
       "open_prob": 0.27297208818427887,
-      "ts": "2026-12-25T08:49:53.788658+00:00"
+      "ts": "2026-12-25T16:39:17.681487+00:00"
     },
     "5b74cd66d034e40568553b0e702b69f1|totals@2.5|Over": {
       "last_prob": 0.6008609609640518,
       "open_prob": 0.5844268324989057,
-      "ts": "2026-12-25T08:49:58.415699+00:00"
+      "ts": "2026-12-25T16:39:17.869305+00:00"
     },
     "5b74cd66d034e40568553b0e702b69f1|totals@2.5|Under": {
       "last_prob": 0.3991390390359482,
       "open_prob": 0.4155731675010944,
-      "ts": "2026-12-25T08:49:58.415704+00:00"
+      "ts": "2026-12-25T16:39:17.869307+00:00"
     },
     "5b74cd66d034e40568553b0e702b69f1|totals@3.0|Over": {
-      "last_prob": 0.49062085815062206,
+      "last_prob": 0.4771674433994812,
       "open_prob": 0.49062085815062206,
-      "ts": "2026-12-25T08:49:56.203842+00:00"
+      "ts": "2026-12-25T16:39:17.868821+00:00"
     },
     "5b74cd66d034e40568553b0e702b69f1|totals@3.0|Under": {
-      "last_prob": 0.5093791418493779,
+      "last_prob": 0.5228325566005187,
       "open_prob": 0.5093791418493779,
-      "ts": "2026-12-25T08:49:56.203847+00:00"
+      "ts": "2026-12-25T16:39:17.868823+00:00"
     },
     "66cb0f1b125af7ca4659af3183762b24|h2h|Arsenal": {
-      "last_prob": 0.6890628479517696,
+      "last_prob": 0.6887126607722523,
       "open_prob": 0.689357572482831,
-      "ts": "2026-12-25T08:49:53.789396+00:00"
+      "ts": "2026-12-25T16:39:17.682034+00:00"
     },
     "66cb0f1b125af7ca4659af3183762b24|h2h|Crystal Palace": {
-      "last_prob": 0.12338849039149678,
+      "last_prob": 0.12338146225128357,
       "open_prob": 0.12351309588190247,
-      "ts": "2026-12-25T08:49:53.789399+00:00"
+      "ts": "2026-12-25T16:39:17.682036+00:00"
     },
     "66cb0f1b125af7ca4659af3183762b24|h2h|Draw": {
-      "last_prob": 0.18754866165673353,
+      "last_prob": 0.18790587697646402,
       "open_prob": 0.18712933163526663,
-      "ts": "2026-12-25T08:49:53.789401+00:00"
+      "ts": "2026-12-25T16:39:17.682038+00:00"
     },
     "66cb0f1b125af7ca4659af3183762b24|totals@3.0|Over": {
-      "last_prob": 0.4852507665288856,
+      "last_prob": 0.48380186708515055,
       "open_prob": 0.49062085815062206,
-      "ts": "2026-12-25T08:49:58.416424+00:00"
+      "ts": "2026-12-25T16:39:17.869797+00:00"
     },
     "66cb0f1b125af7ca4659af3183762b24|totals@3.0|Under": {
-      "last_prob": 0.5147492334711145,
+      "last_prob": 0.5161981329148495,
       "open_prob": 0.5093791418493779,
-      "ts": "2026-12-25T08:49:58.416428+00:00"
+      "ts": "2026-12-25T16:39:17.869799+00:00"
     },
     "680ffa7384c1137e4ff2049506e55af2|h2h|Draw": {
-      "last_prob": 0.20606742731702038,
+      "last_prob": 0.2004715918218879,
       "open_prob": 0.2079333787696061,
-      "ts": "2026-12-25T08:49:53.787594+00:00"
+      "ts": "2026-12-25T16:39:17.680672+00:00"
     },
     "680ffa7384c1137e4ff2049506e55af2|h2h|Hull City": {
-      "last_prob": 0.15515449077631727,
+      "last_prob": 0.15214346539316362,
       "open_prob": 0.15758260180098202,
-      "ts": "2026-12-25T08:49:53.787590+00:00"
+      "ts": "2026-12-25T16:39:17.680668+00:00"
     },
     "680ffa7384c1137e4ff2049506e55af2|h2h|Liverpool": {
-      "last_prob": 0.6387780819066624,
+      "last_prob": 0.6473849427849485,
       "open_prob": 0.6344840194294119,
-      "ts": "2026-12-25T08:49:53.787592+00:00"
+      "ts": "2026-12-25T16:39:17.680670+00:00"
     },
     "680ffa7384c1137e4ff2049506e55af2|totals@3.0|Over": {
-      "last_prob": 0.49062085815062206,
+      "last_prob": 0.5161981329148495,
       "open_prob": 0.49330221416535636,
-      "ts": "2026-12-25T08:49:54.401014+00:00"
+      "ts": "2026-12-25T16:39:17.868105+00:00"
     },
     "680ffa7384c1137e4ff2049506e55af2|totals@3.0|Under": {
-      "last_prob": 0.5093791418493779,
+      "last_prob": 0.48380186708515055,
       "open_prob": 0.5066977858346436,
-      "ts": "2026-12-25T08:49:54.401017+00:00"
+      "ts": "2026-12-25T16:39:17.868107+00:00"
     },
     "69f628aec5d6e8c8d01f3ed078188c6e|h2h|Boston Celtics": {
       "last_prob": 0.8089059726600015,
@@ -1479,29 +1473,29 @@
       "ts": "2026-12-23T00:50:51.877260+00:00"
     },
     "7064340b123ba9c9621fc6e531258efa|h2h|Draw": {
-      "last_prob": 0.2755652693742186,
+      "last_prob": 0.2748310923520495,
       "open_prob": 0.2770814417396338,
-      "ts": "2026-12-25T08:49:53.786999+00:00"
+      "ts": "2026-12-25T16:39:17.680208+00:00"
     },
     "7064340b123ba9c9621fc6e531258efa|h2h|Everton": {
-      "last_prob": 0.5150871117101623,
+      "last_prob": 0.5159469464706989,
       "open_prob": 0.5157552147070461,
-      "ts": "2026-12-25T08:49:53.786994+00:00"
+      "ts": "2026-12-25T16:39:17.680204+00:00"
     },
     "7064340b123ba9c9621fc6e531258efa|h2h|Sunderland": {
-      "last_prob": 0.2093476189156192,
+      "last_prob": 0.20922196117725164,
       "open_prob": 0.20716334355332008,
-      "ts": "2026-12-25T08:49:53.786996+00:00"
+      "ts": "2026-12-25T16:39:17.680206+00:00"
     },
     "7064340b123ba9c9621fc6e531258efa|totals@2.5|Over": {
       "last_prob": 0.43765987054016736,
       "open_prob": 0.4497604500184206,
-      "ts": "2026-12-25T08:49:54.400458+00:00"
+      "ts": "2026-12-25T16:39:17.867702+00:00"
     },
     "7064340b123ba9c9621fc6e531258efa|totals@2.5|Under": {
       "last_prob": 0.5623401294598327,
       "open_prob": 0.5502395499815795,
-      "ts": "2026-12-25T08:49:54.400461+00:00"
+      "ts": "2026-12-25T16:39:17.867704+00:00"
     },
     "7ad4333a30fe80a84de777d5dd36bf15|h2h|Dallas Mavericks": {
       "last_prob": 0.7190680745253601,
@@ -1564,14 +1558,14 @@
       "ts": "2026-12-24T00:50:01.957444+00:00"
     },
     "85a2379bc49135f2759709e55af0c4c6|h2h|Denver Nuggets": {
-      "last_prob": 0.6438947657144615,
+      "last_prob": 0.636463683689989,
       "open_prob": 0.596139576651961,
-      "ts": "2026-12-25T08:50:00.585045+00:00"
+      "ts": "2026-12-25T16:39:18.084792+00:00"
     },
     "85a2379bc49135f2759709e55af0c4c6|h2h|Golden State Warriors": {
-      "last_prob": 0.3561052342855386,
+      "last_prob": 0.36353631631001104,
       "open_prob": 0.4038604233480389,
-      "ts": "2026-12-25T08:50:00.585048+00:00"
+      "ts": "2026-12-25T16:39:18.084795+00:00"
     },
     "85a2379bc49135f2759709e55af0c4c6|totals@233.5|Over": {
       "last_prob": 0.514941563825777,
@@ -1592,6 +1586,16 @@
       "last_prob": 0.5028041871168846,
       "open_prob": 0.5028041871168846,
       "ts": "2026-12-25T00:50:38.900582+00:00"
+    },
+    "85a2379bc49135f2759709e55af0c4c6|totals@235.5|Over": {
+      "last_prob": 0.5076880319025016,
+      "open_prob": 0.5076880319025016,
+      "ts": "2026-12-25T16:39:17.787785+00:00"
+    },
+    "85a2379bc49135f2759709e55af0c4c6|totals@235.5|Under": {
+      "last_prob": 0.4923119680974984,
+      "open_prob": 0.4923119680974984,
+      "ts": "2026-12-25T16:39:17.787787+00:00"
     },
     "85a2379bc49135f2759709e55af0c4c6|totals@236.5|Over": {
       "last_prob": 0.5013566704044596,
@@ -1644,29 +1648,29 @@
       "ts": "2026-12-24T00:50:01.957586+00:00"
     },
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h|Aston Villa": {
-      "last_prob": 0.43984931839438324,
+      "last_prob": 0.4464563864098118,
       "open_prob": 0.4421367033921147,
-      "ts": "2026-12-25T08:49:53.708725+00:00"
+      "ts": "2026-12-25T16:39:17.564650+00:00"
     },
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h|Draw": {
-      "last_prob": 0.2704469631235893,
+      "last_prob": 0.26698222819003736,
       "open_prob": 0.2714645488635723,
-      "ts": "2026-12-25T08:49:53.708730+00:00"
+      "ts": "2026-12-25T16:39:17.564657+00:00"
     },
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h|Leeds United": {
-      "last_prob": 0.2897037184820275,
+      "last_prob": 0.28656138540015086,
       "open_prob": 0.2863987477443131,
-      "ts": "2026-12-25T08:49:53.708728+00:00"
+      "ts": "2026-12-25T16:39:17.564654+00:00"
     },
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5|Over": {
-      "last_prob": 0.5147492334711145,
+      "last_prob": 0.5255371400565584,
       "open_prob": 0.5093791418493779,
-      "ts": "2026-12-25T08:49:54.398209+00:00"
+      "ts": "2026-12-25T16:39:17.866001+00:00"
     },
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5|Under": {
-      "last_prob": 0.4852507665288856,
+      "last_prob": 0.4744628599434417,
       "open_prob": 0.49062085815062206,
-      "ts": "2026-12-25T08:49:54.398212+00:00"
+      "ts": "2026-12-25T16:39:17.866005+00:00"
     },
     "a215e7359254ae74596ad8c6867202ab|h2h|Milwaukee Bucks": {
       "last_prob": 0.17708462870753516,
@@ -1709,14 +1713,34 @@
       "ts": "2026-12-23T00:50:51.877557+00:00"
     },
     "a6555e8b7252dfb32f1817fc8c59ad83|h2h|New York Knicks": {
-      "last_prob": 0.3419696570638432,
+      "last_prob": 0.36894154140104995,
       "open_prob": 0.3654646129440971,
-      "ts": "2026-12-25T08:49:58.695095+00:00"
+      "ts": "2026-12-25T16:39:17.939477+00:00"
     },
     "a6555e8b7252dfb32f1817fc8c59ad83|h2h|San Antonio Spurs": {
-      "last_prob": 0.6580303429361568,
+      "last_prob": 0.63105845859895,
       "open_prob": 0.634535387055903,
-      "ts": "2026-12-25T08:49:58.695098+00:00"
+      "ts": "2026-12-25T16:39:17.939479+00:00"
+    },
+    "a6555e8b7252dfb32f1817fc8c59ad83|totals@212.0|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-25T16:39:17.787595+00:00"
+    },
+    "a6555e8b7252dfb32f1817fc8c59ad83|totals@212.0|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-25T16:39:17.787597+00:00"
+    },
+    "a6555e8b7252dfb32f1817fc8c59ad83|totals@212.5|Over": {
+      "last_prob": 0.48490982675933414,
+      "open_prob": 0.48490982675933414,
+      "ts": "2026-12-25T16:39:17.787557+00:00"
+    },
+    "a6555e8b7252dfb32f1817fc8c59ad83|totals@212.5|Under": {
+      "last_prob": 0.5150901732406659,
+      "open_prob": 0.5150901732406659,
+      "ts": "2026-12-25T16:39:17.787560+00:00"
     },
     "a6555e8b7252dfb32f1817fc8c59ad83|totals@213.5|Over": {
       "last_prob": 0.48778005049028844,
@@ -1739,39 +1763,39 @@
       "ts": "2026-12-24T16:43:02.083914+00:00"
     },
     "a9308d139486c3c9767c76add61aada4|h2h|Brentford": {
-      "last_prob": 0.5808151634496697,
+      "last_prob": 0.5805018810353975,
       "open_prob": 0.5774578880367056,
-      "ts": "2026-12-25T08:49:53.786043+00:00"
+      "ts": "2026-12-25T16:39:17.679450+00:00"
     },
     "a9308d139486c3c9767c76add61aada4|h2h|Draw": {
-      "last_prob": 0.21821538203035215,
+      "last_prob": 0.21840613622832347,
       "open_prob": 0.22050185909270104,
-      "ts": "2026-12-25T08:49:53.786047+00:00"
+      "ts": "2026-12-25T16:39:17.679455+00:00"
     },
     "a9308d139486c3c9767c76add61aada4|h2h|Ipswich Town": {
-      "last_prob": 0.2009694545199782,
+      "last_prob": 0.20109198273627912,
       "open_prob": 0.20204025287059332,
-      "ts": "2026-12-25T08:49:53.786045+00:00"
+      "ts": "2026-12-25T16:39:17.679453+00:00"
     },
     "a9308d139486c3c9767c76add61aada4|totals@2.5|Over": {
       "last_prob": 0.6062795000109508,
       "open_prob": 0.596584902375148,
-      "ts": "2026-12-25T08:49:54.399092+00:00"
+      "ts": "2026-12-25T16:39:17.866709+00:00"
     },
     "a9308d139486c3c9767c76add61aada4|totals@2.5|Under": {
       "last_prob": 0.39372049998904923,
       "open_prob": 0.4034150976248519,
-      "ts": "2026-12-25T08:49:54.399095+00:00"
+      "ts": "2026-12-25T16:39:17.866711+00:00"
     },
     "a9308d139486c3c9767c76add61aada4|totals@3.0|Over": {
       "last_prob": 0.4973041104288842,
       "open_prob": 0.4879372574725241,
-      "ts": "2026-12-25T08:49:54.399593+00:00"
+      "ts": "2026-12-25T16:39:17.867062+00:00"
     },
     "a9308d139486c3c9767c76add61aada4|totals@3.0|Under": {
       "last_prob": 0.5026958895711158,
       "open_prob": 0.512062742527476,
-      "ts": "2026-12-25T08:49:54.399597+00:00"
+      "ts": "2026-12-25T16:39:17.867064+00:00"
     },
     "a93e4f2c350026246c0a25c01fc0ee76|h2h|Acad\u00e9mico de Viseu": {
       "last_prob": 0.12663492273285665,
@@ -1889,24 +1913,24 @@
       "ts": "2026-12-22T16:44:42.014470+00:00"
     },
     "d60e7fc0690e4dff121a086395e24de4|h2h|Boston Celtics": {
-      "last_prob": 0.6753179934547031,
+      "last_prob": 0.6754290554600251,
       "open_prob": 0.6806316130755006,
-      "ts": "2026-12-25T08:50:00.581942+00:00"
+      "ts": "2026-12-25T16:39:18.082412+00:00"
     },
     "d60e7fc0690e4dff121a086395e24de4|h2h|Miami Heat": {
-      "last_prob": 0.32468200654529694,
+      "last_prob": 0.32457094453997504,
       "open_prob": 0.3193683869244995,
-      "ts": "2026-12-25T08:50:00.581945+00:00"
+      "ts": "2026-12-25T16:39:18.082415+00:00"
     },
     "d60e7fc0690e4dff121a086395e24de4|totals@226.5|Over": {
-      "last_prob": 0.5067850033606145,
+      "last_prob": 0.5,
       "open_prob": 0.5013566704044596,
-      "ts": "2026-12-25T08:49:54.047674+00:00"
+      "ts": "2026-12-25T16:39:17.787648+00:00"
     },
     "d60e7fc0690e4dff121a086395e24de4|totals@226.5|Under": {
-      "last_prob": 0.49321499663938545,
+      "last_prob": 0.5,
       "open_prob": 0.4986433295955404,
-      "ts": "2026-12-25T08:49:54.047677+00:00"
+      "ts": "2026-12-25T16:39:17.787650+00:00"
     },
     "d60e7fc0690e4dff121a086395e24de4|totals@227.5|Over": {
       "last_prob": 0.485058436174223,
@@ -1919,24 +1943,24 @@
       "ts": "2026-12-24T08:52:00.087551+00:00"
     },
     "dfd908bad3a3bfcae9e08bf128273b18|h2h|Los Angeles Lakers": {
-      "last_prob": 0.4879372574725241,
+      "last_prob": 0.5210731340701441,
       "open_prob": 0.6035105769038851,
-      "ts": "2026-12-25T08:50:00.582629+00:00"
+      "ts": "2026-12-25T16:39:18.082948+00:00"
     },
     "dfd908bad3a3bfcae9e08bf128273b18|h2h|Philadelphia 76ers": {
-      "last_prob": 0.512062742527476,
+      "last_prob": 0.47892686592985595,
       "open_prob": 0.39648942309611496,
-      "ts": "2026-12-25T08:50:00.582632+00:00"
+      "ts": "2026-12-25T16:39:18.082950+00:00"
     },
     "dfd908bad3a3bfcae9e08bf128273b18|totals@219.5|Over": {
       "last_prob": 0.5,
       "open_prob": 0.5,
-      "ts": "2026-12-25T08:49:54.047776+00:00"
+      "ts": "2026-12-25T16:39:17.787695+00:00"
     },
     "dfd908bad3a3bfcae9e08bf128273b18|totals@219.5|Under": {
       "last_prob": 0.5,
       "open_prob": 0.5,
-      "ts": "2026-12-25T08:49:54.047778+00:00"
+      "ts": "2026-12-25T16:39:17.787697+00:00"
     },
     "dfd908bad3a3bfcae9e08bf128273b18|totals@220.5|Over": {
       "last_prob": 0.5,
@@ -1969,29 +1993,29 @@
       "ts": "2026-12-25T00:50:38.900438+00:00"
     },
     "e2a2fa09d2bd02cdc67c863c701b4d39|h2h|Brighton and Hove Albion": {
-      "last_prob": 0.5179457665946077,
+      "last_prob": 0.5158793378600761,
       "open_prob": 0.5158793378600761,
-      "ts": "2026-12-25T08:49:53.786589+00:00"
+      "ts": "2026-12-25T16:39:17.679891+00:00"
     },
     "e2a2fa09d2bd02cdc67c863c701b4d39|h2h|Draw": {
-      "last_prob": 0.255125804306304,
+      "last_prob": 0.2558919256361436,
       "open_prob": 0.2558919256361436,
-      "ts": "2026-12-25T08:49:53.786594+00:00"
+      "ts": "2026-12-25T16:39:17.679896+00:00"
     },
     "e2a2fa09d2bd02cdc67c863c701b4d39|h2h|Fulham": {
-      "last_prob": 0.22692842909908847,
+      "last_prob": 0.22822873650378012,
       "open_prob": 0.22822873650378012,
-      "ts": "2026-12-25T08:49:53.786592+00:00"
+      "ts": "2026-12-25T16:39:17.679894+00:00"
     },
     "e2a2fa09d2bd02cdc67c863c701b4d39|totals@2.5|Over": {
-      "last_prob": 0.5297987575903796,
+      "last_prob": 0.5286179833910292,
       "open_prob": 0.5373937916615495,
-      "ts": "2026-12-25T08:49:54.400085+00:00"
+      "ts": "2026-12-25T16:39:17.867423+00:00"
     },
     "e2a2fa09d2bd02cdc67c863c701b4d39|totals@2.5|Under": {
-      "last_prob": 0.4702012424096204,
+      "last_prob": 0.4713820166089708,
       "open_prob": 0.46260620833845045,
-      "ts": "2026-12-25T08:49:54.400088+00:00"
+      "ts": "2026-12-25T16:39:17.867425+00:00"
     },
     "e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Detroit Pistons": {
       "last_prob": 0.5091429191670286,
@@ -2084,29 +2108,29 @@
       "ts": "2026-12-23T16:44:11.864344+00:00"
     },
     "ea74062cacb8d0c5b9267b578f2c63db|h2h|Draw": {
-      "last_prob": 0.2320195233030111,
+      "last_prob": 0.2324094906444125,
       "open_prob": 0.22826468675707745,
-      "ts": "2026-12-25T08:49:53.787860+00:00"
+      "ts": "2026-12-25T16:39:17.680884+00:00"
     },
     "ea74062cacb8d0c5b9267b578f2c63db|h2h|Manchester City": {
-      "last_prob": 0.5184843893221827,
+      "last_prob": 0.5182910357713145,
       "open_prob": 0.5204394530261119,
-      "ts": "2026-12-25T08:49:53.787855+00:00"
+      "ts": "2026-12-25T16:39:17.680880+00:00"
     },
     "ea74062cacb8d0c5b9267b578f2c63db|h2h|Newcastle United": {
-      "last_prob": 0.24949608737480622,
+      "last_prob": 0.24929947358427296,
       "open_prob": 0.2512958602168105,
-      "ts": "2026-12-25T08:49:53.787858+00:00"
+      "ts": "2026-12-25T16:39:17.680882+00:00"
     },
     "ea74062cacb8d0c5b9267b578f2c63db|totals@3.0|Over": {
-      "last_prob": 0.5134924658243832,
+      "last_prob": 0.512062742527476,
       "open_prob": 0.5332581490561765,
-      "ts": "2026-12-25T08:49:54.401263+00:00"
+      "ts": "2026-12-25T16:39:17.868287+00:00"
     },
     "ea74062cacb8d0c5b9267b578f2c63db|totals@3.0|Under": {
-      "last_prob": 0.48650753417561676,
+      "last_prob": 0.4879372574725241,
       "open_prob": 0.4667418509438236,
-      "ts": "2026-12-25T08:49:54.401266+00:00"
+      "ts": "2026-12-25T16:39:17.868289+00:00"
     },
     "eb98535bebbe883e46240dc1f45a5edb|h2h|Cleveland Cavaliers": {
       "last_prob": 0.7183641578771954,
