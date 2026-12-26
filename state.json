@@ -443,7 +443,7 @@
     "brooklyn nets_Trey Murphy III": "Day-To-Day",
     "charlotte hornets_Brandon Miller": "Day-To-Day",
     "charlotte hornets_Coby White": "Out",
-    "charlotte hornets_Grayson Allen": "Day-To-Day",
+    "charlotte hornets_Grayson Allen": "Out",
     "charlotte hornets_Kon Knueppel": "Out",
     "charlotte hornets_Moussa Diabate": "Out",
     "chicago bulls_Caleb Wilson": "Out",
@@ -642,7 +642,7 @@
     "washington wizards_Will Riley": "Day-To-Day"
   },
   "last_briefing_date": "2026-12-26",
-  "last_motivation_date": "2026-12-25",
+  "last_motivation_date": "2026-12-26",
   "last_odds_scan_ts": "2026-12-26T16:30:40.694917+00:00",
   "last_scanned": {
     "basketball_nba|h2h": "2026-12-26T16:30:40.694900+00:00",
@@ -734,25 +734,6 @@
       "selection": "Arsenal",
       "sport_key": "soccer_epl",
       "stake_units": 0.53,
-      "tournament": "English Premier League"
-    },
-    "EV|680ffa7384c1137e4ff2049506e55af2|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Liverpool",
-      "closing_fair_odd": 1.613,
-      "home_team": "Hull City",
-      "kickoff_iso": "2026-12-26T17:30:00Z",
-      "kickoff_str": "Dec 26, 2026 \u2014 17:30 UTC",
-      "logged_at": "2026-12-24T16:43:00.077773+00:00",
-      "market": "h2h",
-      "match": "Hull City vs Liverpool",
-      "odd": 1.57,
-      "open_fair_odd": 1.56,
-      "pick_id": "EV|680ffa7384c1137e4ff2049506e55af2|h2h",
-      "point": null,
-      "selection": "Liverpool",
-      "sport_key": "soccer_epl",
-      "stake_units": 0.25,
       "tournament": "English Premier League"
     },
     "EV|a6fc2e76df6f3a0287aa5dd686ed7adf|h2h": {
@@ -849,25 +830,6 @@
       "sport_key": "basketball_nba",
       "stake_units": 0.91,
       "tournament": "NBA Basketball"
-    },
-    "STEAM|680ffa7384c1137e4ff2049506e55af2|h2h|Liverpool": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Liverpool",
-      "closing_fair_odd": 1.613,
-      "home_team": "Hull City",
-      "kickoff_iso": "2026-12-26T17:30:00Z",
-      "kickoff_str": "Dec 26, 2026 \u2014 17:30 UTC",
-      "logged_at": "2026-12-26T08:39:06.545271+00:00",
-      "market": "h2h",
-      "match": "Hull City vs Liverpool",
-      "odd": 1.53,
-      "open_fair_odd": 1.48,
-      "pick_id": "STEAM|680ffa7384c1137e4ff2049506e55af2|h2h|Liverpool",
-      "point": null,
-      "selection": "Liverpool",
-      "sport_key": "soccer_epl",
-      "stake_units": 1.0,
-      "tournament": "English Premier League"
     }
   },
   "sent_alerts": {
@@ -902,6 +864,7 @@
     "INJ|brooklyn nets_Mikel Brown Jr.|Out|2026-12-21": "2026-12-21T18:41:33.140246+00:00",
     "INJ|brooklyn nets_Trey Murphy III|Out|2026-12-21": "2026-12-21T18:41:34.945120+00:00",
     "INJ|charlotte hornets_Coby White|Out|2026-12-26": "2026-12-26T00:49:05.231933+00:00",
+    "INJ|charlotte hornets_Grayson Allen|Out|2026-12-26": "2026-12-26T20:29:14.702864+00:00",
     "INJ|charlotte hornets_Moussa Diabate|Out|2026-12-22": "2026-12-22T22:36:45.153204+00:00",
     "INJ|charlotte hornets_Moussa Diabate|Out|2026-12-25": "2026-12-25T22:36:59.803489+00:00",
     "INJ|chicago bulls_Jalen Smith|Out|2026-12-20": "2026-12-20T00:42:31.739460+00:00",
@@ -935,7 +898,6 @@
     "INJ|la clippers_Keaton Wagler|Out|2026-12-23": "2026-12-23T02:46:14.354013+00:00",
     "INJ|los angeles lakers_Adou Thiero|Out|2026-12-20": "2026-12-20T02:36:14.783399+00:00",
     "INJ|los angeles lakers_Adou Thiero|Out|2026-12-21": "2026-12-21T22:36:55.764705+00:00",
-    "INJ|los angeles lakers_Luka Doncic|Out|2026-12-19": "2026-12-19T20:28:50.680225+00:00",
     "INJ|los angeles lakers_Luka Doncic|Out|2026-12-25": "2026-12-25T02:46:20.347210+00:00",
     "INJ|los angeles lakers_Matisse Thybulle|Out|2026-12-20": "2026-12-20T02:36:13.155882+00:00",
     "INJ|memphis grizzlies_Jaylen Wells|Out|2026-12-22": "2026-12-22T04:46:56.568813+00:00",
@@ -953,7 +915,6 @@
     "INJ|new orleans pelicans_Trendon Watford|Out|2026-12-21": "2026-12-21T01:12:34.172473+00:00",
     "INJ|new orleans pelicans_Zion Williamson|Out|2026-12-23": "2026-12-23T18:44:36.372390+00:00",
     "INJ|new york knicks_Landry Shamet|Out|2026-12-22": "2026-12-22T22:36:46.916640+00:00",
-    "INJ|oklahoma city thunder_Ajay Mitchell|Out|2026-12-19": "2026-12-19T20:28:52.452862+00:00",
     "INJ|oklahoma city thunder_Alex Caruso|Out|2026-12-22": "2026-12-22T00:50:37.834905+00:00",
     "INJ|oklahoma city thunder_Jaylin Williams|Out|2026-12-23": "2026-12-23T00:50:47.435047+00:00",
     "INJ|orlando magic_Goga Bitadze|Out|2026-12-20": "2026-12-20T04:36:30.536940+00:00",
@@ -1960,11 +1921,11 @@
     }
   },
   "stats": {
-    "clv_count": 126,
-    "clv_sum": 0.1488641002462633,
-    "losses": 49,
+    "clv_count": 128,
+    "clv_sum": 0.07074878716504818,
+    "losses": 51,
     "pushes": 2,
-    "units": 9.8,
+    "units": 8.55,
     "wins": 75
   }
 }
