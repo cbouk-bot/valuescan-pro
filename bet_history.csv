@@ -120,7 +120,7 @@ MODEL|a6555e8b7252dfb32f1817fc8c59ad83|h2h,2026-12-24 08:52,STAT_MODEL,NBA Baske
 EV|680ffa7384c1137e4ff2049506e55af2|h2h,2026-12-24 16:43,VALUE_EV,English Premier League,Hull City vs Liverpool,"Dec 26, 2026 — 17:30 UTC",Match Winner,Liverpool@1.57,1.57,0.93,0.25,,PENDING,0.0
 EV|35e5fdddd98872b3c4efe4a58ce46563|h2h,2026-12-24 16:43,VALUE_EV,English Premier League,Coventry City vs Chelsea,"Dec 27, 2026 — 14:00 UTC",Match Winner,Chelsea@1.72,1.72,0.62,0.25,,PENDING,0.0
 MODEL|a9308d139486c3c9767c76add61aada4|totals@3.0,2026-12-24 16:43,STAT_MODEL,English Premier League,Ipswich Town vs Brentford,"Dec 26, 2026 — 15:00 UTC",Over/Under,Over@2.01,2.01,16.92,1.0,,PENDING,0.0
-EV|dfd908bad3a3bfcae9e08bf128273b18|h2h,2026-12-24 16:43,VALUE_EV,NBA Basketball,Los Angeles Lakers vs Philadelphia 76ers,"Dec 25, 2026 — 22:00 UTC",Match Winner,Los Angeles Lakers@1.67,1.67,0.79,0.25,,PENDING,0.0
+EV|dfd908bad3a3bfcae9e08bf128273b18|h2h,2026-12-24 16:43,VALUE_EV,NBA Basketball,Los Angeles Lakers vs Philadelphia 76ers,"Dec 25, 2026 — 22:00 UTC",Match Winner,Los Angeles Lakers@1.67,1.67,0.79,0.25,-12.98,LOSS,-0.25
 EV|2b7218aa25cf98318a40e6f2469a5c5d|h2h,2026-12-24 16:43,VALUE_EV,NBA Basketball,Minnesota Timberwolves vs Oklahoma City Thunder,"Dec 26, 2026 — 01:00 UTC",Match Winner,Minnesota Timberwolves@1.5,1.5,0.65,0.25,,PENDING,0.0
 EV|66cb0f1b125af7ca4659af3183762b24|h2h,2026-12-25 00:50,VALUE_EV,English Premier League,Crystal Palace vs Arsenal,"Dec 27, 2026 — 19:00 UTC",Match Winner,Arsenal@1.48,1.48,2.02,0.53,,PENDING,0.0
 EV|9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5,2026-12-25 00:50,VALUE_EV,English Premier League,Aston Villa vs Leeds United,"Dec 26, 2026 — 12:30 UTC",Over/Under,Over@1.95,1.95,0.66,0.25,,PENDING,0.0
