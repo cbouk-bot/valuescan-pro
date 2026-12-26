@@ -864,25 +864,6 @@
       "sport_key": "soccer_epl",
       "stake_units": 1.0,
       "tournament": "English Premier League"
-    },
-    "STEAM|85a2379bc49135f2759709e55af0c4c6|h2h|Denver Nuggets": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Denver Nuggets",
-      "closing_fair_odd": 1.608,
-      "home_team": "Golden State Warriors",
-      "kickoff_iso": "2026-12-26T03:30:00Z",
-      "kickoff_str": "Dec 26, 2026 \u2014 03:30 UTC",
-      "logged_at": "2026-12-25T00:50:44.562667+00:00",
-      "market": "h2h",
-      "match": "Golden State Warriors vs Denver Nuggets",
-      "odd": 1.55,
-      "open_fair_odd": 1.55,
-      "pick_id": "STEAM|85a2379bc49135f2759709e55af0c4c6|h2h|Denver Nuggets",
-      "point": null,
-      "selection": "Denver Nuggets",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
     }
   },
   "sent_alerts": {
@@ -2082,11 +2063,11 @@
     }
   },
   "stats": {
-    "clv_count": 114,
-    "clv_sum": 0.09470595648490754,
+    "clv_count": 115,
+    "clv_sum": 0.05863630474361403,
     "losses": 42,
     "pushes": 2,
-    "units": 10.97,
-    "wins": 70
+    "units": 11.52,
+    "wins": 71
   }
 }
