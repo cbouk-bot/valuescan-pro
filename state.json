@@ -462,13 +462,13 @@
     "milwaukee bucks_Nate Ament": "Out",
     "milwaukee bucks_Tyler Herro": "Out",
     "minnesota timberwolves_Anthony Edwards": "Out",
-    "minnesota timberwolves_Bones Hyland": "Out",
+    "minnesota timberwolves_Bones Hyland": "Day-To-Day",
     "minnesota timberwolves_Donte DiVincenzo": "Out",
-    "minnesota timberwolves_Jaylen Clark": "Out",
+    "minnesota timberwolves_Jaylen Clark": "Day-To-Day",
     "minnesota timberwolves_Joan Beringer": "Out",
-    "minnesota timberwolves_Jonathan Kuminga": "Out",
+    "minnesota timberwolves_Jonathan Kuminga": "Day-To-Day",
     "minnesota timberwolves_LaMelo Ball": "Out",
-    "minnesota timberwolves_Terrence Shannon Jr.": "Out",
+    "minnesota timberwolves_Terrence Shannon Jr.": "Day-To-Day",
     "new orleans pelicans_AJ Johnson": "Day-To-Day",
     "new orleans pelicans_Bennedict Mathurin": "Out",
     "new orleans pelicans_Bryce McGowens": "Day-To-Day",
@@ -598,25 +598,6 @@
       "sport_key": "soccer_epl",
       "stake_units": 0.25,
       "tournament": "English Premier League"
-    },
-    "EV|2b7218aa25cf98318a40e6f2469a5c5d|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Oklahoma City Thunder",
-      "closing_fair_odd": 1.643,
-      "home_team": "Minnesota Timberwolves",
-      "kickoff_iso": "2026-12-26T01:00:00Z",
-      "kickoff_str": "Dec 26, 2026 \u2014 01:00 UTC",
-      "logged_at": "2026-12-24T16:43:07.902391+00:00",
-      "market": "h2h",
-      "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
-      "odd": 1.5,
-      "open_fair_odd": 1.49,
-      "pick_id": "EV|2b7218aa25cf98318a40e6f2469a5c5d|h2h",
-      "point": null,
-      "selection": "Minnesota Timberwolves",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
     },
     "EV|35e5fdddd98872b3c4efe4a58ce46563|h2h": {
       "alert_type": "VALUE_EV",
@@ -2101,11 +2082,11 @@
     }
   },
   "stats": {
-    "clv_count": 113,
-    "clv_sum": 0.18174186640578405,
-    "losses": 41,
+    "clv_count": 114,
+    "clv_sum": 0.09470595648490754,
+    "losses": 42,
     "pushes": 2,
-    "units": 11.22,
+    "units": 10.97,
     "wins": 70
   }
 }
