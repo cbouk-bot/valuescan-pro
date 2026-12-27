@@ -489,7 +489,8 @@
     "charlotte hornets_Coby White": "Out",
     "charlotte hornets_Grayson Allen": "Day-To-Day",
     "charlotte hornets_Kon Knueppel": "Out",
-    "charlotte hornets_Moussa Diabate": "Day-To-Day",
+    "charlotte hornets_Moussa Diabate": "Out",
+    "charlotte hornets_Naz Reid": "Out",
     "chicago bulls_Caleb Wilson": "Out",
     "chicago bulls_Jalen Smith": "Out",
     "chicago bulls_Josh Giddey": "Day-To-Day",
@@ -620,7 +621,7 @@
     "orlando magic_Franz Wagner": "Out",
     "orlando magic_Goga Bitadze": "Out",
     "orlando magic_Izaiyah Nelson": "Out",
-    "orlando magic_Jase Richardson": "Day-To-Day",
+    "orlando magic_Jase Richardson": "Out",
     "orlando magic_Jonathan Isaac": "Out",
     "orlando magic_Kevin Porter Jr.": "Day-To-Day",
     "orlando magic_Noah Penda": "Out",
@@ -646,7 +647,7 @@
     "portland trail blazers_Damian Lillard": "Out",
     "portland trail blazers_Ja Morant": "Day-To-Day",
     "portland trail blazers_Jrue Holiday": "Day-To-Day",
-    "portland trail blazers_Robert Williams III": "Day-To-Day",
+    "portland trail blazers_Robert Williams III": "Out",
     "portland trail blazers_Shaedon Sharpe": "Out",
     "portland trail blazers_Toumani Camara": "Day-To-Day",
     "portland trail blazers_Vit Krejci": "Out",
@@ -660,11 +661,12 @@
     "san antonio spurs_Devin Vassell": "Day-To-Day",
     "san antonio spurs_Dylan Harper": "Day-To-Day",
     "san antonio spurs_Jayden Quaintance": "Out",
+    "san antonio spurs_Jordan McLaughlin": "Day-To-Day",
     "san antonio spurs_Keldon Johnson": "Out",
     "san antonio spurs_Luke Kornet": "Day-To-Day",
     "san antonio spurs_Maliq Brown": "Day-To-Day",
     "san antonio spurs_Tobias Harris": "Out",
-    "san antonio spurs_Victor Wembanyama": "Day-To-Day",
+    "san antonio spurs_Victor Wembanyama": "Out",
     "toronto raptors_Allen Graves": "Day-To-Day",
     "toronto raptors_Collin Murray-Boyles": "Out",
     "toronto raptors_Jakob Poeltl": "Out",
@@ -678,13 +680,13 @@
     "utah jazz_Darryn Peterson": "Out",
     "utah jazz_Jaren Jackson Jr.": "Out",
     "utah jazz_Josh Green": "Out",
-    "utah jazz_Jusuf Nurkic": "Day-To-Day",
+    "utah jazz_Jusuf Nurkic": "Out",
     "utah jazz_Lauri Markkanen": "Day-To-Day",
     "washington wizards_Alex Sarr": "Day-To-Day",
     "washington wizards_Anthony Davis": "Day-To-Day",
     "washington wizards_Jamir Watkins": "Out",
     "washington wizards_Justin Champagnie": "Out",
-    "washington wizards_Kyshawn George": "Day-To-Day",
+    "washington wizards_Kyshawn George": "Out",
     "washington wizards_Tre Johnson": "Day-To-Day",
     "washington wizards_Tristan Vukcevic": "Out",
     "washington wizards_Will Riley": "Day-To-Day"
@@ -725,25 +727,6 @@
       "selection": "Leeds United",
       "sport_key": "soccer_epl",
       "stake_units": 0.25,
-      "tournament": "English Premier League"
-    },
-    "EV|5b74cd66d034e40568553b0e702b69f1|totals@3.0": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Nottingham Forest",
-      "closing_fair_odd": 2.123,
-      "home_team": "Manchester United",
-      "kickoff_iso": "2026-12-27T16:30:00Z",
-      "kickoff_str": "Dec 27, 2026 \u2014 16:30 UTC",
-      "logged_at": "2026-12-25T08:49:58.414741+00:00",
-      "market": "totals",
-      "match": "Manchester United vs Nottingham Forest",
-      "odd": 2.11,
-      "open_fair_odd": 2.04,
-      "pick_id": "EV|5b74cd66d034e40568553b0e702b69f1|totals@3.0",
-      "point": 3.0,
-      "selection": "Over",
-      "sport_key": "soccer_epl",
-      "stake_units": 0.4,
       "tournament": "English Premier League"
     },
     "EV|66cb0f1b125af7ca4659af3183762b24|h2h": {
@@ -848,11 +831,9 @@
     "ARB|ea74062cacb8d0c5b9267b578f2c63db|h2h": "2026-12-26T08:39:08.325804+00:00",
     "EV|0b8ecdf8f5e3a8d2aed9fb8c890c0f25|totals@2.5": "2026-12-25T00:50:42.503752+00:00",
     "EV|11f8dde7b5944d106be79aee8c88f4db|h2h": "2026-12-27T16:31:41.854795+00:00",
-    "EV|2876473402d898662157c4c2fbf7a033|totals@2.0": "2026-12-20T16:51:14.742586+00:00",
     "EV|2b7218aa25cf98318a40e6f2469a5c5d|h2h": "2026-12-24T16:43:07.902360+00:00",
     "EV|35e5fdddd98872b3c4efe4a58ce46563|h2h": "2026-12-24T16:43:01.953815+00:00",
     "EV|35e5fdddd98872b3c4efe4a58ce46563|totals@3.0": "2026-12-25T08:49:56.203012+00:00",
-    "EV|4d243c3c96b31d13fc381239e6cec042|totals@233.5": "2026-12-20T16:51:12.853419+00:00",
     "EV|5b74cd66d034e40568553b0e702b69f1|totals@3.0": "2026-12-25T08:49:58.414709+00:00",
     "EV|66cb0f1b125af7ca4659af3183762b24|h2h": "2026-12-25T00:50:38.668929+00:00",
     "EV|680ffa7384c1137e4ff2049506e55af2|h2h": "2026-12-24T16:43:00.077744+00:00",
@@ -879,6 +860,8 @@
     "INJ|charlotte hornets_Grayson Allen|Out|2026-12-26": "2026-12-26T20:29:14.702864+00:00",
     "INJ|charlotte hornets_Moussa Diabate|Out|2026-12-22": "2026-12-22T22:36:45.153204+00:00",
     "INJ|charlotte hornets_Moussa Diabate|Out|2026-12-25": "2026-12-25T22:36:59.803489+00:00",
+    "INJ|charlotte hornets_Moussa Diabate|Out|2026-12-27": "2026-12-27T18:35:56.912908+00:00",
+    "INJ|charlotte hornets_Naz Reid|Out|2026-12-27": "2026-12-27T18:35:55.133772+00:00",
     "INJ|chicago bulls_Jalen Smith|Out|2026-12-22": "2026-12-22T20:39:22.563978+00:00",
     "INJ|chicago bulls_Patrick Williams|Out|2026-12-26": "2026-12-26T18:34:45.235402+00:00",
     "INJ|cleveland cavaliers_Jaylon Tyson|Out|2026-12-23": "2026-12-23T18:44:29.180878+00:00",
@@ -930,12 +913,14 @@
     "INJ|oklahoma city thunder_Jaylin Williams|Out|2026-12-23": "2026-12-23T00:50:47.435047+00:00",
     "INJ|oklahoma city thunder_Shai Gilgeous-Alexander|Out|2026-12-27": "2026-12-27T00:47:00.267763+00:00",
     "INJ|orlando magic_Jase Richardson|Out|2026-12-26": "2026-12-26T18:34:46.990723+00:00",
+    "INJ|orlando magic_Jase Richardson|Out|2026-12-27": "2026-12-27T18:35:58.675193+00:00",
     "INJ|philadelphia 76ers_Joel Embiid|Out|2026-12-20": "2026-12-20T22:41:30.558240+00:00",
     "INJ|philadelphia 76ers_LeBron James|Out|2026-12-22": "2026-12-22T22:36:48.671474+00:00",
     "INJ|phoenix suns_Dillon Brooks|Out|2026-12-20": "2026-12-20T20:47:35.085624+00:00",
     "INJ|phoenix suns_Dillon Brooks|Out|2026-12-21": "2026-12-21T20:36:06.678619+00:00",
     "INJ|phoenix suns_Dillon Brooks|Out|2026-12-23": "2026-12-23T00:50:49.066003+00:00",
     "INJ|portland trail blazers_Ja Morant|Out|2026-12-22": "2026-12-22T02:47:47.545294+00:00",
+    "INJ|portland trail blazers_Robert Williams III|Out|2026-12-27": "2026-12-27T18:36:00.452629+00:00",
     "INJ|sacramento kings_Leaky Black|Out|2026-12-23": "2026-12-23T22:36:20.603118+00:00",
     "INJ|sacramento kings_Leaky Black|Out|2026-12-26": "2026-12-26T22:29:14.139039+00:00",
     "INJ|toronto raptors_Jakob Poeltl|Out|2026-12-20": "2026-12-20T20:47:36.849814+00:00",
@@ -1215,16 +1200,6 @@
       "last_prob": 0.5,
       "open_prob": 0.5,
       "ts": "2026-12-25T00:50:38.900512+00:00"
-    },
-    "2b7218aa25cf98318a40e6f2469a5c5d|totals@225.5|Over": {
-      "last_prob": 0.4986433295955404,
-      "open_prob": 0.4986433295955404,
-      "ts": "2026-12-24T16:43:02.084174+00:00"
-    },
-    "2b7218aa25cf98318a40e6f2469a5c5d|totals@225.5|Under": {
-      "last_prob": 0.5013566704044596,
-      "open_prob": 0.5013566704044596,
-      "ts": "2026-12-24T16:43:02.084177+00:00"
     },
     "3301eda55963f5f3b07831c63daf38c8|h2h|Chicago Bulls": {
       "last_prob": 0.36703590388511464,
@@ -1621,16 +1596,6 @@
       "open_prob": 0.4923119680974984,
       "ts": "2026-12-26T00:49:08.027469+00:00"
     },
-    "85a2379bc49135f2759709e55af0c4c6|totals@236.5|Over": {
-      "last_prob": 0.5013566704044596,
-      "open_prob": 0.5013566704044596,
-      "ts": "2026-12-24T16:43:02.084254+00:00"
-    },
-    "85a2379bc49135f2759709e55af0c4c6|totals@236.5|Under": {
-      "last_prob": 0.4986433295955404,
-      "open_prob": 0.4986433295955404,
-      "ts": "2026-12-24T16:43:02.084257+00:00"
-    },
     "85f79b3f855635cf843b25a46139b0d8|h2h|Braga": {
       "last_prob": 0.5643757269661945,
       "open_prob": 0.5858531396362683,
@@ -1780,16 +1745,6 @@
       "last_prob": 0.5122199495097115,
       "open_prob": 0.49321499663938545,
       "ts": "2026-12-25T08:49:54.047601+00:00"
-    },
-    "a6555e8b7252dfb32f1817fc8c59ad83|totals@214.5|Over": {
-      "last_prob": 0.48233316914634533,
-      "open_prob": 0.4986433295955404,
-      "ts": "2026-12-24T16:43:02.083909+00:00"
-    },
-    "a6555e8b7252dfb32f1817fc8c59ad83|totals@214.5|Under": {
-      "last_prob": 0.5176668308536547,
-      "open_prob": 0.5013566704044596,
-      "ts": "2026-12-24T16:43:02.083914+00:00"
     },
     "a6fc2e76df6f3a0287aa5dd686ed7adf|h2h|Orlando Magic": {
       "last_prob": 0.5985384040540693,
@@ -2156,16 +2111,6 @@
       "open_prob": 0.5,
       "ts": "2026-12-25T08:49:54.047739+00:00"
     },
-    "dfd908bad3a3bfcae9e08bf128273b18|totals@222.5|Over": {
-      "last_prob": 0.49929663876606795,
-      "open_prob": 0.49929663876606795,
-      "ts": "2026-12-24T16:43:02.084093+00:00"
-    },
-    "dfd908bad3a3bfcae9e08bf128273b18|totals@222.5|Under": {
-      "last_prob": 0.5007033612339321,
-      "open_prob": 0.5007033612339321,
-      "ts": "2026-12-24T16:43:02.084096+00:00"
-    },
     "dfd908bad3a3bfcae9e08bf128273b18|totals@223.5|Over": {
       "last_prob": 0.5028041871168846,
       "open_prob": 0.5028041871168846,
@@ -2308,11 +2253,11 @@
     }
   },
   "stats": {
-    "clv_count": 135,
-    "clv_sum": 0.07720343348938896,
-    "losses": 53,
+    "clv_count": 136,
+    "clv_sum": 0.07108002322090079,
+    "losses": 54,
     "pushes": 2,
-    "units": 8.89,
+    "units": 8.49,
     "wins": 80
   }
 }
