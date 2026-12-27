@@ -133,7 +133,7 @@ STEAM|680ffa7384c1137e4ff2049506e55af2|h2h|Liverpool,2026-12-26 08:39,SHARP_STEA
 EV|a9308d139486c3c9767c76add61aada4|totals@2.5,2026-12-26 08:39,VALUE_EV,English Premier League,Ipswich Town vs Brentford,"Dec 26, 2026 — 15:00 UTC",Over/Under,Over@1.65,1.65,0.42,0.25,0.61,LOSS,-0.25
 MODEL|de67d90d643a0a3e7b6c41da95a1a0a5|h2h,2026-12-26 08:39,STAT_MODEL,NBA Basketball,Washington Wizards vs Portland Trail Blazers,"Dec 26, 2026 — 18:10 UTC",Match Winner,Portland Trail Blazers@1.47,1.47,4.56,0.91,-0.74,LOSS,-0.91
 MODEL|6d44f442ccd625d5aa74066003030039|h2h,2026-12-26 08:39,STAT_MODEL,NBA Basketball,Utah Jazz vs Indiana Pacers,"Dec 26, 2026 — 22:10 UTC",Match Winner,Indiana Pacers@1.67,1.67,9.78,1.0,-5.22,WIN,0.67
-EV|a6fc2e76df6f3a0287aa5dd686ed7adf|h2h,2026-12-26 08:39,VALUE_EV,NBA Basketball,Orlando Magic vs Toronto Raptors,"Dec 27, 2026 — 00:10 UTC",Match Winner,Orlando Magic@1.65,1.65,0.8,0.25,,PENDING,0.0
+EV|a6fc2e76df6f3a0287aa5dd686ed7adf|h2h,2026-12-26 08:39,VALUE_EV,NBA Basketball,Orlando Magic vs Toronto Raptors,"Dec 27, 2026 — 00:10 UTC",Match Winner,Orlando Magic@1.65,1.65,0.8,0.25,-1.26,WIN,0.16
 EV|ea74062cacb8d0c5b9267b578f2c63db|h2h,2026-12-26 16:30,VALUE_EV,English Premier League,Newcastle United vs Manchester City,"Dec 26, 2026 — 20:00 UTC",Match Winner,Manchester City@2.03,2.03,1.21,0.25,1.0,WIN,0.26
-EV|a6fc2e76df6f3a0287aa5dd686ed7adf|totals@216.5,2026-12-26 16:30,VALUE_EV,NBA Basketball,Orlando Magic vs Toronto Raptors,"Dec 27, 2026 — 00:10 UTC",Over/Under,Under@1.93,1.93,0.77,0.25,,PENDING,0.0
+EV|a6fc2e76df6f3a0287aa5dd686ed7adf|totals@216.5,2026-12-26 16:30,VALUE_EV,NBA Basketball,Orlando Magic vs Toronto Raptors,"Dec 27, 2026 — 00:10 UTC",Over/Under,Under@1.93,1.93,0.77,0.25,0.52,WIN,0.23
 EV|bcbe960e6a5b39536305f784e72be6c9|totals@2.5,2026-12-27 00:47,VALUE_EV,English Premier League,Everton vs Manchester City,"Dec 29, 2026 — 20:15 UTC",Over/Under,Over@1.69,1.69,0.47,0.25,,PENDING,0.0
