@@ -137,3 +137,6 @@ EV|a6fc2e76df6f3a0287aa5dd686ed7adf|h2h,2026-12-26 08:39,VALUE_EV,NBA Basketball
 EV|ea74062cacb8d0c5b9267b578f2c63db|h2h,2026-12-26 16:30,VALUE_EV,English Premier League,Newcastle United vs Manchester City,"Dec 26, 2026 — 20:00 UTC",Match Winner,Manchester City@2.03,2.03,1.21,0.25,1.0,WIN,0.26
 EV|a6fc2e76df6f3a0287aa5dd686ed7adf|totals@216.5,2026-12-26 16:30,VALUE_EV,NBA Basketball,Orlando Magic vs Toronto Raptors,"Dec 27, 2026 — 00:10 UTC",Over/Under,Under@1.93,1.93,0.77,0.25,0.52,WIN,0.23
 EV|bcbe960e6a5b39536305f784e72be6c9|totals@2.5,2026-12-27 00:47,VALUE_EV,English Premier League,Everton vs Manchester City,"Dec 29, 2026 — 20:15 UTC",Over/Under,Over@1.69,1.69,0.47,0.25,,PENDING,0.0
+MODEL|c9278850beae8cad061017701480f1cd|h2h,2026-12-27 08:39,STAT_MODEL,NBA Basketball,Sacramento Kings vs Utah Jazz,"Dec 27, 2026 — 23:10 UTC",Match Winner,Utah Jazz@1.76,1.76,9.39,1.0,,PENDING,0.0
+EV|c15b99332759d26013dbcfb249f371cb|h2h,2026-12-27 08:39,VALUE_EV,NBA Basketball,Detroit Pistons vs Portland Trail Blazers,"Dec 28, 2026 — 00:10 UTC",Match Winner,Detroit Pistons@1.74,1.74,1.84,0.31,,PENDING,0.0
+MODEL|63b6ce78d173fb2b424ca34daf663502|h2h,2026-12-27 08:39,STAT_MODEL,NBA Basketball,Los Angeles Lakers vs Memphis Grizzlies,"Dec 28, 2026 — 02:10 UTC",Match Winner,Memphis Grizzlies@2.22,2.22,15.62,1.0,,PENDING,0.0
