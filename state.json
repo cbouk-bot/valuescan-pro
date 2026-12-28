@@ -625,7 +625,7 @@
     "detroit pistons_Paul Reed": "Out",
     "detroit pistons_Taurean Prince": "Out",
     "detroit pistons_Tolu Smith": "Out",
-    "golden state warriors_Al Horford": "Day-To-Day",
+    "golden state warriors_Al Horford": "Out",
     "golden state warriors_Charles Bassey": "Day-To-Day",
     "golden state warriors_De'Anthony Melton": "Out",
     "golden state warriors_Draymond Green": "Out",
@@ -634,7 +634,7 @@
     "golden state warriors_Jimmy Butler III": "Out",
     "golden state warriors_Kristaps Porzingis": "Out",
     "golden state warriors_Moses Moody": "Out",
-    "golden state warriors_Stephen Curry": "Day-To-Day",
+    "golden state warriors_Stephen Curry": "Out",
     "houston rockets_Alperen Sengun": "Day-To-Day",
     "houston rockets_Fred VanVleet": "Day-To-Day",
     "houston rockets_Jabari Smith Jr.": "Day-To-Day",
@@ -988,25 +988,6 @@
       "stake_units": 1.0,
       "tournament": "English Premier League"
     },
-    "MODEL|63b6ce78d173fb2b424ca34daf663502|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Memphis Grizzlies",
-      "closing_fair_odd": 1.923,
-      "home_team": "Los Angeles Lakers",
-      "kickoff_iso": "2026-12-28T02:10:00Z",
-      "kickoff_str": "Dec 28, 2026 \u2014 02:10 UTC",
-      "logged_at": "2026-12-27T08:39:32.281854+00:00",
-      "market": "h2h",
-      "match": "Los Angeles Lakers vs Memphis Grizzlies",
-      "odd": 2.22,
-      "open_fair_odd": 2.265,
-      "pick_id": "MODEL|63b6ce78d173fb2b424ca34daf663502|h2h",
-      "point": null,
-      "selection": "Memphis Grizzlies",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
     "MODEL|7173e037440dfe4d2677523af25d7a9c|totals@2.5": {
       "alert_type": "STAT_MODEL",
       "away_team": "Nottingham Forest",
@@ -1025,25 +1006,6 @@
       "sport_key": "soccer_epl",
       "stake_units": 1.0,
       "tournament": "English Premier League"
-    },
-    "STEAM|0c4be7559b2ad55500930c8d4fb66a9f|h2h|Golden State Warriors": {
-      "alert_type": "SHARP_STEAM",
-      "away_team": "Minnesota Timberwolves",
-      "closing_fair_odd": 1.96,
-      "home_team": "Golden State Warriors",
-      "kickoff_iso": "2026-12-28T01:40:00Z",
-      "kickoff_str": "Dec 28, 2026 \u2014 01:40 UTC",
-      "logged_at": "2026-12-28T00:51:45.632669+00:00",
-      "market": "h2h",
-      "match": "Golden State Warriors vs Minnesota Timberwolves",
-      "odd": 1.96,
-      "open_fair_odd": 1.96,
-      "pick_id": "STEAM|0c4be7559b2ad55500930c8d4fb66a9f|h2h|Golden State Warriors",
-      "point": null,
-      "selection": "Golden State Warriors",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
     }
   },
   "sent_alerts": {
@@ -1102,11 +1064,12 @@
     "INJ|detroit pistons_John Collins|Out|2026-12-27": "2026-12-27T02:44:34.520916+00:00",
     "INJ|detroit pistons_Tolu Smith|Out|2026-12-27": "2026-12-27T22:32:13.584639+00:00",
     "INJ|golden state warriors_Al Horford|Out|2026-12-22": "2026-12-22T20:39:24.424946+00:00",
+    "INJ|golden state warriors_Al Horford|Out|2026-12-28": "2026-12-28T05:01:49.616279+00:00",
     "INJ|golden state warriors_Draymond Green|Out|2026-12-22": "2026-12-22T20:39:26.149674+00:00",
     "INJ|golden state warriors_Stephen Curry|Out|2026-12-22": "2026-12-22T20:39:27.946687+00:00",
+    "INJ|golden state warriors_Stephen Curry|Out|2026-12-28": "2026-12-28T05:01:51.440470+00:00",
     "INJ|houston rockets_Jabari Smith Jr.|Out|2026-12-22": "2026-12-22T18:43:20.764517+00:00",
     "INJ|indiana pacers_Aaron Nesmith|Out|2026-12-27": "2026-12-27T20:29:24.660993+00:00",
-    "INJ|indiana pacers_Braden Smith|Out|2026-12-21": "2026-12-21T04:55:36.888710+00:00",
     "INJ|indiana pacers_Johnny Furphy|Out|2026-12-28": "2026-12-28T00:51:22.503171+00:00",
     "INJ|indiana pacers_Pascal Siakam|Out|2026-12-27": "2026-12-27T20:29:26.424263+00:00",
     "INJ|indiana pacers_T.J. McConnell|Out|2026-12-22": "2026-12-22T02:47:45.931229+00:00",
@@ -2701,11 +2664,11 @@
     }
   },
   "stats": {
-    "clv_count": 139,
-    "clv_sum": 0.0671913861235427,
-    "losses": 55,
+    "clv_count": 141,
+    "clv_sum": 0.2216375639706567,
+    "losses": 56,
     "pushes": 2,
-    "units": 8.95,
-    "wins": 82
+    "units": 8.91,
+    "wins": 83
   }
 }
