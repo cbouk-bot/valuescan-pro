@@ -153,3 +153,10 @@ STEAM|0c4be7559b2ad55500930c8d4fb66a9f|h2h|Golden State Warriors,2026-12-28 00:5
 EV|7b8e9fbe2e01f6d226912da50200056b|totals@2.5,2026-12-28 08:57,VALUE_EV,English Premier League,Tottenham Hotspur vs Brighton and Hove Albion,"Dec 29, 2026 — 19:30 UTC",Over/Under,Over@1.93,1.93,2.18,0.29,,PENDING,0.0
 EV|7173e037440dfe4d2677523af25d7a9c|totals@2.5,2026-12-28 08:57,VALUE_EV,English Premier League,Newcastle United vs Nottingham Forest,"Dec 30, 2026 — 19:30 UTC",Over/Under,Under@2.1,2.1,2.17,0.25,,PENDING,0.0
 EV|59173e89b34c91bdb63264dfe7bc8d44|h2h,2026-12-28 16:47,VALUE_EV,English Premier League,Coventry City vs Brentford,"Dec 30, 2026 — 19:30 UTC",Match Winner,Brentford@1.85,1.85,2.02,0.3,,PENDING,0.0
+EV|614e16c3fea8e90c03ccb61f5f66eea7|h2h,2026-12-29 01:18,VALUE_EV,English Premier League,Crystal Palace vs Bournemouth,"Dec 30, 2026 — 19:30 UTC",Match Winner,Bournemouth@2.1,2.1,1.7,0.25,,PENDING,0.0
+MODEL|bcbe960e6a5b39536305f784e72be6c9|totals@3.0,2026-12-29 01:18,STAT_MODEL,English Premier League,Everton vs Manchester City,"Dec 29, 2026 — 20:15 UTC",Over/Under,Under@1.96,1.96,7.3,0.71,,PENDING,0.0
+EV|3a22512dccf13c475e6592e80fc898e3|totals@3.5,2026-12-29 01:18,VALUE_EV,English Premier League,Aston Villa vs Liverpool,"Dec 30, 2026 — 20:15 UTC",Over/Under,Under@1.84,1.84,0.79,0.25,,PENDING,0.0
+STEAM|9c2249676e25040a6e28e430b8067ed3|totals@3.0|Under,2026-12-29 01:18,SHARP_STEAM,English Premier League,Ipswich Town vs Chelsea,"Dec 30, 2026 — 20:15 UTC",Over/Under,Under@1.94,1.94,2.18,1.0,,PENDING,0.0
+EV|9c2249676e25040a6e28e430b8067ed3|totals@3.0,2026-12-29 01:18,VALUE_EV,English Premier League,Ipswich Town vs Chelsea,"Dec 30, 2026 — 20:15 UTC",Over/Under,Under@1.94,1.94,2.18,0.29,,PENDING,0.0
+MODEL|4e44986e2a5932d1265491ca01915564|h2h,2026-12-29 01:19,STAT_MODEL,NBA Basketball,Atlanta Hawks vs Chicago Bulls,"Dec 30, 2026 — 00:10 UTC",Match Winner,Atlanta Hawks@1.53,1.53,15.52,1.0,,PENDING,0.0
+MODEL|e8c2d04da871e5407475648c46072552|h2h,2026-12-29 01:19,STAT_MODEL,NBA Basketball,Charlotte Hornets vs Orlando Magic,"Dec 30, 2026 — 00:10 UTC",Match Winner,Orlando Magic@2.0,2.0,13.86,1.0,,PENDING,0.0
