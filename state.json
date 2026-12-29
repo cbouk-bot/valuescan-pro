@@ -206,24 +206,6 @@
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
     },
-    "85f79b3f855635cf843b25a46139b0d8": {
-      "away_team": "Braga",
-      "cached_at": "2026-12-28T16:47:01.352097+00:00",
-      "commence_time": "2026-12-28T18:00:00Z",
-      "h2h_best_odds": {
-        "Braga": 1.64,
-        "CS Maritimo": 5.51,
-        "Draw": 4.15
-      },
-      "h2h_true_probs": {
-        "Braga": 0.5992623072702977,
-        "CS Maritimo": 0.17093865803543276,
-        "Draw": 0.22979903469426963
-      },
-      "home_team": "CS Maritimo",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
-    },
     "9c2249676e25040a6e28e430b8067ed3": {
       "away_team": "Chelsea",
       "cached_at": "2026-12-29T16:44:57.021706+00:00",
@@ -310,22 +292,6 @@
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
     },
-    "c8af0d9a043ca46ba977a5446546b950": {
-      "away_team": "Cleveland Cavaliers",
-      "cached_at": "2026-12-28T16:47:03.671413+00:00",
-      "commence_time": "2026-12-29T01:10:00Z",
-      "h2h_best_odds": {
-        "Boston Celtics": 1.27,
-        "Cleveland Cavaliers": 4.3
-      },
-      "h2h_true_probs": {
-        "Boston Celtics": 0.7880971067569562,
-        "Cleveland Cavaliers": 0.21190289324304384
-      },
-      "home_team": "Boston Celtics",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "c8bd3a929fd86a39fe412323fdc811af": {
       "away_team": "Philadelphia 76ers",
       "cached_at": "2026-12-29T16:44:59.372580+00:00",
@@ -339,40 +305,6 @@
         "Sacramento Kings": 0.21977512817987105
       },
       "home_team": "Sacramento Kings",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "c8d41176481689263151f32863984f04": {
-      "away_team": "Arouca",
-      "cached_at": "2026-12-28T16:47:01.418170+00:00",
-      "commence_time": "2026-12-28T18:45:00Z",
-      "h2h_best_odds": {
-        "Arouca": 3.85,
-        "Draw": 3.2,
-        "Gil Vicente": 2.19
-      },
-      "h2h_true_probs": {
-        "Arouca": 0.25047774395312167,
-        "Draw": 0.30313705238883715,
-        "Gil Vicente": 0.4463852036580411
-      },
-      "home_team": "Gil Vicente",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
-    },
-    "ceaad85f17bd8cb38c3d891b53f18dc7": {
-      "away_team": "New Orleans Pelicans",
-      "cached_at": "2026-12-28T16:47:03.604636+00:00",
-      "commence_time": "2026-12-29T00:40:00Z",
-      "h2h_best_odds": {
-        "New Orleans Pelicans": 2.53,
-        "Toronto Raptors": 1.63
-      },
-      "h2h_true_probs": {
-        "New Orleans Pelicans": 0.39782515652571127,
-        "Toronto Raptors": 0.6021748434742887
-      },
-      "home_team": "Toronto Raptors",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
@@ -477,24 +409,6 @@
       "home_team": "Manchester United",
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
-    },
-    "fdb2a62776da25e9c6cfea171b08cec0": {
-      "away_team": "Nacional",
-      "cached_at": "2026-12-28T16:47:01.418562+00:00",
-      "commence_time": "2026-12-28T20:45:00Z",
-      "h2h_best_odds": {
-        "Draw": 11.0,
-        "FC Porto": 1.12,
-        "Nacional": 24.0
-      },
-      "h2h_true_probs": {
-        "Draw": 0.07929568621361585,
-        "FC Porto": 0.8848766859563921,
-        "Nacional": 0.035827627829992006
-      },
-      "home_team": "FC Porto",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
     }
   },
   "daily_credits": {
@@ -566,7 +480,7 @@
     "detroit pistons_Isaiah Joe": "Day-To-Day",
     "detroit pistons_Jalen Duren": "Out",
     "detroit pistons_Javonte Green": "Out",
-    "detroit pistons_John Collins": "Day-To-Day",
+    "detroit pistons_John Collins": "Out",
     "detroit pistons_Paul Reed": "Out",
     "detroit pistons_Taurean Prince": "Out",
     "detroit pistons_Tolu Smith": "Day-To-Day",
@@ -638,6 +552,7 @@
     "milwaukee bucks_Myles Turner": "Out",
     "milwaukee bucks_Nate Ament": "Day-To-Day",
     "milwaukee bucks_Ousmane Dieng": "Day-To-Day",
+    "milwaukee bucks_Ryan Rollins": "Out",
     "milwaukee bucks_Tyler Herro": "Out",
     "minnesota timberwolves_Anthony Edwards": "Out",
     "minnesota timberwolves_Bones Hyland": "Out",
@@ -684,7 +599,7 @@
     "philadelphia 76ers_Dean Wade": "Out",
     "philadelphia 76ers_Dominick Barlow": "Day-To-Day",
     "philadelphia 76ers_Jabari Walker": "Day-To-Day",
-    "philadelphia 76ers_Jaylen Brown": "Out",
+    "philadelphia 76ers_Jaylen Brown": "Day-To-Day",
     "philadelphia 76ers_Joel Embiid": "Day-To-Day",
     "philadelphia 76ers_Labaron Philon Jr.": "Day-To-Day",
     "philadelphia 76ers_LeBron James": "Day-To-Day",
@@ -740,9 +655,11 @@
     "utah jazz_Lauri Markkanen": "Day-To-Day",
     "washington wizards_Alex Sarr": "Day-To-Day",
     "washington wizards_Anthony Davis": "Day-To-Day",
+    "washington wizards_Draymond Green": "Day-To-Day",
     "washington wizards_Jamir Watkins": "Out",
     "washington wizards_Justin Champagnie": "Out",
     "washington wizards_Kyshawn George": "Day-To-Day",
+    "washington wizards_Moses Moody": "Out",
     "washington wizards_Tre Johnson": "Day-To-Day",
     "washington wizards_Tristan Vukcevic": "Out",
     "washington wizards_Will Riley": "Day-To-Day"
@@ -1282,6 +1199,7 @@
     "INJ|denver nuggets_Rui Hachimura|Out|2026-12-28": "2026-12-28T00:51:20.783020+00:00",
     "INJ|denver nuggets_Trevon Brazile|Out|2026-12-23": "2026-12-23T02:46:10.680693+00:00",
     "INJ|detroit pistons_John Collins|Out|2026-12-27": "2026-12-27T02:44:34.520916+00:00",
+    "INJ|detroit pistons_John Collins|Out|2026-12-29": "2026-12-29T18:45:24.357291+00:00",
     "INJ|detroit pistons_Tolu Smith|Out|2026-12-27": "2026-12-27T22:32:13.584639+00:00",
     "INJ|golden state warriors_Al Horford|Out|2026-12-22": "2026-12-22T20:39:24.424946+00:00",
     "INJ|golden state warriors_Al Horford|Out|2026-12-28": "2026-12-28T05:01:49.616279+00:00",
@@ -1289,7 +1207,6 @@
     "INJ|golden state warriors_Stephen Curry|Out|2026-12-22": "2026-12-22T20:39:27.946687+00:00",
     "INJ|golden state warriors_Stephen Curry|Out|2026-12-28": "2026-12-28T05:01:51.440470+00:00",
     "INJ|golden state warriors_Will Richard|Out|2026-12-29": "2026-12-29T05:49:57.172418+00:00",
-    "INJ|houston rockets_Jabari Smith Jr.|Out|2026-12-22": "2026-12-22T18:43:20.764517+00:00",
     "INJ|indiana pacers_Aaron Nesmith|Out|2026-12-27": "2026-12-27T20:29:24.660993+00:00",
     "INJ|indiana pacers_Johnny Furphy|Out|2026-12-28": "2026-12-28T00:51:22.503171+00:00",
     "INJ|indiana pacers_Pascal Siakam|Out|2026-12-27": "2026-12-27T20:29:26.424263+00:00",
@@ -1306,6 +1223,7 @@
     "INJ|memphis grizzlies_Kris Murray|Out|2026-12-28": "2026-12-28T02:48:24.163725+00:00",
     "INJ|milwaukee bucks_Kyle Kuzma|Out|2026-12-28": "2026-12-28T22:35:56.700021+00:00",
     "INJ|milwaukee bucks_Ousmane Dieng|Out|2026-12-27": "2026-12-27T00:46:56.842641+00:00",
+    "INJ|milwaukee bucks_Ryan Rollins|Out|2026-12-29": "2026-12-29T18:45:26.131532+00:00",
     "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-25": "2026-12-25T00:50:33.146093+00:00",
     "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-27": "2026-12-27T02:44:38.315168+00:00",
     "INJ|minnesota timberwolves_Bones Hyland|Out|2026-12-28": "2026-12-28T20:36:25.093156+00:00",
@@ -1335,6 +1253,7 @@
     "INJ|utah jazz_Jusuf Nurkic|Out|2026-12-26": "2026-12-26T22:29:15.751791+00:00",
     "INJ|washington wizards_Anthony Davis|Out|2026-12-26": "2026-12-26T18:34:50.382024+00:00",
     "INJ|washington wizards_Kyshawn George|Out|2026-12-26": "2026-12-26T18:34:48.660561+00:00",
+    "INJ|washington wizards_Moses Moody|Out|2026-12-29": "2026-12-29T18:45:27.982035+00:00",
     "MODEL|4e44986e2a5932d1265491ca01915564|h2h": "2026-12-29T01:19:00.972227+00:00",
     "MODEL|579feb8412bfc62b1689f8f81b86796d|h2h": "2026-12-23T00:50:58.567455+00:00",
     "MODEL|59173e89b34c91bdb63264dfe7bc8d44|totals@2.5": "2026-12-28T00:51:41.912222+00:00",
