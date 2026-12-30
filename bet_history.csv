@@ -166,3 +166,5 @@ EV|0fbfb5212bfa372cab98c23f8177d015|h2h,2026-12-29 08:52,VALUE_EV,NBA Basketball
 EV|dd26c58d8d16d61459d2f466db206ed5|totals@2.5,2026-12-29 16:44,VALUE_EV,English Premier League,Fulham vs Arsenal,"Dec 30, 2026 — 19:30 UTC",Over/Under,Under@2.21,2.21,0.99,0.25,,PENDING,0.0
 EV|13207f9928ae7f8b9c7649a7cd22d9db|h2h,2026-12-30 00:48,VALUE_EV,English Premier League,Leeds United vs Everton,"Jan 01, 2027 — 20:00 UTC",Match Winner,Leeds United@1.91,1.91,1.1,0.25,,PENDING,0.0
 EV|13207f9928ae7f8b9c7649a7cd22d9db|totals@2.5,2026-12-30 00:48,VALUE_EV,English Premier League,Leeds United vs Everton,"Jan 01, 2027 — 20:00 UTC",Over/Under,Under@1.87,1.87,1.49,0.25,,PENDING,0.0
+STEAM|dd26c58d8d16d61459d2f466db206ed5|totals@2.5|Under,2026-12-30 08:50,SHARP_STEAM,English Premier League,Fulham vs Arsenal,"Dec 30, 2026 — 19:30 UTC",Over/Under,Under@1.99,1.99,0.04,1.0,,PENDING,0.0
+EV|9391e1cfef8d16e9f36568a37301f825|h2h,2026-12-30 08:50,VALUE_EV,NBA Basketball,Golden State Warriors vs Houston Rockets,"Dec 31, 2026 — 03:10 UTC",Match Winner,Houston Rockets@1.38,1.38,0.86,0.28,,PENDING,0.0
