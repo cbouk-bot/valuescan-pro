@@ -552,11 +552,11 @@
     "milwaukee bucks_Jaime Jaquez Jr.": "Out",
     "milwaukee bucks_Kasparas Jakucionis": "Day-To-Day",
     "milwaukee bucks_Kel'el Ware": "Day-To-Day",
-    "milwaukee bucks_Kyle Kuzma": "Out",
+    "milwaukee bucks_Kyle Kuzma": "Day-To-Day",
     "milwaukee bucks_Myles Turner": "Out",
     "milwaukee bucks_Nate Ament": "Day-To-Day",
     "milwaukee bucks_Ousmane Dieng": "Day-To-Day",
-    "milwaukee bucks_Ryan Rollins": "Out",
+    "milwaukee bucks_Ryan Rollins": "Day-To-Day",
     "milwaukee bucks_Tyler Herro": "Out",
     "minnesota timberwolves_Anthony Edwards": "Out",
     "minnesota timberwolves_Bones Hyland": "Out",
@@ -690,25 +690,6 @@
     "soccer_turkey_super_league|h2h": "2026-12-21T08:55:06.343821+00:00"
   },
   "open_picks": {
-    "EV|0fbfb5212bfa372cab98c23f8177d015|h2h": {
-      "alert_type": "VALUE_EV",
-      "away_team": "San Antonio Spurs",
-      "closing_fair_odd": 1.478,
-      "home_team": "Memphis Grizzlies",
-      "kickoff_iso": "2026-12-30T01:10:00Z",
-      "kickoff_str": "Dec 30, 2026 \u2014 01:10 UTC",
-      "logged_at": "2026-12-29T08:52:26.521662+00:00",
-      "market": "h2h",
-      "match": "Memphis Grizzlies vs San Antonio Spurs",
-      "odd": 1.56,
-      "open_fair_odd": 1.55,
-      "pick_id": "EV|0fbfb5212bfa372cab98c23f8177d015|h2h",
-      "point": null,
-      "selection": "San Antonio Spurs",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
-    },
     "EV|13207f9928ae7f8b9c7649a7cd22d9db|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Everton",
@@ -2518,11 +2499,11 @@
     }
   },
   "stats": {
-    "clv_count": 150,
-    "clv_sum": 0.2843333878471386,
+    "clv_count": 151,
+    "clv_sum": 0.33981376673753094,
     "losses": 62,
     "pushes": 2,
-    "units": 7.29,
-    "wins": 86
+    "units": 7.43,
+    "wins": 87
   }
 }
