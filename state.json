@@ -1,21 +1,5 @@
 {
   "cached_events": {
-    "0282962cfa784857a9b7ca32edb5a172": {
-      "away_team": "Los Angeles Clippers",
-      "cached_at": "2026-12-29T16:44:59.368311+00:00",
-      "commence_time": "2026-12-30T00:10:00Z",
-      "h2h_best_odds": {
-        "Indiana Pacers": 1.32,
-        "Los Angeles Clippers": 3.7
-      },
-      "h2h_true_probs": {
-        "Indiana Pacers": 0.7447581987240127,
-        "Los Angeles Clippers": 0.2552418012759874
-      },
-      "home_team": "Indiana Pacers",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "0e023bf1f7ff2a61820cef4bd15c82ba": {
       "away_team": "Milwaukee Bucks",
       "cached_at": "2026-12-30T00:48:26.951995+00:00",
@@ -47,24 +31,6 @@
       "home_team": "Memphis Grizzlies",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
-    },
-    "11f8dde7b5944d106be79aee8c88f4db": {
-      "away_team": "Leeds United",
-      "cached_at": "2026-12-29T16:44:57.018131+00:00",
-      "commence_time": "2026-12-29T19:30:00Z",
-      "h2h_best_odds": {
-        "Draw": 3.71,
-        "Hull City": 4.99,
-        "Leeds United": 1.87
-      },
-      "h2h_true_probs": {
-        "Draw": 0.2736974607261705,
-        "Hull City": 0.1917966231378151,
-        "Leeds United": 0.5345059161360145
-      },
-      "home_team": "Hull City",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
     },
     "13207f9928ae7f8b9c7649a7cd22d9db": {
       "away_team": "Everton",
@@ -168,40 +134,6 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "4e44986e2a5932d1265491ca01915564": {
-      "away_team": "Chicago Bulls",
-      "cached_at": "2026-12-29T16:44:59.318749+00:00",
-      "commence_time": "2026-12-30T00:10:00Z",
-      "h2h_best_odds": {
-        "Atlanta Hawks": 1.48,
-        "Chicago Bulls": 2.9
-      },
-      "h2h_true_probs": {
-        "Atlanta Hawks": 0.663938407855531,
-        "Chicago Bulls": 0.33606159214446907
-      },
-      "home_team": "Atlanta Hawks",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "56324234c01b12331f7df6a9a8afcca7": {
-      "away_team": "Famalic\u00e3o",
-      "cached_at": "2026-12-29T16:44:56.649126+00:00",
-      "commence_time": "2026-12-29T18:45:00Z",
-      "h2h_best_odds": {
-        "Casa Pia": 3.06,
-        "Draw": 3.25,
-        "Famalic\u00e3o": 2.61
-      },
-      "h2h_true_probs": {
-        "Casa Pia": 0.316638320163004,
-        "Draw": 0.3014345363940775,
-        "Famalic\u00e3o": 0.38192714344291856
-      },
-      "home_team": "Casa Pia",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
-    },
     "59173e89b34c91bdb63264dfe7bc8d44": {
       "away_team": "Brentford",
       "cached_at": "2026-12-30T08:50:34.571589+00:00",
@@ -271,24 +203,6 @@
       "home_team": "Chicago Bulls",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
-    },
-    "7b8e9fbe2e01f6d226912da50200056b": {
-      "away_team": "Brighton and Hove Albion",
-      "cached_at": "2026-12-29T16:44:56.829178+00:00",
-      "commence_time": "2026-12-29T19:30:00Z",
-      "h2h_best_odds": {
-        "Brighton and Hove Albion": 2.36,
-        "Draw": 3.52,
-        "Tottenham Hotspur": 3.28
-      },
-      "h2h_true_probs": {
-        "Brighton and Hove Albion": 0.4174614772808473,
-        "Draw": 0.28192152253274205,
-        "Tottenham Hotspur": 0.30061700018641074
-      },
-      "home_team": "Tottenham Hotspur",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
     },
     "9391e1cfef8d16e9f36568a37301f825": {
       "away_team": "Houston Rockets",
@@ -408,24 +322,6 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "bcbe960e6a5b39536305f784e72be6c9": {
-      "away_team": "Manchester City",
-      "cached_at": "2026-12-29T16:44:57.018469+00:00",
-      "commence_time": "2026-12-29T20:15:00Z",
-      "h2h_best_odds": {
-        "Draw": 4.45,
-        "Everton": 5.65,
-        "Manchester City": 1.68
-      },
-      "h2h_true_probs": {
-        "Draw": 0.22596056240045947,
-        "Everton": 0.1736627634752572,
-        "Manchester City": 0.6003766741242834
-      },
-      "home_team": "Everton",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
-    },
     "c44277ff0597923c6275930c59af3302": {
       "away_team": "Marseille",
       "cached_at": "2026-12-30T16:41:43.163033+00:00",
@@ -512,40 +408,6 @@
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
     },
-    "e8c2d04da871e5407475648c46072552": {
-      "away_team": "Orlando Magic",
-      "cached_at": "2026-12-29T16:44:59.367881+00:00",
-      "commence_time": "2026-12-30T00:10:00Z",
-      "h2h_best_odds": {
-        "Charlotte Hornets": 1.91,
-        "Orlando Magic": 2.03
-      },
-      "h2h_true_probs": {
-        "Charlotte Hornets": 0.5119090623547486,
-        "Orlando Magic": 0.4880909376452514
-      },
-      "home_team": "Charlotte Hornets",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "f5387f42bf1e682bd490c4fd05c42f4b": {
-      "away_team": "Sporting Lisbon",
-      "cached_at": "2026-12-29T16:44:56.701040+00:00",
-      "commence_time": "2026-12-29T20:45:00Z",
-      "h2h_best_odds": {
-        "Benfica": 1.72,
-        "Draw": 4.0,
-        "Sporting Lisbon": 5.05
-      },
-      "h2h_true_probs": {
-        "Benfica": 0.5707939483279072,
-        "Draw": 0.24100342097650776,
-        "Sporting Lisbon": 0.188202630695585
-      },
-      "home_team": "Benfica",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
-    },
     "f75d58e41afc77de7f5e1fbf892a579d": {
       "away_team": "Sunderland",
       "cached_at": "2026-12-30T08:50:34.572103+00:00",
@@ -582,7 +444,7 @@
     "boston celtics_Amari Williams": "Day-To-Day",
     "boston celtics_Baylor Scheierman": "Day-To-Day",
     "boston celtics_Derrick White": "Day-To-Day",
-    "boston celtics_Devin Carter": "Day-To-Day",
+    "boston celtics_Devin Carter": "Out",
     "boston celtics_Jayson Tatum": "Day-To-Day",
     "boston celtics_Mitchell Robinson": "Day-To-Day",
     "boston celtics_Neemias Queta": "Day-To-Day",
@@ -656,6 +518,7 @@
     "houston rockets_Alperen Sengun": "Day-To-Day",
     "houston rockets_Fred VanVleet": "Day-To-Day",
     "houston rockets_Jabari Smith Jr.": "Day-To-Day",
+    "houston rockets_Julian Phillips": "Day-To-Day",
     "houston rockets_Marcus Smart": "Day-To-Day",
     "houston rockets_Steven Adams": "Day-To-Day",
     "houston rockets_Tari Eason": "Day-To-Day",
@@ -725,7 +588,7 @@
     "new orleans pelicans_Bryce McGowens": "Day-To-Day",
     "new orleans pelicans_Karlo Matkovic": "Out",
     "new orleans pelicans_Michael Porter Jr.": "Day-To-Day",
-    "new orleans pelicans_Saddiq Bey": "Day-To-Day",
+    "new orleans pelicans_Saddiq Bey": "Out",
     "new orleans pelicans_Trendon Watford": "Day-To-Day",
     "new orleans pelicans_Zion Williamson": "Day-To-Day",
     "new york knicks_Andre Drummond": "Day-To-Day",
@@ -811,6 +674,7 @@
     "toronto raptors_Trayce Jackson-Davis": "Out",
     "utah jazz_Darryn Peterson": "Out",
     "utah jazz_Jaren Jackson Jr.": "Out",
+    "utah jazz_Jaxson Hayes": "Day-To-Day",
     "utah jazz_Josh Green": "Out",
     "utah jazz_Josh Okogie": "Day-To-Day",
     "utah jazz_Jusuf Nurkic": "Out",
@@ -822,11 +686,11 @@
     "washington wizards_Jamir Watkins": "Out",
     "washington wizards_Justin Champagnie": "Out",
     "washington wizards_Kristaps Porzingis": "Out",
-    "washington wizards_Kyshawn George": "Day-To-Day",
+    "washington wizards_Kyshawn George": "Out",
     "washington wizards_Moses Moody": "Out",
     "washington wizards_Tre Johnson": "Day-To-Day",
     "washington wizards_Tristan Vukcevic": "Out",
-    "washington wizards_Will Riley": "Day-To-Day"
+    "washington wizards_Will Riley": "Out"
   },
   "last_briefing_date": "2026-12-30",
   "last_motivation_date": "2026-12-29",
@@ -1290,7 +1154,6 @@
   "sent_alerts": {
     "ARB|85a2379bc49135f2759709e55af0c4c6|h2h": "2026-12-24T16:43:09.761225+00:00",
     "ARB|9c2249676e25040a6e28e430b8067ed3|h2h": "2026-12-28T00:51:34.814379+00:00",
-    "ARB|a9308d139486c3c9767c76add61aada4|h2h": "2026-12-23T16:44:04.254863+00:00",
     "ARB|ea74062cacb8d0c5b9267b578f2c63db|h2h": "2026-12-26T08:39:08.325804+00:00",
     "EV|0b8ecdf8f5e3a8d2aed9fb8c890c0f25|totals@2.5": "2026-12-25T00:50:42.503752+00:00",
     "EV|0fbfb5212bfa372cab98c23f8177d015|h2h": "2026-12-29T08:52:26.521642+00:00",
@@ -1313,14 +1176,12 @@
     "EV|7b8e9fbe2e01f6d226912da50200056b|h2h": "2026-12-29T08:52:23.789425+00:00",
     "EV|7b8e9fbe2e01f6d226912da50200056b|totals@2.5": "2026-12-28T08:57:15.202779+00:00",
     "EV|9391e1cfef8d16e9f36568a37301f825|h2h": "2026-12-30T08:50:38.457775+00:00",
-    "EV|9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h": "2026-12-23T16:44:02.296381+00:00",
     "EV|9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5": "2026-12-25T00:50:40.781241+00:00",
     "EV|9c2249676e25040a6e28e430b8067ed3|h2h": "2026-12-28T00:51:36.521270+00:00",
     "EV|9c2249676e25040a6e28e430b8067ed3|totals@3.0": "2026-12-29T01:18:58.840169+00:00",
     "EV|a6555e8b7252dfb32f1817fc8c59ad83|h2h": "2026-12-25T08:50:00.530950+00:00",
     "EV|a6fc2e76df6f3a0287aa5dd686ed7adf|h2h": "2026-12-26T08:39:16.044454+00:00",
     "EV|a6fc2e76df6f3a0287aa5dd686ed7adf|totals@216.5": "2026-12-26T16:30:40.398926+00:00",
-    "EV|a9308d139486c3c9767c76add61aada4|h2h": "2026-12-23T16:44:05.956633+00:00",
     "EV|a9308d139486c3c9767c76add61aada4|totals@2.5": "2026-12-26T08:39:10.389553+00:00",
     "EV|af77ba575e7ab544baf7f063b89d1d3c|totals@2.5": "2026-12-30T16:41:49.850825+00:00",
     "EV|bcbe960e6a5b39536305f784e72be6c9|h2h": "2026-12-28T00:51:29.709612+00:00",
@@ -1335,6 +1196,7 @@
     "EV|f75d58e41afc77de7f5e1fbf892a579d|h2h": "2026-12-28T00:51:31.418666+00:00",
     "INJ|atlanta hawks_Corey Kispert|Out|2026-12-27": "2026-12-27T20:29:22.848846+00:00",
     "INJ|boston celtics_Amari Williams|Out|2026-12-23": "2026-12-23T18:44:18.289782+00:00",
+    "INJ|boston celtics_Devin Carter|Out|2026-12-30": "2026-12-30T18:43:13.712607+00:00",
     "INJ|charlotte hornets_Coby White|Out|2026-12-26": "2026-12-26T00:49:05.231933+00:00",
     "INJ|charlotte hornets_Coby White|Out|2026-12-27": "2026-12-27T16:31:37.918205+00:00",
     "INJ|charlotte hornets_Coby White|Out|2026-12-28": "2026-12-28T22:35:55.068225+00:00",
@@ -1383,6 +1245,7 @@
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-23": "2026-12-23T18:44:34.193914+00:00",
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-25": "2026-12-25T00:50:31.409735+00:00",
     "INJ|minnesota timberwolves_Terrence Shannon Jr.|Out|2026-12-27": "2026-12-27T02:44:36.488186+00:00",
+    "INJ|new orleans pelicans_Saddiq Bey|Out|2026-12-30": "2026-12-30T18:43:15.604304+00:00",
     "INJ|new orleans pelicans_Zion Williamson|Out|2026-12-23": "2026-12-23T18:44:36.372390+00:00",
     "INJ|oklahoma city thunder_Isaiah Hartenstein|Out|2026-12-27": "2026-12-27T00:46:58.560173+00:00",
     "INJ|oklahoma city thunder_Shai Gilgeous-Alexander|Out|2026-12-27": "2026-12-27T00:47:00.267763+00:00",
@@ -1400,18 +1263,17 @@
     "INJ|washington wizards_Anthony Davis|Out|2026-12-26": "2026-12-26T18:34:50.382024+00:00",
     "INJ|washington wizards_Kristaps Porzingis|Out|2026-12-29": "2026-12-29T20:39:22.665270+00:00",
     "INJ|washington wizards_Kyshawn George|Out|2026-12-26": "2026-12-26T18:34:48.660561+00:00",
+    "INJ|washington wizards_Kyshawn George|Out|2026-12-30": "2026-12-30T18:43:19.396997+00:00",
     "INJ|washington wizards_Moses Moody|Out|2026-12-29": "2026-12-29T18:45:27.982035+00:00",
+    "INJ|washington wizards_Will Riley|Out|2026-12-30": "2026-12-30T18:43:17.440460+00:00",
     "MODEL|4e44986e2a5932d1265491ca01915564|h2h": "2026-12-29T01:19:00.972227+00:00",
     "MODEL|59173e89b34c91bdb63264dfe7bc8d44|totals@2.5": "2026-12-28T00:51:41.912222+00:00",
     "MODEL|59173e89b34c91bdb63264dfe7bc8d44|totals@3.0": "2026-12-28T00:51:40.208490+00:00",
     "MODEL|614e16c3fea8e90c03ccb61f5f66eea7|totals@2.5": "2026-12-28T00:51:38.489375+00:00",
     "MODEL|63b6ce78d173fb2b424ca34daf663502|h2h": "2026-12-27T08:39:32.281823+00:00",
     "MODEL|6d44f442ccd625d5aa74066003030039|h2h": "2026-12-26T08:39:14.245344+00:00",
-    "MODEL|7064340b123ba9c9621fc6e531258efa|totals@2.5": "2026-12-23T16:44:11.707773+00:00",
     "MODEL|7173e037440dfe4d2677523af25d7a9c|totals@2.5": "2026-12-28T00:51:43.604696+00:00",
-    "MODEL|9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5": "2026-12-23T16:44:08.259356+00:00",
     "MODEL|a6555e8b7252dfb32f1817fc8c59ad83|h2h": "2026-12-24T08:52:03.624749+00:00",
-    "MODEL|a9308d139486c3c9767c76add61aada4|totals@2.5": "2026-12-23T16:44:09.998894+00:00",
     "MODEL|a9308d139486c3c9767c76add61aada4|totals@3.0": "2026-12-24T16:43:04.082120+00:00",
     "MODEL|bcbe960e6a5b39536305f784e72be6c9|totals@3.0": "2026-12-29T01:18:53.341975+00:00",
     "MODEL|c9278850beae8cad061017701480f1cd|h2h": "2026-12-27T08:39:28.748378+00:00",
