@@ -168,3 +168,8 @@ EV|13207f9928ae7f8b9c7649a7cd22d9db|h2h,2026-12-30 00:48,VALUE_EV,English Premie
 EV|13207f9928ae7f8b9c7649a7cd22d9db|totals@2.5,2026-12-30 00:48,VALUE_EV,English Premier League,Leeds United vs Everton,"Jan 01, 2027 — 20:00 UTC",Over/Under,Under@1.87,1.87,1.49,0.25,,PENDING,0.0
 STEAM|dd26c58d8d16d61459d2f466db206ed5|totals@2.5|Under,2026-12-30 08:50,SHARP_STEAM,English Premier League,Fulham vs Arsenal,"Dec 30, 2026 — 19:30 UTC",Over/Under,Under@1.99,1.99,0.04,1.0,,PENDING,0.0
 EV|9391e1cfef8d16e9f36568a37301f825|h2h,2026-12-30 08:50,VALUE_EV,NBA Basketball,Golden State Warriors vs Houston Rockets,"Dec 31, 2026 — 03:10 UTC",Match Winner,Houston Rockets@1.38,1.38,0.86,0.28,,PENDING,0.0
+EV|c44277ff0597923c6275930c59af3302|totals@2.5,2026-12-30 16:41,VALUE_EV,French Ligue 1,Brest vs Marseille,"Jan 02, 2027 — 16:00 UTC",Over/Under,Over@1.81,1.81,1.62,0.25,,PENDING,0.0
+EV|19cd4e77eb4b0ccc0a46af26273d2cc6|h2h,2026-12-30 16:41,VALUE_EV,Italian Serie A,Fiorentina vs Lazio,"Jan 02, 2027 — 14:00 UTC",Match Winner,Lazio@2.15,2.15,2.72,0.3,,PENDING,0.0
+EV|af77ba575e7ab544baf7f063b89d1d3c|totals@2.5,2026-12-30 16:41,VALUE_EV,Italian Serie A,Cagliari vs Genoa,"Jan 02, 2027 — 11:30 UTC",Over/Under,Under@1.6,1.6,0.5,0.25,,PENDING,0.0
+EV|19cd4e77eb4b0ccc0a46af26273d2cc6|totals@2.5,2026-12-30 16:41,VALUE_EV,Italian Serie A,Fiorentina vs Lazio,"Jan 02, 2027 — 14:00 UTC",Over/Under,Over@1.69,1.69,0.82,0.25,,PENDING,0.0
+MODEL|cfbcaad691a9bb0dd489b71b3e36af54|totals@2.5,2026-12-30 16:41,STAT_MODEL,Italian Serie A,Torino vs Venezia,"Jan 02, 2027 — 14:00 UTC",Over/Under,Under@1.87,1.87,8.85,0.95,,PENDING,0.0
