@@ -154,24 +154,6 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
-    "3a22512dccf13c475e6592e80fc898e3": {
-      "away_team": "Liverpool",
-      "cached_at": "2026-12-30T08:50:34.573315+00:00",
-      "commence_time": "2026-12-30T20:15:00Z",
-      "h2h_best_odds": {
-        "Aston Villa": 2.56,
-        "Draw": 4.06,
-        "Liverpool": 2.65
-      },
-      "h2h_true_probs": {
-        "Aston Villa": 0.38634164255330095,
-        "Draw": 0.23954300375117416,
-        "Liverpool": 0.3741153536955248
-      },
-      "home_team": "Aston Villa",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
-    },
     "4090dc4cb10ca182aaeceebaf1ec4eea": {
       "away_team": "Angers",
       "cached_at": "2026-12-31T08:50:04.134367+00:00",
@@ -226,22 +208,6 @@
       "sport_key": "soccer_spain_la_liga",
       "tournament": "Spanish La Liga"
     },
-    "4e10de9a396f152d6bb6b718c7a30d2f": {
-      "away_team": "Washington Wizards",
-      "cached_at": "2026-12-30T08:50:36.753748+00:00",
-      "commence_time": "2026-12-31T00:40:00Z",
-      "h2h_best_odds": {
-        "Toronto Raptors": 1.36,
-        "Washington Wizards": 3.45
-      },
-      "h2h_true_probs": {
-        "Toronto Raptors": 0.7275347391733374,
-        "Washington Wizards": 0.2724652608266626
-      },
-      "home_team": "Toronto Raptors",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
     "548e3a827dcbe0ca258fc8b87c6cf651": {
       "away_team": "Frosinone",
       "cached_at": "2026-12-31T08:50:11.664312+00:00",
@@ -259,42 +225,6 @@
       "home_team": "AS Roma",
       "sport_key": "soccer_italy_serie_a",
       "tournament": "Italian Serie A"
-    },
-    "59173e89b34c91bdb63264dfe7bc8d44": {
-      "away_team": "Brentford",
-      "cached_at": "2026-12-30T08:50:34.571589+00:00",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "h2h_best_odds": {
-        "Brentford": 1.77,
-        "Coventry City": 4.62,
-        "Draw": 4.26
-      },
-      "h2h_true_probs": {
-        "Brentford": 0.5607367257316693,
-        "Coventry City": 0.21073849812147394,
-        "Draw": 0.2285247761468566
-      },
-      "home_team": "Coventry City",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
-    },
-    "614e16c3fea8e90c03ccb61f5f66eea7": {
-      "away_team": "Bournemouth",
-      "cached_at": "2026-12-30T08:50:34.570862+00:00",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "h2h_best_odds": {
-        "Bournemouth": 2.07,
-        "Crystal Palace": 3.84,
-        "Draw": 3.83
-      },
-      "h2h_true_probs": {
-        "Bournemouth": 0.4732143978832619,
-        "Crystal Palace": 0.2670932196551623,
-        "Draw": 0.2596923824615757
-      },
-      "home_team": "Crystal Palace",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
     },
     "65fb374c9824e5fc73c075002d5bf2d9": {
       "away_team": "Crystal Palace",
@@ -329,24 +259,6 @@
       "home_team": "Cleveland Cavaliers",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
-    },
-    "7173e037440dfe4d2677523af25d7a9c": {
-      "away_team": "Nottingham Forest",
-      "cached_at": "2026-12-30T08:50:34.572776+00:00",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "h2h_best_odds": {
-        "Draw": 3.69,
-        "Newcastle United": 2.11,
-        "Nottingham Forest": 3.73
-      },
-      "h2h_true_probs": {
-        "Draw": 0.26923567828228423,
-        "Newcastle United": 0.46383035124472183,
-        "Nottingham Forest": 0.26693397047299383
-      },
-      "home_team": "Newcastle United",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
     },
     "79a6bc9f88e9fe5c3bd2da5b741ff0b6": {
       "away_team": "Boston Celtics",
@@ -431,58 +343,6 @@
       "home_team": "Golden State Warriors",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
-    },
-    "9a72878e17a23550f37b45ef493181a6": {
-      "away_team": "New Orleans Pelicans",
-      "cached_at": "2026-12-30T08:50:36.625344+00:00",
-      "commence_time": "2026-12-31T00:10:00Z",
-      "h2h_best_odds": {
-        "Detroit Pistons": 1.29,
-        "New Orleans Pelicans": 4.0
-      },
-      "h2h_true_probs": {
-        "Detroit Pistons": 0.7628049231374757,
-        "New Orleans Pelicans": 0.23719507686252436
-      },
-      "home_team": "Detroit Pistons",
-      "sport_key": "basketball_nba",
-      "tournament": "NBA Basketball"
-    },
-    "9c2249676e25040a6e28e430b8067ed3": {
-      "away_team": "Chelsea",
-      "cached_at": "2026-12-30T08:50:34.573612+00:00",
-      "commence_time": "2026-12-30T20:15:00Z",
-      "h2h_best_odds": {
-        "Chelsea": 1.71,
-        "Draw": 4.26,
-        "Ipswich Town": 5.26
-      },
-      "h2h_true_probs": {
-        "Chelsea": 0.5838944707176086,
-        "Draw": 0.23264377827905014,
-        "Ipswich Town": 0.18346175100334142
-      },
-      "home_team": "Ipswich Town",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
-    },
-    "9d9180226dc7290c9f2031a598678ed0": {
-      "away_team": "Alverca",
-      "cached_at": "2026-12-30T08:50:34.299808+00:00",
-      "commence_time": "2026-12-30T20:15:00Z",
-      "h2h_best_odds": {
-        "Alverca": 2.85,
-        "Draw": 3.43,
-        "Estoril": 2.62
-      },
-      "h2h_true_probs": {
-        "Alverca": 0.34079147424731526,
-        "Draw": 0.2817079661067903,
-        "Estoril": 0.3775005596458944
-      },
-      "home_team": "Estoril",
-      "sport_key": "soccer_portugal_primeira_liga",
-      "tournament": "Portuguese Primeira Liga"
     },
     "abc1f8407d11fdad443f46c5e26ae3ed": {
       "away_team": "Aston Villa",
@@ -677,42 +537,6 @@
       "home_team": "Sporting Lisbon",
       "sport_key": "soccer_portugal_primeira_liga",
       "tournament": "Portuguese Primeira Liga"
-    },
-    "dd26c58d8d16d61459d2f466db206ed5": {
-      "away_team": "Arsenal",
-      "cached_at": "2026-12-30T08:50:34.502465+00:00",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "h2h_best_odds": {
-        "Arsenal": 1.56,
-        "Draw": 4.43,
-        "Fulham": 6.9
-      },
-      "h2h_true_probs": {
-        "Arsenal": 0.6347190500540997,
-        "Draw": 0.22133250140686328,
-        "Fulham": 0.14394844853903704
-      },
-      "home_team": "Fulham",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
-    },
-    "f75d58e41afc77de7f5e1fbf892a579d": {
-      "away_team": "Sunderland",
-      "cached_at": "2026-12-30T08:50:34.572103+00:00",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "h2h_best_odds": {
-        "Draw": 4.55,
-        "Manchester United": 1.63,
-        "Sunderland": 5.74
-      },
-      "h2h_true_probs": {
-        "Draw": 0.21716809940110995,
-        "Manchester United": 0.6107120745632386,
-        "Sunderland": 0.17211982603565146
-      },
-      "home_team": "Manchester United",
-      "sport_key": "soccer_epl",
-      "tournament": "English Premier League"
     },
     "ff08e916069f446df13d7d0f27d89022": {
       "away_team": "Atl\u00e9tico Madrid",
@@ -1564,7 +1388,6 @@
     "EV|c15b99332759d26013dbcfb249f371cb|h2h": "2026-12-27T08:39:30.508971+00:00",
     "EV|c2478bdbc2c0590f4acf60d1cc4c0f04|totals@2.5": "2026-12-31T00:47:09.715624+00:00",
     "EV|c44277ff0597923c6275930c59af3302|totals@2.5": "2026-12-30T16:41:45.264390+00:00",
-    "EV|d60e7fc0690e4dff121a086395e24de4|totals@227.5": "2026-12-24T08:52:01.772709+00:00",
     "EV|dd26c58d8d16d61459d2f466db206ed5|totals@2.5": "2026-12-29T16:44:59.182714+00:00",
     "EV|dfd908bad3a3bfcae9e08bf128273b18|h2h": "2026-12-24T16:43:06.078312+00:00",
     "EV|ea74062cacb8d0c5b9267b578f2c63db|h2h": "2026-12-26T16:30:38.332745+00:00",
@@ -1659,7 +1482,6 @@
     "MODEL|63b6ce78d173fb2b424ca34daf663502|h2h": "2026-12-27T08:39:32.281823+00:00",
     "MODEL|6d44f442ccd625d5aa74066003030039|h2h": "2026-12-26T08:39:14.245344+00:00",
     "MODEL|7173e037440dfe4d2677523af25d7a9c|totals@2.5": "2026-12-28T00:51:43.604696+00:00",
-    "MODEL|a6555e8b7252dfb32f1817fc8c59ad83|h2h": "2026-12-24T08:52:03.624749+00:00",
     "MODEL|a9308d139486c3c9767c76add61aada4|totals@3.0": "2026-12-24T16:43:04.082120+00:00",
     "MODEL|bcbe960e6a5b39536305f784e72be6c9|totals@3.0": "2026-12-29T01:18:53.341975+00:00",
     "MODEL|c56867f3f674ea9250a42bfb53903091|h2h": "2026-12-31T08:50:15.104438+00:00",
@@ -1697,16 +1519,6 @@
       "last_prob": 0.5026958895711158,
       "open_prob": 0.5,
       "ts": "2026-12-29T01:18:51.430928+00:00"
-    },
-    "0089ab0a60332be8537d525b8b1f2d65|totals@230.0|Over": {
-      "last_prob": 0.49321499663938545,
-      "open_prob": 0.49321499663938545,
-      "ts": "2026-12-28T08:57:13.469513+00:00"
-    },
-    "0089ab0a60332be8537d525b8b1f2d65|totals@230.0|Under": {
-      "last_prob": 0.5067850033606145,
-      "open_prob": 0.5067850033606145,
-      "ts": "2026-12-28T08:57:13.469514+00:00"
     },
     "0089ab0a60332be8537d525b8b1f2d65|totals@230.5|Over": {
       "last_prob": 0.4778899450443604,
@@ -3227,16 +3039,6 @@
       "last_prob": 0.7481160251234281,
       "open_prob": 0.7745558038681976,
       "ts": "2026-12-29T01:18:58.952388+00:00"
-    },
-    "df23cf6e2b3e81783be2f4e3a763b484|totals@218.5|Over": {
-      "last_prob": 0.5176668308536547,
-      "open_prob": 0.5176668308536547,
-      "ts": "2026-12-28T08:57:13.469399+00:00"
-    },
-    "df23cf6e2b3e81783be2f4e3a763b484|totals@218.5|Under": {
-      "last_prob": 0.48233316914634533,
-      "open_prob": 0.48233316914634533,
-      "ts": "2026-12-28T08:57:13.469402+00:00"
     },
     "df23cf6e2b3e81783be2f4e3a763b484|totals@219.5|Over": {
       "last_prob": 0.5040180313751812,
