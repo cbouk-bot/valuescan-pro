@@ -710,7 +710,7 @@
     "brooklyn nets_Trey Murphy III": "Day-To-Day",
     "charlotte hornets_Brandon Miller": "Day-To-Day",
     "charlotte hornets_Coby White": "Out",
-    "charlotte hornets_Grant Williams": "Out",
+    "charlotte hornets_Grant Williams": "Day-To-Day",
     "charlotte hornets_Grayson Allen": "Day-To-Day",
     "charlotte hornets_Kon Knueppel": "Out",
     "charlotte hornets_Moussa Diabate": "Out",
@@ -758,7 +758,7 @@
     "detroit pistons_Ugonna Onyenso": "Day-To-Day",
     "golden state warriors_Al Horford": "Day-To-Day",
     "golden state warriors_Anthony Davis": "Day-To-Day",
-    "golden state warriors_Brandin Podziemski": "Day-To-Day",
+    "golden state warriors_Brandin Podziemski": "Out",
     "golden state warriors_Charles Bassey": "Day-To-Day",
     "golden state warriors_De'Anthony Melton": "Out",
     "golden state warriors_Draymond Green": "Day-To-Day",
@@ -925,7 +925,7 @@
     "toronto raptors_Allen Graves": "Day-To-Day",
     "toronto raptors_Collin Murray-Boyles": "Out",
     "toronto raptors_Immanuel Quickley": "Day-To-Day",
-    "toronto raptors_Jakob Poeltl": "Out",
+    "toronto raptors_Jakob Poeltl": "Day-To-Day",
     "toronto raptors_Jamal Shead": "Day-To-Day",
     "toronto raptors_Jamison Battle": "Day-To-Day",
     "toronto raptors_Kawhi Leonard": "Out",
@@ -1546,25 +1546,6 @@
       "sport_key": "soccer_italy_serie_a",
       "stake_units": 0.95,
       "tournament": "Italian Serie A"
-    },
-    "MODEL|d1a909f847c9085dbe2bc5f154f47fe5|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Orlando Magic",
-      "closing_fair_odd": 1.817,
-      "home_team": "Indiana Pacers",
-      "kickoff_iso": "2026-12-31T20:10:00Z",
-      "kickoff_str": "Dec 31, 2026 \u2014 20:10 UTC",
-      "logged_at": "2026-12-31T00:47:13.794312+00:00",
-      "market": "h2h",
-      "match": "Indiana Pacers vs Orlando Magic",
-      "odd": 1.73,
-      "open_fair_odd": 1.776,
-      "pick_id": "MODEL|d1a909f847c9085dbe2bc5f154f47fe5|h2h",
-      "point": null,
-      "selection": "Indiana Pacers",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.53,
-      "tournament": "NBA Basketball"
     },
     "MODEL|ffc65ae8ead9100f9beb4b2f1733b70f|totals@2.5": {
       "alert_type": "STAT_MODEL",
@@ -3510,11 +3491,11 @@
     }
   },
   "stats": {
-    "clv_count": 167,
-    "clv_sum": 0.3110468610025331,
-    "losses": 72,
+    "clv_count": 168,
+    "clv_sum": 0.2631657382727588,
+    "losses": 73,
     "pushes": 2,
-    "units": 3.54,
+    "units": 3.01,
     "wins": 93
   }
 }
