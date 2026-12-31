@@ -38,17 +38,17 @@
     },
     "19cd4e77eb4b0ccc0a46af26273d2cc6": {
       "away_team": "Lazio",
-      "cached_at": "2026-12-30T16:41:45.828427+00:00",
+      "cached_at": "2026-12-31T08:50:11.663656+00:00",
       "commence_time": "2027-01-02T14:00:00Z",
       "h2h_best_odds": {
         "Draw": 3.96,
-        "Fiorentina": 3.5,
-        "Lazio": 2.15
+        "Fiorentina": 3.6,
+        "Lazio": 2.07
       },
       "h2h_true_probs": {
-        "Draw": 0.24263522980840024,
-        "Fiorentina": 0.2796199407147861,
-        "Lazio": 0.4777448294768136
+        "Draw": 0.2423949742796022,
+        "Fiorentina": 0.27526192302771574,
+        "Lazio": 0.48234310269268194
       },
       "home_team": "Fiorentina",
       "sport_key": "soccer_italy_serie_a",
@@ -85,6 +85,24 @@
       "home_team": "Phoenix Suns",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
+    },
+    "21f498137d04d93d35bf418f2a99467a": {
+      "away_team": "Nice",
+      "cached_at": "2026-12-31T08:50:04.134113+00:00",
+      "commence_time": "2027-01-02T20:00:00Z",
+      "h2h_best_odds": {
+        "AS Monaco": 2.02,
+        "Draw": 3.8,
+        "Nice": 3.9
+      },
+      "h2h_true_probs": {
+        "AS Monaco": 0.49682826052083906,
+        "Draw": 0.25294836278394167,
+        "Nice": 0.2502233766952192
+      },
+      "home_team": "AS Monaco",
+      "sport_key": "soccer_france_ligue_one",
+      "tournament": "French Ligue 1"
     },
     "34def6f4750119856258d02831d6c9ea": {
       "away_team": "CA Osasuna",
@@ -154,6 +172,24 @@
       "sport_key": "soccer_epl",
       "tournament": "English Premier League"
     },
+    "4090dc4cb10ca182aaeceebaf1ec4eea": {
+      "away_team": "Angers",
+      "cached_at": "2026-12-31T08:50:04.134367+00:00",
+      "commence_time": "2027-01-02T20:00:00Z",
+      "h2h_best_odds": {
+        "Angers": 6.5,
+        "Draw": 4.75,
+        "Toulouse": 1.55
+      },
+      "h2h_true_probs": {
+        "Angers": 0.14423197021995635,
+        "Draw": 0.19949675262324432,
+        "Toulouse": 0.6562712771567993
+      },
+      "home_team": "Toulouse",
+      "sport_key": "soccer_france_ligue_one",
+      "tournament": "French Ligue 1"
+    },
     "463e4b62d1ce56e5db8c960ad4543782": {
       "away_team": "Manchester United",
       "cached_at": "2026-12-31T00:47:14.196802+00:00",
@@ -205,6 +241,24 @@
       "home_team": "Toronto Raptors",
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
+    },
+    "548e3a827dcbe0ca258fc8b87c6cf651": {
+      "away_team": "Frosinone",
+      "cached_at": "2026-12-31T08:50:11.664312+00:00",
+      "commence_time": "2027-01-02T17:00:00Z",
+      "h2h_best_odds": {
+        "AS Roma": 1.47,
+        "Draw": 5.64,
+        "Frosinone": 6.38
+      },
+      "h2h_true_probs": {
+        "AS Roma": 0.6741243842903727,
+        "Draw": 0.1648722536112599,
+        "Frosinone": 0.16100336209836755
+      },
+      "home_team": "AS Roma",
+      "sport_key": "soccer_italy_serie_a",
+      "tournament": "Italian Serie A"
     },
     "59173e89b34c91bdb63264dfe7bc8d44": {
       "away_team": "Brentford",
@@ -326,6 +380,42 @@
       "sport_key": "basketball_nba",
       "tournament": "NBA Basketball"
     },
+    "8f6ffa84b862696e58ac925c172d29dc": {
+      "away_team": "Auxerre",
+      "cached_at": "2026-12-31T08:50:05.842884+00:00",
+      "commence_time": "2027-01-02T20:00:00Z",
+      "h2h_best_odds": {
+        "Auxerre": 5.25,
+        "Draw": 3.9,
+        "Lorient": 1.77
+      },
+      "h2h_true_probs": {
+        "Auxerre": 0.1797411878622169,
+        "Draw": 0.24978969144045554,
+        "Lorient": 0.5704691206973275
+      },
+      "home_team": "Lorient",
+      "sport_key": "soccer_france_ligue_one",
+      "tournament": "French Ligue 1"
+    },
+    "906346f7b6b9a79b8e1995cdcbfc8120": {
+      "away_team": "Rennes",
+      "cached_at": "2026-12-31T08:50:07.598629+00:00",
+      "commence_time": "2027-01-02T20:00:00Z",
+      "h2h_best_odds": {
+        "Draw": 3.92,
+        "Rennes": 2.06,
+        "Troyes": 3.77
+      },
+      "h2h_true_probs": {
+        "Draw": 0.24506736267494403,
+        "Rennes": 0.48741311651149555,
+        "Troyes": 0.26751952081356045
+      },
+      "home_team": "Troyes",
+      "sport_key": "soccer_france_ligue_one",
+      "tournament": "French Ligue 1"
+    },
     "9391e1cfef8d16e9f36568a37301f825": {
       "away_team": "Houston Rockets",
       "cached_at": "2026-12-31T00:47:11.918781+00:00",
@@ -414,17 +504,17 @@
     },
     "af77ba575e7ab544baf7f063b89d1d3c": {
       "away_team": "Genoa",
-      "cached_at": "2026-12-30T16:41:45.762291+00:00",
+      "cached_at": "2026-12-31T08:50:11.529817+00:00",
       "commence_time": "2027-01-02T11:30:00Z",
       "h2h_best_odds": {
         "Cagliari": 2.85,
         "Draw": 3.13,
-        "Genoa": 2.96
+        "Genoa": 2.97
       },
       "h2h_true_probs": {
-        "Cagliari": 0.35098478741621664,
-        "Draw": 0.3211616763226968,
-        "Genoa": 0.32785353626108665
+        "Cagliari": 0.3497647994856755,
+        "Draw": 0.3234390341515826,
+        "Genoa": 0.32679616636274195
       },
       "home_team": "Cagliari",
       "sport_key": "soccer_italy_serie_a",
@@ -468,21 +558,39 @@
     },
     "c44277ff0597923c6275930c59af3302": {
       "away_team": "Marseille",
-      "cached_at": "2026-12-30T16:41:43.163033+00:00",
+      "cached_at": "2026-12-31T08:50:03.993208+00:00",
       "commence_time": "2027-01-02T16:00:00Z",
       "h2h_best_odds": {
         "Brest": 2.83,
-        "Draw": 3.73,
+        "Draw": 3.66,
         "Marseille": 2.65
       },
       "h2h_true_probs": {
-        "Brest": 0.36408908058329326,
-        "Draw": 0.2617333121734671,
-        "Marseille": 0.3741776072432397
+        "Brest": 0.3640901955309275,
+        "Draw": 0.2632059118964519,
+        "Marseille": 0.3727038925726206
       },
       "home_team": "Brest",
       "sport_key": "soccer_france_ligue_one",
       "tournament": "French Ligue 1"
+    },
+    "c56867f3f674ea9250a42bfb53903091": {
+      "away_team": "AC Milan",
+      "cached_at": "2026-12-31T08:50:13.389968+00:00",
+      "commence_time": "2027-01-02T19:45:00Z",
+      "h2h_best_odds": {
+        "AC Milan": 1.79,
+        "Draw": 3.99,
+        "Monza": 4.94
+      },
+      "h2h_true_probs": {
+        "AC Milan": 0.5476651391857226,
+        "Draw": 0.2500726613271557,
+        "Monza": 0.20226219948712168
+      },
+      "home_team": "Monza",
+      "sport_key": "soccer_italy_serie_a",
+      "tournament": "Italian Serie A"
     },
     "ca33b55d99e905c3ed048ef900ce25c4": {
       "away_team": "Denver Nuggets",
@@ -520,17 +628,17 @@
     },
     "cfbcaad691a9bb0dd489b71b3e36af54": {
       "away_team": "Venezia",
-      "cached_at": "2026-12-30T16:41:47.694600+00:00",
+      "cached_at": "2026-12-31T08:50:11.663948+00:00",
       "commence_time": "2027-01-02T14:00:00Z",
       "h2h_best_odds": {
         "Draw": 3.38,
         "Torino": 2.37,
-        "Venezia": 3.44
+        "Venezia": 3.41
       },
       "h2h_true_probs": {
-        "Draw": 0.2945808543609255,
-        "Torino": 0.4206687816462867,
-        "Venezia": 0.28475036399278786
+        "Draw": 0.29452903858260326,
+        "Torino": 0.42249026211597057,
+        "Venezia": 0.28298069930142616
       },
       "home_team": "Torino",
       "sport_key": "soccer_italy_serie_a",
@@ -645,7 +753,7 @@
   },
   "daily_credits": {
     "date": "2026-12-31",
-    "used": 5
+    "used": 10
   },
   "injuries_initialized": true,
   "known_injuries": {
@@ -912,19 +1020,19 @@
     "washington wizards_Tristan Vukcevic": "Out",
     "washington wizards_Will Riley": "Day-To-Day"
   },
-  "last_briefing_date": "2026-12-30",
+  "last_briefing_date": "2026-12-31",
   "last_motivation_date": "2026-12-30",
-  "last_odds_scan_ts": "2026-12-31T00:47:14.107754+00:00",
+  "last_odds_scan_ts": "2026-12-31T08:50:11.529703+00:00",
   "last_scanned": {
     "basketball_nba|h2h": "2026-12-31T00:47:11.806908+00:00",
-    "basketball_nba|totals": "2026-12-30T16:41:45.612541+00:00",
+    "basketball_nba|totals": "2026-12-31T08:50:09.441022+00:00",
     "soccer_epl|h2h": "2026-12-31T00:47:14.107737+00:00",
-    "soccer_epl|totals": "2026-12-30T08:50:34.781045+00:00",
-    "soccer_france_ligue_one|h2h": "2026-12-30T16:41:43.162848+00:00",
-    "soccer_france_ligue_one|totals": "2026-12-30T16:41:43.355021+00:00",
+    "soccer_epl|totals": "2026-12-31T08:49:56.922003+00:00",
+    "soccer_france_ligue_one|h2h": "2026-12-31T08:50:03.993077+00:00",
+    "soccer_france_ligue_one|totals": "2026-12-31T08:50:09.711106+00:00",
     "soccer_germany_bundesliga|h2h": "2026-12-20T00:42:37.444483+00:00",
     "soccer_germany_bundesliga|totals": "2026-12-20T00:42:37.582249+00:00",
-    "soccer_italy_serie_a|h2h": "2026-12-30T16:41:45.762138+00:00",
+    "soccer_italy_serie_a|h2h": "2026-12-31T08:50:11.529688+00:00",
     "soccer_italy_serie_a|totals": "2026-12-30T16:41:47.953467+00:00",
     "soccer_netherlands_eredivisie|h2h": "2026-12-20T16:51:10.946586+00:00",
     "soccer_portugal_primeira_liga|h2h": "2026-12-31T00:47:13.917550+00:00",
@@ -952,6 +1060,25 @@
       "stake_units": 1.02,
       "tournament": "English Premier League"
     },
+    "EV|0adfaae378e6b3c226a470a9b771409e|totals@3.5": {
+      "alert_type": "VALUE_EV",
+      "away_team": "Coventry City",
+      "closing_fair_odd": 1.94,
+      "home_team": "Liverpool",
+      "kickoff_iso": "2027-01-02T15:00:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 15:00 UTC",
+      "logged_at": "2026-12-31T08:49:58.751042+00:00",
+      "market": "totals",
+      "match": "Liverpool vs Coventry City",
+      "odd": 1.95,
+      "open_fair_odd": 1.94,
+      "pick_id": "EV|0adfaae378e6b3c226a470a9b771409e|totals@3.5",
+      "point": 3.5,
+      "selection": "Over",
+      "sport_key": "soccer_epl",
+      "stake_units": 0.25,
+      "tournament": "English Premier League"
+    },
     "EV|13207f9928ae7f8b9c7649a7cd22d9db|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Everton",
@@ -974,7 +1101,7 @@
     "EV|13207f9928ae7f8b9c7649a7cd22d9db|totals@2.5": {
       "alert_type": "VALUE_EV",
       "away_team": "Everton",
-      "closing_fair_odd": 1.848,
+      "closing_fair_odd": 1.853,
       "home_team": "Leeds United",
       "kickoff_iso": "2027-01-01T20:00:00Z",
       "kickoff_str": "Jan 01, 2027 \u2014 20:00 UTC",
@@ -993,7 +1120,7 @@
     "EV|19cd4e77eb4b0ccc0a46af26273d2cc6|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Lazio",
-      "closing_fair_odd": 2.09,
+      "closing_fair_odd": 2.073,
       "home_team": "Fiorentina",
       "kickoff_iso": "2027-01-02T14:00:00Z",
       "kickoff_str": "Jan 02, 2027 \u2014 14:00 UTC",
@@ -1047,6 +1174,25 @@
       "stake_units": 0.25,
       "tournament": "Spanish La Liga"
     },
+    "EV|4090dc4cb10ca182aaeceebaf1ec4eea|h2h": {
+      "alert_type": "VALUE_EV",
+      "away_team": "Angers",
+      "closing_fair_odd": 1.52,
+      "home_team": "Toulouse",
+      "kickoff_iso": "2027-01-02T20:00:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 20:00 UTC",
+      "logged_at": "2026-12-31T08:50:05.842229+00:00",
+      "market": "h2h",
+      "match": "Toulouse vs Angers",
+      "odd": 1.55,
+      "open_fair_odd": 1.52,
+      "pick_id": "EV|4090dc4cb10ca182aaeceebaf1ec4eea|h2h",
+      "point": null,
+      "selection": "Toulouse",
+      "sport_key": "soccer_france_ligue_one",
+      "stake_units": 0.39,
+      "tournament": "French Ligue 1"
+    },
     "EV|65fb374c9824e5fc73c075002d5bf2d9|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "Crystal Palace",
@@ -1064,6 +1210,82 @@
       "selection": "Brentford",
       "sport_key": "soccer_epl",
       "stake_units": 0.44,
+      "tournament": "English Premier League"
+    },
+    "EV|8f6ffa84b862696e58ac925c172d29dc|h2h": {
+      "alert_type": "VALUE_EV",
+      "away_team": "Auxerre",
+      "closing_fair_odd": 1.75,
+      "home_team": "Lorient",
+      "kickoff_iso": "2027-01-02T20:00:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 20:00 UTC",
+      "logged_at": "2026-12-31T08:50:07.598025+00:00",
+      "market": "h2h",
+      "match": "Lorient vs Auxerre",
+      "odd": 1.77,
+      "open_fair_odd": 1.75,
+      "pick_id": "EV|8f6ffa84b862696e58ac925c172d29dc|h2h",
+      "point": null,
+      "selection": "Lorient",
+      "sport_key": "soccer_france_ligue_one",
+      "stake_units": 0.25,
+      "tournament": "French Ligue 1"
+    },
+    "EV|8f6ffa84b862696e58ac925c172d29dc|totals@2.5": {
+      "alert_type": "VALUE_EV",
+      "away_team": "Auxerre",
+      "closing_fair_odd": 1.87,
+      "home_team": "Lorient",
+      "kickoff_iso": "2027-01-02T20:00:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 20:00 UTC",
+      "logged_at": "2026-12-31T08:50:11.418684+00:00",
+      "market": "totals",
+      "match": "Lorient vs Auxerre",
+      "odd": 1.89,
+      "open_fair_odd": 1.87,
+      "pick_id": "EV|8f6ffa84b862696e58ac925c172d29dc|totals@2.5",
+      "point": 2.5,
+      "selection": "Under",
+      "sport_key": "soccer_france_ligue_one",
+      "stake_units": 0.25,
+      "tournament": "French Ligue 1"
+    },
+    "EV|906346f7b6b9a79b8e1995cdcbfc8120|h2h": {
+      "alert_type": "VALUE_EV",
+      "away_team": "Rennes",
+      "closing_fair_odd": 2.05,
+      "home_team": "Troyes",
+      "kickoff_iso": "2027-01-02T20:00:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 20:00 UTC",
+      "logged_at": "2026-12-31T08:50:09.317264+00:00",
+      "market": "h2h",
+      "match": "Troyes vs Rennes",
+      "odd": 2.06,
+      "open_fair_odd": 2.05,
+      "pick_id": "EV|906346f7b6b9a79b8e1995cdcbfc8120|h2h",
+      "point": null,
+      "selection": "Rennes",
+      "sport_key": "soccer_france_ligue_one",
+      "stake_units": 0.25,
+      "tournament": "French Ligue 1"
+    },
+    "EV|abc1f8407d11fdad443f46c5e26ae3ed|totals@2.5": {
+      "alert_type": "VALUE_EV",
+      "away_team": "Aston Villa",
+      "closing_fair_odd": 1.68,
+      "home_team": "Bournemouth",
+      "kickoff_iso": "2027-01-02T17:30:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 17:30 UTC",
+      "logged_at": "2026-12-31T08:50:03.875113+00:00",
+      "market": "totals",
+      "match": "Bournemouth vs Aston Villa",
+      "odd": 1.69,
+      "open_fair_odd": 1.68,
+      "pick_id": "EV|abc1f8407d11fdad443f46c5e26ae3ed|totals@2.5",
+      "point": 2.5,
+      "selection": "Over",
+      "sport_key": "soccer_epl",
+      "stake_units": 0.25,
       "tournament": "English Premier League"
     },
     "EV|af77ba575e7ab544baf7f063b89d1d3c|totals@2.5": {
@@ -1107,7 +1329,7 @@
     "EV|c44277ff0597923c6275930c59af3302|totals@2.5": {
       "alert_type": "VALUE_EV",
       "away_team": "Marseille",
-      "closing_fair_odd": 1.78,
+      "closing_fair_odd": 1.781,
       "home_team": "Brest",
       "kickoff_iso": "2027-01-02T16:00:00Z",
       "kickoff_str": "Jan 02, 2027 \u2014 16:00 UTC",
@@ -1180,6 +1402,63 @@
       "stake_units": 1.0,
       "tournament": "Spanish La Liga"
     },
+    "MODEL|548e3a827dcbe0ca258fc8b87c6cf651|h2h": {
+      "alert_type": "STAT_MODEL",
+      "away_team": "Frosinone",
+      "closing_fair_odd": 1.483,
+      "home_team": "AS Roma",
+      "kickoff_iso": "2027-01-02T17:00:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 17:00 UTC",
+      "logged_at": "2026-12-31T08:50:13.389679+00:00",
+      "market": "h2h",
+      "match": "AS Roma vs Frosinone",
+      "odd": 1.47,
+      "open_fair_odd": 1.483,
+      "pick_id": "MODEL|548e3a827dcbe0ca258fc8b87c6cf651|h2h",
+      "point": null,
+      "selection": "AS Roma",
+      "sport_key": "soccer_italy_serie_a",
+      "stake_units": 1.0,
+      "tournament": "Italian Serie A"
+    },
+    "MODEL|c56867f3f674ea9250a42bfb53903091|h2h": {
+      "alert_type": "STAT_MODEL",
+      "away_team": "AC Milan",
+      "closing_fair_odd": 1.826,
+      "home_team": "Monza",
+      "kickoff_iso": "2027-01-02T19:45:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 19:45 UTC",
+      "logged_at": "2026-12-31T08:50:15.104475+00:00",
+      "market": "h2h",
+      "match": "Monza vs AC Milan",
+      "odd": 1.79,
+      "open_fair_odd": 1.826,
+      "pick_id": "MODEL|c56867f3f674ea9250a42bfb53903091|h2h",
+      "point": null,
+      "selection": "AC Milan",
+      "sport_key": "soccer_italy_serie_a",
+      "stake_units": 1.0,
+      "tournament": "Italian Serie A"
+    },
+    "MODEL|cada5c8a52a62c6c13d3afe23ca1b4c5|totals@2.5": {
+      "alert_type": "STAT_MODEL",
+      "away_team": "Fulham",
+      "closing_fair_odd": 1.923,
+      "home_team": "Nottingham Forest",
+      "kickoff_iso": "2027-01-02T15:00:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 15:00 UTC",
+      "logged_at": "2026-12-31T08:50:00.461187+00:00",
+      "market": "totals",
+      "match": "Nottingham Forest vs Fulham",
+      "odd": 1.88,
+      "open_fair_odd": 1.923,
+      "pick_id": "MODEL|cada5c8a52a62c6c13d3afe23ca1b4c5|totals@2.5",
+      "point": 2.5,
+      "selection": "Under",
+      "sport_key": "soccer_epl",
+      "stake_units": 1.0,
+      "tournament": "English Premier League"
+    },
     "MODEL|cfbcaad691a9bb0dd489b71b3e36af54|totals@2.5": {
       "alert_type": "STAT_MODEL",
       "away_team": "Venezia",
@@ -1217,6 +1496,25 @@
       "sport_key": "basketball_nba",
       "stake_units": 0.53,
       "tournament": "NBA Basketball"
+    },
+    "MODEL|ffc65ae8ead9100f9beb4b2f1733b70f|totals@2.5": {
+      "alert_type": "STAT_MODEL",
+      "away_team": "Hull City",
+      "closing_fair_odd": 1.734,
+      "home_team": "Sunderland",
+      "kickoff_iso": "2027-01-02T15:00:00Z",
+      "kickoff_str": "Jan 02, 2027 \u2014 15:00 UTC",
+      "logged_at": "2026-12-31T08:50:02.165362+00:00",
+      "market": "totals",
+      "match": "Sunderland vs Hull City",
+      "odd": 1.71,
+      "open_fair_odd": 1.734,
+      "pick_id": "MODEL|ffc65ae8ead9100f9beb4b2f1733b70f|totals@2.5",
+      "point": 2.5,
+      "selection": "Under",
+      "sport_key": "soccer_epl",
+      "stake_units": 1.0,
+      "tournament": "English Premier League"
     }
   },
   "sent_alerts": {
@@ -1224,6 +1522,7 @@
     "ARB|9c2249676e25040a6e28e430b8067ed3|h2h": "2026-12-28T00:51:34.814379+00:00",
     "ARB|ea74062cacb8d0c5b9267b578f2c63db|h2h": "2026-12-26T08:39:08.325804+00:00",
     "EV|0adfaae378e6b3c226a470a9b771409e|h2h": "2026-12-31T00:47:17.858344+00:00",
+    "EV|0adfaae378e6b3c226a470a9b771409e|totals@3.5": "2026-12-31T08:49:58.751006+00:00",
     "EV|0b8ecdf8f5e3a8d2aed9fb8c890c0f25|totals@2.5": "2026-12-25T00:50:42.503752+00:00",
     "EV|0fbfb5212bfa372cab98c23f8177d015|h2h": "2026-12-29T08:52:26.521642+00:00",
     "EV|11f8dde7b5944d106be79aee8c88f4db|h2h": "2026-12-27T16:31:41.854795+00:00",
@@ -1236,6 +1535,7 @@
     "EV|35e5fdddd98872b3c4efe4a58ce46563|h2h": "2026-12-24T16:43:01.953815+00:00",
     "EV|35e5fdddd98872b3c4efe4a58ce46563|totals@3.0": "2026-12-25T08:49:56.203012+00:00",
     "EV|3a22512dccf13c475e6592e80fc898e3|totals@3.5": "2026-12-29T01:18:55.173119+00:00",
+    "EV|4090dc4cb10ca182aaeceebaf1ec4eea|h2h": "2026-12-31T08:50:05.842194+00:00",
     "EV|59173e89b34c91bdb63264dfe7bc8d44|h2h": "2026-12-28T16:47:03.308960+00:00",
     "EV|5b74cd66d034e40568553b0e702b69f1|totals@3.0": "2026-12-25T08:49:58.414709+00:00",
     "EV|614e16c3fea8e90c03ccb61f5f66eea7|h2h": "2026-12-29T01:18:51.315549+00:00",
@@ -1246,6 +1546,9 @@
     "EV|7173e037440dfe4d2677523af25d7a9c|totals@2.5": "2026-12-28T08:57:16.907863+00:00",
     "EV|7b8e9fbe2e01f6d226912da50200056b|h2h": "2026-12-29T08:52:23.789425+00:00",
     "EV|7b8e9fbe2e01f6d226912da50200056b|totals@2.5": "2026-12-28T08:57:15.202779+00:00",
+    "EV|8f6ffa84b862696e58ac925c172d29dc|h2h": "2026-12-31T08:50:07.597988+00:00",
+    "EV|8f6ffa84b862696e58ac925c172d29dc|totals@2.5": "2026-12-31T08:50:11.418645+00:00",
+    "EV|906346f7b6b9a79b8e1995cdcbfc8120|h2h": "2026-12-31T08:50:09.317226+00:00",
     "EV|9391e1cfef8d16e9f36568a37301f825|h2h": "2026-12-30T08:50:38.457775+00:00",
     "EV|9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals@2.5": "2026-12-25T00:50:40.781241+00:00",
     "EV|9c2249676e25040a6e28e430b8067ed3|h2h": "2026-12-28T00:51:36.521270+00:00",
@@ -1254,6 +1557,7 @@
     "EV|a6fc2e76df6f3a0287aa5dd686ed7adf|h2h": "2026-12-26T08:39:16.044454+00:00",
     "EV|a6fc2e76df6f3a0287aa5dd686ed7adf|totals@216.5": "2026-12-26T16:30:40.398926+00:00",
     "EV|a9308d139486c3c9767c76add61aada4|totals@2.5": "2026-12-26T08:39:10.389553+00:00",
+    "EV|abc1f8407d11fdad443f46c5e26ae3ed|totals@2.5": "2026-12-31T08:50:03.875077+00:00",
     "EV|af77ba575e7ab544baf7f063b89d1d3c|totals@2.5": "2026-12-30T16:41:49.850825+00:00",
     "EV|bcbe960e6a5b39536305f784e72be6c9|h2h": "2026-12-28T00:51:29.709612+00:00",
     "EV|bcbe960e6a5b39536305f784e72be6c9|totals@2.5": "2026-12-27T00:47:06.541904+00:00",
@@ -1348,6 +1652,7 @@
     "INJ|washington wizards_Will Riley|Out|2026-12-30": "2026-12-30T18:43:17.440460+00:00",
     "MODEL|34def6f4750119856258d02831d6c9ea|totals@2.5": "2026-12-31T00:47:11.543653+00:00",
     "MODEL|4e44986e2a5932d1265491ca01915564|h2h": "2026-12-29T01:19:00.972227+00:00",
+    "MODEL|548e3a827dcbe0ca258fc8b87c6cf651|h2h": "2026-12-31T08:50:13.389643+00:00",
     "MODEL|59173e89b34c91bdb63264dfe7bc8d44|totals@2.5": "2026-12-28T00:51:41.912222+00:00",
     "MODEL|59173e89b34c91bdb63264dfe7bc8d44|totals@3.0": "2026-12-28T00:51:40.208490+00:00",
     "MODEL|614e16c3fea8e90c03ccb61f5f66eea7|totals@2.5": "2026-12-28T00:51:38.489375+00:00",
@@ -1357,11 +1662,14 @@
     "MODEL|a6555e8b7252dfb32f1817fc8c59ad83|h2h": "2026-12-24T08:52:03.624749+00:00",
     "MODEL|a9308d139486c3c9767c76add61aada4|totals@3.0": "2026-12-24T16:43:04.082120+00:00",
     "MODEL|bcbe960e6a5b39536305f784e72be6c9|totals@3.0": "2026-12-29T01:18:53.341975+00:00",
+    "MODEL|c56867f3f674ea9250a42bfb53903091|h2h": "2026-12-31T08:50:15.104438+00:00",
     "MODEL|c9278850beae8cad061017701480f1cd|h2h": "2026-12-27T08:39:28.748378+00:00",
+    "MODEL|cada5c8a52a62c6c13d3afe23ca1b4c5|totals@2.5": "2026-12-31T08:50:00.461147+00:00",
     "MODEL|cfbcaad691a9bb0dd489b71b3e36af54|totals@2.5": "2026-12-30T16:41:53.524697+00:00",
     "MODEL|d1a909f847c9085dbe2bc5f154f47fe5|h2h": "2026-12-31T00:47:13.794271+00:00",
     "MODEL|de67d90d643a0a3e7b6c41da95a1a0a5|h2h": "2026-12-26T08:39:12.391199+00:00",
     "MODEL|e8c2d04da871e5407475648c46072552|h2h": "2026-12-29T01:19:02.796501+00:00",
+    "MODEL|ffc65ae8ead9100f9beb4b2f1733b70f|totals@2.5": "2026-12-31T08:50:02.165324+00:00",
     "STEAM|0c4be7559b2ad55500930c8d4fb66a9f|h2h|Golden State Warriors": "2026-12-28T00:51:45.632639+00:00",
     "STEAM|680ffa7384c1137e4ff2049506e55af2|h2h|Liverpool": "2026-12-26T08:39:06.545240+00:00",
     "STEAM|7b8e9fbe2e01f6d226912da50200056b|h2h|Brighton and Hove Albion": "2026-12-29T08:52:21.951300+00:00",
@@ -1454,6 +1762,16 @@
       "last_prob": 0.7880872393673114,
       "open_prob": 0.7880872393673114,
       "ts": "2026-12-31T00:47:16.038684+00:00"
+    },
+    "0adfaae378e6b3c226a470a9b771409e|totals@3.5|Over": {
+      "last_prob": 0.514941563825777,
+      "open_prob": 0.514941563825777,
+      "ts": "2026-12-31T08:49:57.029548+00:00"
+    },
+    "0adfaae378e6b3c226a470a9b771409e|totals@3.5|Under": {
+      "last_prob": 0.485058436174223,
+      "open_prob": 0.485058436174223,
+      "ts": "2026-12-31T08:49:57.029550+00:00"
     },
     "0e023bf1f7ff2a61820cef4bd15c82ba|h2h|Milwaukee Bucks": {
       "last_prob": 0.16360842813320156,
@@ -1566,29 +1884,29 @@
       "ts": "2026-12-31T00:47:14.107900+00:00"
     },
     "13207f9928ae7f8b9c7649a7cd22d9db|totals@2.5|Over": {
-      "last_prob": 0.45894681822242883,
+      "last_prob": 0.46031742252937635,
       "open_prob": 0.4572466150100193,
-      "ts": "2026-12-30T08:50:36.526159+00:00"
+      "ts": "2026-12-31T08:49:56.922179+00:00"
     },
     "13207f9928ae7f8b9c7649a7cd22d9db|totals@2.5|Under": {
-      "last_prob": 0.5410531817775712,
+      "last_prob": 0.5396825774706236,
       "open_prob": 0.5427533849899806,
-      "ts": "2026-12-30T08:50:36.526162+00:00"
+      "ts": "2026-12-31T08:49:56.922182+00:00"
     },
     "19cd4e77eb4b0ccc0a46af26273d2cc6|h2h|Draw": {
-      "last_prob": 0.24263522980840024,
+      "last_prob": 0.2423949742796022,
       "open_prob": 0.24263522980840024,
-      "ts": "2026-12-30T16:41:45.828443+00:00"
+      "ts": "2026-12-31T08:50:11.663675+00:00"
     },
     "19cd4e77eb4b0ccc0a46af26273d2cc6|h2h|Fiorentina": {
-      "last_prob": 0.2796199407147861,
+      "last_prob": 0.27526192302771574,
       "open_prob": 0.2796199407147861,
-      "ts": "2026-12-30T16:41:45.828438+00:00"
+      "ts": "2026-12-31T08:50:11.663670+00:00"
     },
     "19cd4e77eb4b0ccc0a46af26273d2cc6|h2h|Lazio": {
-      "last_prob": 0.4777448294768136,
+      "last_prob": 0.48234310269268194,
       "open_prob": 0.4777448294768136,
-      "ts": "2026-12-30T16:41:45.828441+00:00"
+      "ts": "2026-12-31T08:50:11.663673+00:00"
     },
     "19cd4e77eb4b0ccc0a46af26273d2cc6|totals@2.5|Over": {
       "last_prob": 0.596584902375148,
@@ -1620,6 +1938,16 @@
       "open_prob": 0.2045870911606698,
       "ts": "2026-12-31T00:47:11.920899+00:00"
     },
+    "1cb16ad5e5d0dd34d9655220b5be52a7|totals@228.5|Over": {
+      "last_prob": 0.5216219117480398,
+      "open_prob": 0.5216219117480398,
+      "ts": "2026-12-31T08:50:09.441216+00:00"
+    },
+    "1cb16ad5e5d0dd34d9655220b5be52a7|totals@228.5|Under": {
+      "last_prob": 0.47837808825196015,
+      "open_prob": 0.47837808825196015,
+      "ts": "2026-12-31T08:50:09.441218+00:00"
+    },
     "2067f17f6f4960ab53cebd83111bac60|h2h|Philadelphia 76ers": {
       "last_prob": 0.4107163684398349,
       "open_prob": 0.40639285060570535,
@@ -1649,6 +1977,21 @@
       "last_prob": 0.502785610125135,
       "open_prob": 0.502785610125135,
       "ts": "2026-12-30T16:41:45.613209+00:00"
+    },
+    "21f498137d04d93d35bf418f2a99467a|h2h|AS Monaco": {
+      "last_prob": 0.49682826052083906,
+      "open_prob": 0.49682826052083906,
+      "ts": "2026-12-31T08:50:04.134128+00:00"
+    },
+    "21f498137d04d93d35bf418f2a99467a|h2h|Draw": {
+      "last_prob": 0.25294836278394167,
+      "open_prob": 0.25294836278394167,
+      "ts": "2026-12-31T08:50:04.134132+00:00"
+    },
+    "21f498137d04d93d35bf418f2a99467a|h2h|Nice": {
+      "last_prob": 0.2502233766952192,
+      "open_prob": 0.2502233766952192,
+      "ts": "2026-12-31T08:50:04.134131+00:00"
     },
     "34def6f4750119856258d02831d6c9ea|h2h|CA Osasuna": {
       "last_prob": 0.18712750277393875,
@@ -1684,6 +2027,16 @@
       "last_prob": 0.7738970697845248,
       "open_prob": 0.7738970697845248,
       "ts": "2026-12-31T00:47:11.919962+00:00"
+    },
+    "387a0bb14c3c956ac5d8064d804c8442|totals@206.5|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441160+00:00"
+    },
+    "387a0bb14c3c956ac5d8064d804c8442|totals@206.5|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441162+00:00"
     },
     "3a1916abebfd93832e2e4509c09135a8|h2h|New York Knicks": {
       "last_prob": 0.6670275232765123,
@@ -1739,6 +2092,41 @@
       "last_prob": 0.5147492334711145,
       "open_prob": 0.5377211186242639,
       "ts": "2026-12-30T08:50:36.525345+00:00"
+    },
+    "3d321437ea99e86cb237f71333fad8fc|totals@213.5|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441555+00:00"
+    },
+    "3d321437ea99e86cb237f71333fad8fc|totals@213.5|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441556+00:00"
+    },
+    "4090dc4cb10ca182aaeceebaf1ec4eea|h2h|Angers": {
+      "last_prob": 0.14423197021995635,
+      "open_prob": 0.14423197021995635,
+      "ts": "2026-12-31T08:50:04.134371+00:00"
+    },
+    "4090dc4cb10ca182aaeceebaf1ec4eea|h2h|Draw": {
+      "last_prob": 0.19949675262324432,
+      "open_prob": 0.19949675262324432,
+      "ts": "2026-12-31T08:50:04.134374+00:00"
+    },
+    "4090dc4cb10ca182aaeceebaf1ec4eea|h2h|Toulouse": {
+      "last_prob": 0.6562712771567993,
+      "open_prob": 0.6562712771567993,
+      "ts": "2026-12-31T08:50:04.134373+00:00"
+    },
+    "4090dc4cb10ca182aaeceebaf1ec4eea|totals@3.0|Over": {
+      "last_prob": 0.4744628599434417,
+      "open_prob": 0.4744628599434417,
+      "ts": "2026-12-31T08:50:09.711511+00:00"
+    },
+    "4090dc4cb10ca182aaeceebaf1ec4eea|totals@3.0|Under": {
+      "last_prob": 0.5255371400565584,
+      "open_prob": 0.5255371400565584,
+      "ts": "2026-12-31T08:50:09.711513+00:00"
     },
     "463e4b62d1ce56e5db8c960ad4543782|h2h|Brighton and Hove Albion": {
       "last_prob": 0.5388540738404515,
@@ -1870,6 +2258,21 @@
       "open_prob": 0.5,
       "ts": "2026-12-29T16:44:57.145351+00:00"
     },
+    "548e3a827dcbe0ca258fc8b87c6cf651|h2h|AS Roma": {
+      "last_prob": 0.6741243842903727,
+      "open_prob": 0.6741243842903727,
+      "ts": "2026-12-31T08:50:11.664316+00:00"
+    },
+    "548e3a827dcbe0ca258fc8b87c6cf651|h2h|Draw": {
+      "last_prob": 0.1648722536112599,
+      "open_prob": 0.1648722536112599,
+      "ts": "2026-12-31T08:50:11.664319+00:00"
+    },
+    "548e3a827dcbe0ca258fc8b87c6cf651|h2h|Frosinone": {
+      "last_prob": 0.16100336209836755,
+      "open_prob": 0.16100336209836755,
+      "ts": "2026-12-31T08:50:11.664317+00:00"
+    },
     "56324234c01b12331f7df6a9a8afcca7|h2h|Casa Pia": {
       "last_prob": 0.316638320163004,
       "open_prob": 0.3219777328713503,
@@ -1969,6 +2372,26 @@
       "last_prob": 0.17035100639321227,
       "open_prob": 0.17035100639321227,
       "ts": "2026-12-31T00:47:11.921190+00:00"
+    },
+    "66abf40b523ff6a4121e1f6b3576635e|totals@229.5|Over": {
+      "last_prob": 0.485058436174223,
+      "open_prob": 0.485058436174223,
+      "ts": "2026-12-31T08:50:09.441261+00:00"
+    },
+    "66abf40b523ff6a4121e1f6b3576635e|totals@229.5|Under": {
+      "last_prob": 0.514941563825777,
+      "open_prob": 0.514941563825777,
+      "ts": "2026-12-31T08:50:09.441263+00:00"
+    },
+    "676fea61db81a60da331758e3f6c434b|totals@226.5|Over": {
+      "last_prob": 0.5027311588955419,
+      "open_prob": 0.5027311588955419,
+      "ts": "2026-12-31T08:50:09.441476+00:00"
+    },
+    "676fea61db81a60da331758e3f6c434b|totals@226.5|Under": {
+      "last_prob": 0.4972688411044582,
+      "open_prob": 0.4972688411044582,
+      "ts": "2026-12-31T08:50:09.441477+00:00"
     },
     "7173e037440dfe4d2677523af25d7a9c|h2h|Draw": {
       "last_prob": 0.26923567828228423,
@@ -2074,6 +2497,66 @@
       "last_prob": 0.5594593745361928,
       "open_prob": 0.5594593745361928,
       "ts": "2026-12-31T00:47:13.795931+00:00"
+    },
+    "8d621fd7ab8d2863f8d1423ea8953741|totals@229.5|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441516+00:00"
+    },
+    "8d621fd7ab8d2863f8d1423ea8953741|totals@229.5|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441517+00:00"
+    },
+    "8f6ffa84b862696e58ac925c172d29dc|h2h|Auxerre": {
+      "last_prob": 0.1797411878622169,
+      "open_prob": 0.1797411878622169,
+      "ts": "2026-12-31T08:50:05.842892+00:00"
+    },
+    "8f6ffa84b862696e58ac925c172d29dc|h2h|Draw": {
+      "last_prob": 0.24978969144045554,
+      "open_prob": 0.24978969144045554,
+      "ts": "2026-12-31T08:50:05.842896+00:00"
+    },
+    "8f6ffa84b862696e58ac925c172d29dc|h2h|Lorient": {
+      "last_prob": 0.5704691206973275,
+      "open_prob": 0.5704691206973275,
+      "ts": "2026-12-31T08:50:05.842895+00:00"
+    },
+    "8f6ffa84b862696e58ac925c172d29dc|totals@2.5|Over": {
+      "last_prob": 0.46517017008426037,
+      "open_prob": 0.46517017008426037,
+      "ts": "2026-12-31T08:50:09.711883+00:00"
+    },
+    "8f6ffa84b862696e58ac925c172d29dc|totals@2.5|Under": {
+      "last_prob": 0.5348298299157396,
+      "open_prob": 0.5348298299157396,
+      "ts": "2026-12-31T08:50:09.711885+00:00"
+    },
+    "906346f7b6b9a79b8e1995cdcbfc8120|h2h|Draw": {
+      "last_prob": 0.24506736267494403,
+      "open_prob": 0.24506736267494403,
+      "ts": "2026-12-31T08:50:07.598641+00:00"
+    },
+    "906346f7b6b9a79b8e1995cdcbfc8120|h2h|Rennes": {
+      "last_prob": 0.48741311651149555,
+      "open_prob": 0.48741311651149555,
+      "ts": "2026-12-31T08:50:07.598637+00:00"
+    },
+    "906346f7b6b9a79b8e1995cdcbfc8120|h2h|Troyes": {
+      "last_prob": 0.26751952081356045,
+      "open_prob": 0.26751952081356045,
+      "ts": "2026-12-31T08:50:07.598640+00:00"
+    },
+    "906346f7b6b9a79b8e1995cdcbfc8120|totals@3.0|Over": {
+      "last_prob": 0.4852507665288856,
+      "open_prob": 0.4852507665288856,
+      "ts": "2026-12-31T08:50:11.419305+00:00"
+    },
+    "906346f7b6b9a79b8e1995cdcbfc8120|totals@3.0|Under": {
+      "last_prob": 0.5147492334711145,
+      "open_prob": 0.5147492334711145,
+      "ts": "2026-12-31T08:50:11.419308+00:00"
     },
     "9391e1cfef8d16e9f36568a37301f825|h2h|Golden State Warriors": {
       "last_prob": 0.3715588208452396,
@@ -2240,20 +2723,30 @@
       "open_prob": 0.25560306556341805,
       "ts": "2026-12-31T00:47:19.700711+00:00"
     },
+    "abc1f8407d11fdad443f46c5e26ae3ed|totals@2.5|Over": {
+      "last_prob": 0.5945014531260558,
+      "open_prob": 0.5945014531260558,
+      "ts": "2026-12-31T08:50:02.165623+00:00"
+    },
+    "abc1f8407d11fdad443f46c5e26ae3ed|totals@2.5|Under": {
+      "last_prob": 0.40549854687394427,
+      "open_prob": 0.40549854687394427,
+      "ts": "2026-12-31T08:50:02.165627+00:00"
+    },
     "af77ba575e7ab544baf7f063b89d1d3c|h2h|Cagliari": {
-      "last_prob": 0.35098478741621664,
+      "last_prob": 0.3497647994856755,
       "open_prob": 0.35098478741621664,
-      "ts": "2026-12-30T16:41:45.762300+00:00"
+      "ts": "2026-12-31T08:50:11.529825+00:00"
     },
     "af77ba575e7ab544baf7f063b89d1d3c|h2h|Draw": {
-      "last_prob": 0.3211616763226968,
+      "last_prob": 0.3234390341515826,
       "open_prob": 0.3211616763226968,
-      "ts": "2026-12-30T16:41:45.762305+00:00"
+      "ts": "2026-12-31T08:50:11.529830+00:00"
     },
     "af77ba575e7ab544baf7f063b89d1d3c|h2h|Genoa": {
-      "last_prob": 0.32785353626108665,
+      "last_prob": 0.32679616636274195,
       "open_prob": 0.32785353626108665,
-      "ts": "2026-12-30T16:41:45.762303+00:00"
+      "ts": "2026-12-31T08:50:11.529828+00:00"
     },
     "af77ba575e7ab544baf7f063b89d1d3c|totals@2.0|Over": {
       "last_prob": 0.5147492334711145,
@@ -2305,6 +2798,26 @@
       "open_prob": 0.5,
       "ts": "2026-12-29T08:52:24.125354+00:00"
     },
+    "b7ccf8b2dade04b0ca055b43a1591b9b|totals@225.0|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441435+00:00"
+    },
+    "b7ccf8b2dade04b0ca055b43a1591b9b|totals@225.0|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441436+00:00"
+    },
+    "b7ccf8b2dade04b0ca055b43a1591b9b|totals@225.5|Over": {
+      "last_prob": 0.4985885537218633,
+      "open_prob": 0.4985885537218633,
+      "ts": "2026-12-31T08:50:09.441409+00:00"
+    },
+    "b7ccf8b2dade04b0ca055b43a1591b9b|totals@225.5|Under": {
+      "last_prob": 0.5014114462781367,
+      "open_prob": 0.5014114462781367,
+      "ts": "2026-12-31T08:50:09.441411+00:00"
+    },
     "b8a1f873d3951ef7d81eac51e422e5e3|h2h|Arsenal": {
       "last_prob": 0.8292545808121956,
       "open_prob": 0.8292545808121956,
@@ -2319,6 +2832,16 @@
       "last_prob": 0.05991815377579823,
       "open_prob": 0.05991815377579823,
       "ts": "2026-12-31T00:47:14.197250+00:00"
+    },
+    "b8a1f873d3951ef7d81eac51e422e5e3|totals@3.5|Over": {
+      "last_prob": 0.45254577273573315,
+      "open_prob": 0.45254577273573315,
+      "ts": "2026-12-31T08:49:57.029188+00:00"
+    },
+    "b8a1f873d3951ef7d81eac51e422e5e3|totals@3.5|Under": {
+      "last_prob": 0.5474542272642668,
+      "open_prob": 0.5474542272642668,
+      "ts": "2026-12-31T08:49:57.029196+00:00"
     },
     "bcbe960e6a5b39536305f784e72be6c9|h2h|Draw": {
       "last_prob": 0.22596056240045947,
@@ -2381,29 +2904,44 @@
       "ts": "2026-12-31T00:47:07.749543+00:00"
     },
     "c44277ff0597923c6275930c59af3302|h2h|Brest": {
-      "last_prob": 0.36408908058329326,
+      "last_prob": 0.3640901955309275,
       "open_prob": 0.36408908058329326,
-      "ts": "2026-12-30T16:41:43.163044+00:00"
+      "ts": "2026-12-31T08:50:03.993217+00:00"
     },
     "c44277ff0597923c6275930c59af3302|h2h|Draw": {
-      "last_prob": 0.2617333121734671,
+      "last_prob": 0.2632059118964519,
       "open_prob": 0.2617333121734671,
-      "ts": "2026-12-30T16:41:43.163050+00:00"
+      "ts": "2026-12-31T08:50:03.993222+00:00"
     },
     "c44277ff0597923c6275930c59af3302|h2h|Marseille": {
-      "last_prob": 0.3741776072432397,
+      "last_prob": 0.3727038925726206,
       "open_prob": 0.3741776072432397,
-      "ts": "2026-12-30T16:41:43.163048+00:00"
+      "ts": "2026-12-31T08:50:03.993220+00:00"
     },
     "c44277ff0597923c6275930c59af3302|totals@2.5|Over": {
       "last_prob": 0.5614128469827739,
       "open_prob": 0.5614128469827739,
-      "ts": "2026-12-30T16:41:43.355211+00:00"
+      "ts": "2026-12-31T08:50:09.711250+00:00"
     },
     "c44277ff0597923c6275930c59af3302|totals@2.5|Under": {
       "last_prob": 0.43858715301722606,
       "open_prob": 0.43858715301722606,
-      "ts": "2026-12-30T16:41:43.355217+00:00"
+      "ts": "2026-12-31T08:50:09.711253+00:00"
+    },
+    "c56867f3f674ea9250a42bfb53903091|h2h|AC Milan": {
+      "last_prob": 0.5476651391857226,
+      "open_prob": 0.5476651391857226,
+      "ts": "2026-12-31T08:50:13.389977+00:00"
+    },
+    "c56867f3f674ea9250a42bfb53903091|h2h|Draw": {
+      "last_prob": 0.2500726613271557,
+      "open_prob": 0.2500726613271557,
+      "ts": "2026-12-31T08:50:13.389986+00:00"
+    },
+    "c56867f3f674ea9250a42bfb53903091|h2h|Monza": {
+      "last_prob": 0.20226219948712168,
+      "open_prob": 0.20226219948712168,
+      "ts": "2026-12-31T08:50:13.389980+00:00"
     },
     "c8af0d9a043ca46ba977a5446546b950|h2h|Boston Celtics": {
       "last_prob": 0.7880971067569562,
@@ -2500,6 +3038,26 @@
       "open_prob": 0.4821003162130381,
       "ts": "2026-12-31T00:47:13.794623+00:00"
     },
+    "ca33b55d99e905c3ed048ef900ce25c4|totals@230.5|Over": {
+      "last_prob": 0.5221100549556397,
+      "open_prob": 0.5221100549556397,
+      "ts": "2026-12-31T08:50:09.441344+00:00"
+    },
+    "ca33b55d99e905c3ed048ef900ce25c4|totals@230.5|Under": {
+      "last_prob": 0.4778899450443604,
+      "open_prob": 0.4778899450443604,
+      "ts": "2026-12-31T08:50:09.441345+00:00"
+    },
+    "ca33b55d99e905c3ed048ef900ce25c4|totals@231.0|Over": {
+      "last_prob": 0.495929658593533,
+      "open_prob": 0.495929658593533,
+      "ts": "2026-12-31T08:50:09.441370+00:00"
+    },
+    "ca33b55d99e905c3ed048ef900ce25c4|totals@231.0|Under": {
+      "last_prob": 0.504070341406467,
+      "open_prob": 0.504070341406467,
+      "ts": "2026-12-31T08:50:09.441372+00:00"
+    },
     "cada5c8a52a62c6c13d3afe23ca1b4c5|h2h|Draw": {
       "last_prob": 0.2677247902768255,
       "open_prob": 0.2677247902768255,
@@ -2514,6 +3072,16 @@
       "last_prob": 0.5131567233442692,
       "open_prob": 0.5131567233442692,
       "ts": "2026-12-31T00:47:17.859095+00:00"
+    },
+    "cada5c8a52a62c6c13d3afe23ca1b4c5|totals@2.5|Over": {
+      "last_prob": 0.47986651461175195,
+      "open_prob": 0.47986651461175195,
+      "ts": "2026-12-31T08:49:58.751650+00:00"
+    },
+    "cada5c8a52a62c6c13d3afe23ca1b4c5|totals@2.5|Under": {
+      "last_prob": 0.520133485388248,
+      "open_prob": 0.520133485388248,
+      "ts": "2026-12-31T08:49:58.751654+00:00"
     },
     "ceaad85f17bd8cb38c3d891b53f18dc7|h2h|New Orleans Pelicans": {
       "last_prob": 0.39782515652571127,
@@ -2536,19 +3104,19 @@
       "ts": "2026-12-28T16:47:03.383645+00:00"
     },
     "cfbcaad691a9bb0dd489b71b3e36af54|h2h|Draw": {
-      "last_prob": 0.2945808543609255,
+      "last_prob": 0.29452903858260326,
       "open_prob": 0.2945808543609255,
-      "ts": "2026-12-30T16:41:47.694615+00:00"
+      "ts": "2026-12-31T08:50:11.663956+00:00"
     },
     "cfbcaad691a9bb0dd489b71b3e36af54|h2h|Torino": {
-      "last_prob": 0.4206687816462867,
+      "last_prob": 0.42249026211597057,
       "open_prob": 0.4206687816462867,
-      "ts": "2026-12-30T16:41:47.694610+00:00"
+      "ts": "2026-12-31T08:50:11.663953+00:00"
     },
     "cfbcaad691a9bb0dd489b71b3e36af54|h2h|Venezia": {
-      "last_prob": 0.28475036399278786,
+      "last_prob": 0.28298069930142616,
       "open_prob": 0.28475036399278786,
-      "ts": "2026-12-30T16:41:47.694613+00:00"
+      "ts": "2026-12-31T08:50:11.663954+00:00"
     },
     "cfbcaad691a9bb0dd489b71b3e36af54|totals@2.5|Over": {
       "last_prob": 0.4705849308196228,
@@ -2569,6 +3137,16 @@
       "last_prob": 0.43681473618534045,
       "open_prob": 0.43681473618534045,
       "ts": "2026-12-31T00:47:11.921835+00:00"
+    },
+    "d1a909f847c9085dbe2bc5f154f47fe5|totals@217.5|Over": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441303+00:00"
+    },
+    "d1a909f847c9085dbe2bc5f154f47fe5|totals@217.5|Under": {
+      "last_prob": 0.5,
+      "open_prob": 0.5,
+      "ts": "2026-12-31T08:50:09.441305+00:00"
     },
     "d66b00c3bac71ea081458cfe0c9213c8|h2h|Draw": {
       "last_prob": 0.17154221074794107,
@@ -2804,6 +3382,16 @@
       "last_prob": 0.4821140671484764,
       "open_prob": 0.4821140671484764,
       "ts": "2026-12-31T00:47:17.859688+00:00"
+    },
+    "ffc65ae8ead9100f9beb4b2f1733b70f|totals@2.5|Over": {
+      "last_prob": 0.42315971045214856,
+      "open_prob": 0.42315971045214856,
+      "ts": "2026-12-31T08:50:00.461432+00:00"
+    },
+    "ffc65ae8ead9100f9beb4b2f1733b70f|totals@2.5|Under": {
+      "last_prob": 0.5768402895478515,
+      "open_prob": 0.5768402895478515,
+      "ts": "2026-12-31T08:50:00.461434+00:00"
     }
   },
   "stats": {
