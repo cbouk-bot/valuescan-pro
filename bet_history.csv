@@ -195,6 +195,17 @@ EV|c56867f3f674ea9250a42bfb53903091|totals@2.5,2026-12-31 16:43,VALUE_EV,Italian
 EV|4a44ba4af189b53114dec27d2732e98e|totals@3.5,2026-12-31 16:43,VALUE_EV,Italian Serie A,Inter Milan vs Sassuolo,"Jan 03, 2027 — 11:30 UTC",Over/Under,Over@1.92,1.92,1.72,0.25,,PENDING,0.0
 EV|59cacc326bd8d731bcd2319bd9a58cd2|totals@2.5,2026-12-31 16:44,VALUE_EV,Italian Serie A,Udinese vs Atalanta BC,"Jan 03, 2027 — 14:00 UTC",Over/Under,Over@1.7,1.7,0.49,0.25,,PENDING,0.0
 EV|53155e04237a95a51fdf43b877839d10|h2h,2026-12-31 16:44,VALUE_EV,Spanish La Liga,Villarreal vs Sevilla,"Jan 03, 2027 — 13:00 UTC",Match Winner,Villarreal@1.99,1.99,2.1,0.26,,PENDING,0.0
-EV|ca33b55d99e905c3ed048ef900ce25c4|h2h,2026-12-31 16:44,VALUE_EV,NBA Basketball,Minnesota Timberwolves vs Denver Nuggets,"Dec 31, 2026 — 21:10 UTC",Match Winner,Minnesota Timberwolves@2.15,2.15,1.58,0.25,,PENDING,0.0
+EV|ca33b55d99e905c3ed048ef900ce25c4|h2h,2026-12-31 16:44,VALUE_EV,NBA Basketball,Minnesota Timberwolves vs Denver Nuggets,"Dec 31, 2026 — 21:10 UTC",Match Winner,Minnesota Timberwolves@2.15,2.15,1.58,0.25,1.42,LOSS,-0.25
 MODEL|b7ccf8b2dade04b0ca055b43a1591b9b|h2h,2026-12-31 16:44,STAT_MODEL,NBA Basketball,Sacramento Kings vs Brooklyn Nets,"Dec 31, 2026 — 23:10 UTC",Match Winner,Brooklyn Nets@1.54,1.54,7.08,1.0,,PENDING,0.0
 EV|fc024ad509a94c943ee4a8f95afbd47a|totals@3.5,2026-12-31 16:44,VALUE_EV,Spanish La Liga,Real Madrid vs Getafe,"Jan 03, 2027 — 15:15 UTC",Over/Under,Over@1.91,1.91,0.67,0.25,,PENDING,0.0
+EV|cada5c8a52a62c6c13d3afe23ca1b4c5|h2h,2027-01-01 00:51,VALUE_EV,English Premier League,Nottingham Forest vs Fulham,"Jan 02, 2027 — 15:00 UTC",Match Winner,Nottingham Forest@1.94,1.94,0.59,0.25,,PENDING,0.0
+EV|abc1f8407d11fdad443f46c5e26ae3ed|h2h,2027-01-01 00:51,VALUE_EV,English Premier League,Bournemouth vs Aston Villa,"Jan 02, 2027 — 17:30 UTC",Match Winner,Bournemouth@2.38,2.38,0.6,0.25,,PENDING,0.0
+EV|6776264263d5e568f589adf3611aea7b|h2h,2027-01-01 00:51,VALUE_EV,English Premier League,Chelsea vs Newcastle United,"Jan 03, 2027 — 14:00 UTC",Match Winner,Chelsea@1.85,1.85,1.95,0.29,,PENDING,0.0
+EV|73848306120bddb1683f27c1ce84357a|totals@222.5,2027-01-01 00:51,VALUE_EV,NBA Basketball,Houston Rockets vs Dallas Mavericks,"Jan 02, 2027 — 01:40 UTC",Over/Under,Over@1.93,1.93,0.77,0.25,,PENDING,0.0
+EV|21a1e2ea6ee3772f08e760905c541ce9|h2h,2027-01-01 00:51,VALUE_EV,French Ligue 1,Paris FC vs Le Havre,"Jan 03, 2027 — 16:15 UTC",Match Winner,Paris FC@1.37,1.37,0.75,0.25,,PENDING,0.0
+EV|98c1ced08a0ac8a0b3456f9d863eaae4|h2h,2027-01-01 00:51,VALUE_EV,French Ligue 1,Lille vs Strasbourg,"Jan 03, 2027 — 16:15 UTC",Match Winner,Lille@2.01,2.01,1.36,0.25,,PENDING,0.0
+EV|38cfbed2cdabbe641819359c89c516a3|h2h,2027-01-01 00:51,VALUE_EV,French Ligue 1,RC Lens vs Paris Saint Germain,"Jan 03, 2027 — 19:45 UTC",Match Winner,Paris Saint Germain@1.67,1.67,1.95,0.36,,PENDING,0.0
+MODEL|4090dc4cb10ca182aaeceebaf1ec4eea|totals@3.0,2027-01-01 00:51,STAT_MODEL,French Ligue 1,Toulouse vs Angers,"Jan 02, 2027 — 20:00 UTC",Over/Under,Over@2.09,2.09,4.75,0.41,,PENDING,0.0
+MODEL|16d4202a7f755779fa815ff5d73699b1|totals@2.5,2027-01-01 00:51,STAT_MODEL,French Ligue 1,Le Mans FC vs Lyon,"Jan 03, 2027 — 14:00 UTC",Over/Under,Under@1.96,1.96,6.23,0.61,,PENDING,0.0
+MODEL|98c1ced08a0ac8a0b3456f9d863eaae4|totals@2.5,2027-01-01 00:51,STAT_MODEL,French Ligue 1,Lille vs Strasbourg,"Jan 03, 2027 — 16:15 UTC",Over/Under,Under@1.96,1.96,4.15,0.41,,PENDING,0.0
+MODEL|38cfbed2cdabbe641819359c89c516a3|totals@3.5,2027-01-01 00:52,STAT_MODEL,French Ligue 1,RC Lens vs Paris Saint Germain,"Jan 03, 2027 — 19:45 UTC",Over/Under,Under@1.79,1.79,10.93,1.0,,PENDING,0.0
