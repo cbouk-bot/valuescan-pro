@@ -935,7 +935,7 @@
     "philadelphia 76ers_Rayan Rupert": "Day-To-Day",
     "philadelphia 76ers_VJ Edgecombe": "Day-To-Day",
     "phoenix suns_Collin Gillespie": "Out",
-    "phoenix suns_Dejounte Murray": "Day-To-Day",
+    "phoenix suns_Dejounte Murray": "Out",
     "phoenix suns_Dillon Brooks": "Out",
     "phoenix suns_Khaman Maluach": "Day-To-Day",
     "phoenix suns_Koa Peat": "Out",
@@ -1710,25 +1710,6 @@
       "stake_units": 0.41,
       "tournament": "French Ligue 1"
     },
-    "MODEL|b7ccf8b2dade04b0ca055b43a1591b9b|h2h": {
-      "alert_type": "STAT_MODEL",
-      "away_team": "Brooklyn Nets",
-      "closing_fair_odd": 1.573,
-      "home_team": "Sacramento Kings",
-      "kickoff_iso": "2026-12-31T23:10:00Z",
-      "kickoff_str": "Dec 31, 2026 \u2014 23:10 UTC",
-      "logged_at": "2026-12-31T16:44:06.916129+00:00",
-      "market": "h2h",
-      "match": "Sacramento Kings vs Brooklyn Nets",
-      "odd": 1.54,
-      "open_fair_odd": 1.573,
-      "pick_id": "MODEL|b7ccf8b2dade04b0ca055b43a1591b9b|h2h",
-      "point": null,
-      "selection": "Brooklyn Nets",
-      "sport_key": "basketball_nba",
-      "stake_units": 1.0,
-      "tournament": "NBA Basketball"
-    },
     "MODEL|c56867f3f674ea9250a42bfb53903091|h2h": {
       "alert_type": "STAT_MODEL",
       "away_team": "AC Milan",
@@ -1904,7 +1885,6 @@
     "INJ|la clippers_Isaiah Jackson|Out|2026-12-26": "2026-12-26T02:42:19.682280+00:00",
     "INJ|los angeles lakers_Cameron Carr|Out|2026-12-28": "2026-12-28T00:51:25.893674+00:00",
     "INJ|los angeles lakers_Cameron Carr|Out|2026-12-29": "2026-12-29T03:57:35.514074+00:00",
-    "INJ|los angeles lakers_Luka Doncic|Out|2026-12-25": "2026-12-25T02:46:20.347210+00:00",
     "INJ|los angeles lakers_Walker Kessler|Out|2027-01-01": "2027-01-01T00:51:34.716147+00:00",
     "INJ|memphis grizzlies_Kris Murray|Out|2026-12-28": "2026-12-28T02:48:24.163725+00:00",
     "INJ|miami heat_Tim Hardaway Jr.|Out|2027-01-01": "2027-01-01T00:51:36.411464+00:00",
@@ -1934,6 +1914,7 @@
     "INJ|philadelphia 76ers_Joel Embiid|Out|2026-12-30": "2026-12-30T20:39:36.120669+00:00",
     "INJ|philadelphia 76ers_LeBron James|Out|2026-12-27": "2026-12-27T22:32:18.741389+00:00",
     "INJ|philadelphia 76ers_LeBron James|Out|2026-12-30": "2026-12-30T20:39:37.903909+00:00",
+    "INJ|phoenix suns_Dejounte Murray|Out|2027-01-01": "2027-01-01T02:49:14.527371+00:00",
     "INJ|portland trail blazers_Robert Williams III|Out|2026-12-27": "2026-12-27T18:36:00.452629+00:00",
     "INJ|sacramento kings_De'Andre Hunter|Out|2026-12-31": "2026-12-31T18:41:21.055761+00:00",
     "INJ|sacramento kings_Gabe Vincent|Out|2026-12-31": "2026-12-31T02:46:58.761245+00:00",
@@ -1981,36 +1962,6 @@
     "STEAM|dd26c58d8d16d61459d2f466db206ed5|totals@2.5|Under": "2026-12-30T08:50:36.521866+00:00"
   },
   "sharp_history": {
-    "0089ab0a60332be8537d525b8b1f2d65|h2h|Denver Nuggets": {
-      "last_prob": 0.6928684213654652,
-      "open_prob": 0.6612544028652934,
-      "ts": "2026-12-29T01:18:59.050710+00:00"
-    },
-    "0089ab0a60332be8537d525b8b1f2d65|h2h|Minnesota Timberwolves": {
-      "last_prob": 0.30713157863453483,
-      "open_prob": 0.33874559713470676,
-      "ts": "2026-12-29T01:18:59.050715+00:00"
-    },
-    "0089ab0a60332be8537d525b8b1f2d65|totals@229.5|Over": {
-      "last_prob": 0.4973041104288842,
-      "open_prob": 0.5,
-      "ts": "2026-12-29T01:18:51.430925+00:00"
-    },
-    "0089ab0a60332be8537d525b8b1f2d65|totals@229.5|Under": {
-      "last_prob": 0.5026958895711158,
-      "open_prob": 0.5,
-      "ts": "2026-12-29T01:18:51.430928+00:00"
-    },
-    "0089ab0a60332be8537d525b8b1f2d65|totals@230.5|Over": {
-      "last_prob": 0.4778899450443604,
-      "open_prob": 0.5,
-      "ts": "2026-12-29T01:18:51.430865+00:00"
-    },
-    "0089ab0a60332be8537d525b8b1f2d65|totals@230.5|Under": {
-      "last_prob": 0.5221100549556397,
-      "open_prob": 0.5,
-      "ts": "2026-12-29T01:18:51.430869+00:00"
-    },
     "0282962cfa784857a9b7ca32edb5a172|h2h|Indiana Pacers": {
       "last_prob": 0.7447581987240127,
       "open_prob": 0.7146076252970129,
@@ -2640,16 +2591,6 @@
       "last_prob": 0.33606159214446907,
       "open_prob": 0.359885293234238,
       "ts": "2026-12-29T16:44:59.318763+00:00"
-    },
-    "4e44986e2a5932d1265491ca01915564|totals@231.5|Over": {
-      "last_prob": 0.5,
-      "open_prob": 0.5,
-      "ts": "2026-12-29T01:18:51.431009+00:00"
-    },
-    "4e44986e2a5932d1265491ca01915564|totals@231.5|Under": {
-      "last_prob": 0.5,
-      "open_prob": 0.5,
-      "ts": "2026-12-29T01:18:51.431013+00:00"
     },
     "4e44986e2a5932d1265491ca01915564|totals@232.5|Over": {
       "last_prob": 0.5,
@@ -3731,26 +3672,6 @@
       "open_prob": 0.4451978773564193,
       "ts": "2026-12-30T08:50:34.781206+00:00"
     },
-    "df23cf6e2b3e81783be2f4e3a763b484|h2h|Golden State Warriors": {
-      "last_prob": 0.251883974876572,
-      "open_prob": 0.22544419613180236,
-      "ts": "2026-12-29T01:18:58.952385+00:00"
-    },
-    "df23cf6e2b3e81783be2f4e3a763b484|h2h|Phoenix Suns": {
-      "last_prob": 0.7481160251234281,
-      "open_prob": 0.7745558038681976,
-      "ts": "2026-12-29T01:18:58.952388+00:00"
-    },
-    "df23cf6e2b3e81783be2f4e3a763b484|totals@219.5|Over": {
-      "last_prob": 0.5040180313751812,
-      "open_prob": 0.5026958895711158,
-      "ts": "2026-12-29T01:18:51.430770+00:00"
-    },
-    "df23cf6e2b3e81783be2f4e3a763b484|totals@219.5|Under": {
-      "last_prob": 0.4959819686248189,
-      "open_prob": 0.4973041104288842,
-      "ts": "2026-12-29T01:18:51.430775+00:00"
-    },
     "e8c2d04da871e5407475648c46072552|h2h|Charlotte Hornets": {
       "last_prob": 0.5119090623547486,
       "open_prob": 0.5042065042772811,
@@ -3780,16 +3701,6 @@
       "last_prob": 0.5,
       "open_prob": 0.5,
       "ts": "2026-12-29T08:52:24.125247+00:00"
-    },
-    "e8c2d04da871e5407475648c46072552|totals@206.5|Over": {
-      "last_prob": 0.49439091016570064,
-      "open_prob": 0.49439091016570064,
-      "ts": "2026-12-29T01:18:51.431090+00:00"
-    },
-    "e8c2d04da871e5407475648c46072552|totals@206.5|Under": {
-      "last_prob": 0.5056090898342993,
-      "open_prob": 0.5056090898342993,
-      "ts": "2026-12-29T01:18:51.431093+00:00"
     },
     "f5387f42bf1e682bd490c4fd05c42f4b|h2h|Benfica": {
       "last_prob": 0.5707939483279072,
@@ -3908,11 +3819,11 @@
     }
   },
   "stats": {
-    "clv_count": 169,
-    "clv_sum": 0.27731668166898515,
+    "clv_count": 170,
+    "clv_sum": 0.2563376606899642,
     "losses": 74,
     "pushes": 2,
-    "units": 2.76,
-    "wins": 93
+    "units": 3.3,
+    "wins": 94
   }
 }
