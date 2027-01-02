@@ -170,7 +170,7 @@ STEAM|dd26c58d8d16d61459d2f466db206ed5|totals@2.5|Under,2026-12-30 08:50,SHARP_S
 EV|9391e1cfef8d16e9f36568a37301f825|h2h,2026-12-30 08:50,VALUE_EV,NBA Basketball,Golden State Warriors vs Houston Rockets,"Dec 31, 2026 — 03:10 UTC",Match Winner,Houston Rockets@1.38,1.38,0.86,0.28,-13.26,LOSS,-0.28
 EV|c44277ff0597923c6275930c59af3302|totals@2.5,2026-12-30 16:41,VALUE_EV,French Ligue 1,Brest vs Marseille,"Jan 02, 2027 — 16:00 UTC",Over/Under,Over@1.81,1.81,1.62,0.25,,PENDING,0.0
 EV|19cd4e77eb4b0ccc0a46af26273d2cc6|h2h,2026-12-30 16:41,VALUE_EV,Italian Serie A,Fiorentina vs Lazio,"Jan 02, 2027 — 14:00 UTC",Match Winner,Lazio@2.15,2.15,2.72,0.3,,PENDING,0.0
-EV|af77ba575e7ab544baf7f063b89d1d3c|totals@2.5,2026-12-30 16:41,VALUE_EV,Italian Serie A,Cagliari vs Genoa,"Jan 02, 2027 — 11:30 UTC",Over/Under,Under@1.6,1.6,0.5,0.25,,PENDING,0.0
+EV|af77ba575e7ab544baf7f063b89d1d3c|totals@2.5,2026-12-30 16:41,VALUE_EV,Italian Serie A,Cagliari vs Genoa,"Jan 02, 2027 — 11:30 UTC",Over/Under,Under@1.6,1.6,0.5,0.25,-0.68,LOSS,-0.25
 EV|19cd4e77eb4b0ccc0a46af26273d2cc6|totals@2.5,2026-12-30 16:41,VALUE_EV,Italian Serie A,Fiorentina vs Lazio,"Jan 02, 2027 — 14:00 UTC",Over/Under,Over@1.69,1.69,0.82,0.25,,PENDING,0.0
 MODEL|cfbcaad691a9bb0dd489b71b3e36af54|totals@2.5,2026-12-30 16:41,STAT_MODEL,Italian Serie A,Torino vs Venezia,"Jan 02, 2027 — 14:00 UTC",Over/Under,Under@1.87,1.87,8.85,0.95,,PENDING,0.0
 EV|ff08e916069f446df13d7d0f27d89022|h2h,2026-12-31 00:47,VALUE_EV,Spanish La Liga,Rayo Vallecano vs Atlético Madrid,"Jan 02, 2027 — 13:00 UTC",Match Winner,Atlético Madrid@1.75,1.75,1.0,0.25,,PENDING,0.0
@@ -220,7 +220,7 @@ EV|53155e04237a95a51fdf43b877839d10|totals@2.5,2027-01-01 08:48,VALUE_EV,Spanish
 MODEL|53155e04237a95a51fdf43b877839d10|totals@3.0,2027-01-01 08:48,STAT_MODEL,Spanish La Liga,Villarreal vs Sevilla,"Jan 03, 2027 — 13:00 UTC",Over/Under,Under@1.97,1.97,3.45,0.33,,PENDING,0.0
 MODEL|b8be5d6fc3274b3e4ab7f0d8b405a186|totals@2.5,2027-01-01 08:48,STAT_MODEL,Spanish La Liga,Málaga vs Elche CF,"Jan 03, 2027 — 17:30 UTC",Over/Under,Under@2.15,2.15,13.47,1.0,,PENDING,0.0
 EV|6c6e37e9f543534624f7d133c221021f|totals@2.5,2027-01-01 08:49,VALUE_EV,Spanish La Liga,Celta Vigo vs Deportivo La Coruña,"Jan 03, 2027 — 20:00 UTC",Over/Under,Under@1.87,1.87,1.24,0.25,,PENDING,0.0
-EV|463e4b62d1ce56e5db8c960ad4543782|h2h,2027-01-01 16:42,VALUE_EV,English Premier League,Brighton and Hove Albion vs Manchester United,"Jan 02, 2027 — 12:30 UTC",Match Winner,Brighton and Hove Albion@1.86,1.86,1.97,0.29,,PENDING,0.0
+EV|463e4b62d1ce56e5db8c960ad4543782|h2h,2027-01-01 16:42,VALUE_EV,English Premier League,Brighton and Hove Albion vs Manchester United,"Jan 02, 2027 — 12:30 UTC",Match Winner,Brighton and Hove Albion@1.86,1.86,1.97,0.29,-0.11,WIN,0.25
 EV|71ae98755d91051c7f0644ef3f811520|h2h,2027-01-01 16:42,VALUE_EV,English Premier League,Manchester City vs Tottenham Hotspur,"Jan 03, 2027 — 16:30 UTC",Match Winner,Manchester City@1.73,1.73,0.43,0.25,,PENDING,0.0
 EV|fd7f1e2627194d4c3aac56e52b2313f2|totals@211.5,2027-01-01 16:42,VALUE_EV,NBA Basketball,Detroit Pistons vs Orlando Magic,"Jan 02, 2027 — 00:40 UTC",Over/Under,Under@1.95,1.95,1.18,0.25,1.04,LOSS,-0.25
 EV|21f498137d04d93d35bf418f2a99467a|h2h,2027-01-01 16:42,VALUE_EV,French Ligue 1,AS Monaco vs Nice,"Jan 02, 2027 — 20:00 UTC",Match Winner,AS Monaco@2.02,2.02,1.47,0.25,,PENDING,0.0
