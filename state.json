@@ -1196,11 +1196,11 @@
     "san antonio spurs_Dylan Harper": "Day-To-Day",
     "san antonio spurs_Jayden Quaintance": "Out",
     "san antonio spurs_Jordan McLaughlin": "Day-To-Day",
-    "san antonio spurs_Julian Champagnie": "Out",
+    "san antonio spurs_Julian Champagnie": "Day-To-Day",
     "san antonio spurs_Keldon Johnson": "Out",
     "san antonio spurs_Luke Kornet": "Day-To-Day",
     "san antonio spurs_Maliq Brown": "Day-To-Day",
-    "san antonio spurs_Stephon Castle": "Out",
+    "san antonio spurs_Stephon Castle": "Day-To-Day",
     "san antonio spurs_Tobias Harris": "Out",
     "san antonio spurs_Victor Wembanyama": "Day-To-Day",
     "toronto raptors_Allen Graves": "Day-To-Day",
@@ -1236,7 +1236,7 @@
     "washington wizards_Moses Moody": "Out",
     "washington wizards_Tre Johnson": "Day-To-Day",
     "washington wizards_Tristan Vukcevic": "Out",
-    "washington wizards_Will Riley": "Out"
+    "washington wizards_Will Riley": "Day-To-Day"
   },
   "last_briefing_date": "2027-01-01",
   "last_motivation_date": "2027-01-01",
@@ -1658,25 +1658,6 @@
       "stake_units": 0.25,
       "tournament": "English Premier League"
     },
-    "EV|73848306120bddb1683f27c1ce84357a|totals@222.5": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Dallas Mavericks",
-      "closing_fair_odd": 1.92,
-      "home_team": "Houston Rockets",
-      "kickoff_iso": "2027-01-02T01:40:00Z",
-      "kickoff_str": "Jan 02, 2027 \u2014 01:40 UTC",
-      "logged_at": "2027-01-01T00:51:48.747331+00:00",
-      "market": "totals",
-      "match": "Houston Rockets vs Dallas Mavericks",
-      "odd": 1.93,
-      "open_fair_odd": 1.92,
-      "pick_id": "EV|73848306120bddb1683f27c1ce84357a|totals@222.5",
-      "point": 222.5,
-      "selection": "Over",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
-    },
     "EV|8d6588822c9860e0e6caa1e7dc4f0d7f|h2h": {
       "alert_type": "VALUE_EV",
       "away_team": "New York Knicks",
@@ -1961,25 +1942,6 @@
       "sport_key": "soccer_spain_la_liga",
       "stake_units": 0.25,
       "tournament": "Spanish La Liga"
-    },
-    "EV|fd7f1e2627194d4c3aac56e52b2313f2|totals@211.5": {
-      "alert_type": "VALUE_EV",
-      "away_team": "Orlando Magic",
-      "closing_fair_odd": 1.93,
-      "home_team": "Detroit Pistons",
-      "kickoff_iso": "2027-01-02T00:40:00Z",
-      "kickoff_str": "Jan 02, 2027 \u2014 00:40 UTC",
-      "logged_at": "2027-01-01T16:42:09.334684+00:00",
-      "market": "totals",
-      "match": "Detroit Pistons vs Orlando Magic",
-      "odd": 1.95,
-      "open_fair_odd": 1.93,
-      "pick_id": "EV|fd7f1e2627194d4c3aac56e52b2313f2|totals@211.5",
-      "point": 211.5,
-      "selection": "Under",
-      "sport_key": "basketball_nba",
-      "stake_units": 0.25,
-      "tournament": "NBA Basketball"
     },
     "EV|ff08e916069f446df13d7d0f27d89022|h2h": {
       "alert_type": "VALUE_EV",
@@ -4403,11 +4365,11 @@
     }
   },
   "stats": {
-    "clv_count": 172,
-    "clv_sum": 0.31689159715630966,
-    "losses": 75,
+    "clv_count": 174,
+    "clv_sum": 0.3324626247901611,
+    "losses": 77,
     "pushes": 2,
-    "units": 3.28,
+    "units": 2.78,
     "wins": 95
   }
 }
