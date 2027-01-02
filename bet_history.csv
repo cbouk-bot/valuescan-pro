@@ -229,3 +229,6 @@ MODEL|52c3d3c0342683f1f7798a376a252ea6|h2h,2027-01-02 00:47,STAT_MODEL,NBA Baske
 EV|8d6588822c9860e0e6caa1e7dc4f0d7f|h2h,2027-01-02 00:47,VALUE_EV,NBA Basketball,Denver Nuggets vs New York Knicks,"Jan 02, 2027 — 22:10 UTC",Match Winner,Denver Nuggets@1.57,1.57,1.0,0.25,,PENDING,0.0
 MODEL|b5d81f5defb6f0f0b18af7d1fd1e1a69|h2h,2027-01-02 00:47,STAT_MODEL,NBA Basketball,Indiana Pacers vs Minnesota Timberwolves,"Jan 03, 2027 — 00:10 UTC",Match Winner,Minnesota Timberwolves@1.77,1.77,12.63,1.0,,PENDING,0.0
 MODEL|548e3a827dcbe0ca258fc8b87c6cf651|totals@4.5,2027-01-02 00:47,STAT_MODEL,Italian Serie A,AS Roma vs Frosinone,"Jan 02, 2027 — 17:00 UTC",Over/Under,Over@2.15,2.15,23.13,1.0,,PENDING,0.0
+MODEL|efabfbb5bd7d70d3ca419c19f0080f97|totals@2.5,2027-01-02 08:39,STAT_MODEL,Spanish La Liga,Real Betis vs Alavés,"Jan 04, 2027 — 20:00 UTC",Over/Under,Over@1.7,1.7,3.64,0.49,,PENDING,0.0
+STEAM|abc1f8407d11fdad443f46c5e26ae3ed|h2h|Bournemouth,2027-01-02 08:39,SHARP_STEAM,English Premier League,Bournemouth vs Aston Villa,"Jan 02, 2027 — 17:30 UTC",Match Winner,Bournemouth@2.22,2.22,1.89,1.0,,PENDING,0.0
+EV|cada5c8a52a62c6c13d3afe23ca1b4c5|totals@2.5,2027-01-02 08:39,VALUE_EV,English Premier League,Nottingham Forest vs Fulham,"Jan 02, 2027 — 15:00 UTC",Over/Under,Under@1.88,1.88,2.69,0.38,,PENDING,0.0
