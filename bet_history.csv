@@ -225,3 +225,7 @@ EV|71ae98755d91051c7f0644ef3f811520|h2h,2027-01-01 16:42,VALUE_EV,English Premie
 EV|fd7f1e2627194d4c3aac56e52b2313f2|totals@211.5,2027-01-01 16:42,VALUE_EV,NBA Basketball,Detroit Pistons vs Orlando Magic,"Jan 02, 2027 — 00:40 UTC",Over/Under,Under@1.95,1.95,1.18,0.25,,PENDING,0.0
 EV|21f498137d04d93d35bf418f2a99467a|h2h,2027-01-01 16:42,VALUE_EV,French Ligue 1,AS Monaco vs Nice,"Jan 02, 2027 — 20:00 UTC",Match Winner,AS Monaco@2.02,2.02,1.47,0.25,,PENDING,0.0
 STEAM|8f6ffa84b862696e58ac925c172d29dc|h2h|Lorient,2027-01-01 16:42,SHARP_STEAM,French Ligue 1,Lorient vs Auxerre,"Jan 02, 2027 — 20:00 UTC",Match Winner,Lorient@1.69,1.69,1.86,1.0,,PENDING,0.0
+MODEL|52c3d3c0342683f1f7798a376a252ea6|h2h,2027-01-02 00:47,STAT_MODEL,NBA Basketball,Charlotte Hornets vs Cleveland Cavaliers,"Jan 02, 2027 — 18:10 UTC",Match Winner,Charlotte Hornets@2.21,2.21,15.78,1.0,,PENDING,0.0
+EV|8d6588822c9860e0e6caa1e7dc4f0d7f|h2h,2027-01-02 00:47,VALUE_EV,NBA Basketball,Denver Nuggets vs New York Knicks,"Jan 02, 2027 — 22:10 UTC",Match Winner,Denver Nuggets@1.57,1.57,1.0,0.25,,PENDING,0.0
+MODEL|b5d81f5defb6f0f0b18af7d1fd1e1a69|h2h,2027-01-02 00:47,STAT_MODEL,NBA Basketball,Indiana Pacers vs Minnesota Timberwolves,"Jan 03, 2027 — 00:10 UTC",Match Winner,Minnesota Timberwolves@1.77,1.77,12.63,1.0,,PENDING,0.0
+MODEL|548e3a827dcbe0ca258fc8b87c6cf651|totals@4.5,2027-01-02 00:47,STAT_MODEL,Italian Serie A,AS Roma vs Frosinone,"Jan 02, 2027 — 17:00 UTC",Over/Under,Over@2.15,2.15,23.13,1.0,,PENDING,0.0
